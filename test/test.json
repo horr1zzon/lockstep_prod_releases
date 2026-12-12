@@ -1,7 +1,7 @@
 {
   "version": "2.8.6",
-  "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.6_b1.exe",
-  "sha256": "486f3ee3eae01a566fa4f7e0777817c0a847bc37280183287f6df018c3b72341",
-  "notes": "Фон профиля без пикселей"
+  "build": 2,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.6_b2.exe",
+  "sha256": "b197f28b9c47d25d8e5a66fe1b9f1889966036870d5614e13771469409a54912",
+  "notes": "Профиль: назад, вперёд, обновить, меню правой кнопки"
 }
