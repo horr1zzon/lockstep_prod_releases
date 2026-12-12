@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 48,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b48.exe",
-  "sha256": "01915eb93df4c12e65248fb2718b900472cbc7cdee9fc51285751654b358fbe9",
-  "notes": "Профиль по схеме, фон профиля, приватность, комментарии, друзья, напарники"
+  "build": 49,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b49.exe",
+  "sha256": "a81c28e8149667e678a46d2b53ae6bd11eb6cffd724d0a0b4ce3012587b7618f",
+  "notes": "Закреп чата поверх всех окон"
 }
