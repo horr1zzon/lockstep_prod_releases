@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 42,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b42.exe",
-  "sha256": "8935c06c2e2688354746683c56e552e6baec20c24e0af5b08378e140c70bf4eb",
-  "notes": "Жалобы и блокировка игроков"
+  "build": 43,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b43.exe",
+  "sha256": "34686a0ff70fd6841ea7d5c12ab31f59e7c424e709c7075b1344dc30fe921062",
+  "notes": "Стиль «Плитки» в настройках"
 }
