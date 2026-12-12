@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 40,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b40.exe",
-  "sha256": "7eff3bdc8321fc2482bd0daddafb2cdf17e679c9a68d0c05857549a60450753a",
-  "notes": "Снег не закрывает «Войти в группу по коду»"
+  "build": 41,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b41.exe",
+  "sha256": "7eb953744138005a715a96d6434755e375bdc968abbc0f682dd97f2039a58fc2",
+  "notes": "Меню в трее: плитки"
 }
