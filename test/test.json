@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 47,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b47.exe",
-  "sha256": "c8a8a7ffcd32017b908db97712e999e27c5986211874ed04302266bdc3f10b0d",
-  "notes": "Приглашения в группу: анимация, кнопки в уведомлении"
+  "build": 48,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b48.exe",
+  "sha256": "01915eb93df4c12e65248fb2718b900472cbc7cdee9fc51285751654b358fbe9",
+  "notes": "Профиль по схеме, фон профиля, приватность, комментарии, друзья, напарники"
 }
