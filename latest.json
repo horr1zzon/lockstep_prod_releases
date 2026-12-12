@@ -1,8 +1,8 @@
 {
-  "version": "2.8.4",
-  "build": 52,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.4.exe",
+  "version": "2.8.5",
+  "build": 1,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.5.exe",
   "stats": "https://api.cadentastudio.com",
   "notes": "Уведомления, «Не беспокоить», звуки, новый профиль, фон и закреп чата, жалобы и блокировка, темы.",
-  "sha256": "5a6733d1eaad888de63d4138d48ae790acd328d0abc4bde2265bd60218400e54"
+  "sha256": "c2c2e9df6166658ff2c7a9c6541eb18ed779e057fe693c9c0d1f02974907eba1"
 }
