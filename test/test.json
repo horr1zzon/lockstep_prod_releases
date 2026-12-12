@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 51,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b51.exe",
-  "sha256": "ff4b72c3bb85eff2c8954a433ddd3ed98e5f67c0a688183cf82c001961e291f7",
-  "notes": "Фон чата, закреп 85%"
+  "build": 52,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b52.exe",
+  "sha256": "5a6733d1eaad888de63d4138d48ae790acd328d0abc4bde2265bd60218400e54",
+  "notes": "Анимация закрепа, контраст сообщений"
 }
