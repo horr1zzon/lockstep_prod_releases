@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 44,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b44.exe",
-  "sha256": "f52f58e64ead9dbda828914994cb01f6d376e829a6b14b30f6680a42893f7d12",
-  "notes": "Кнопки окна подтверждения по ширине текста"
+  "build": 45,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b45.exe",
+  "sha256": "6d51543f2898b7af0c27c1541ba8a6d5979b814c5c8a302adf148d46d68dd922",
+  "notes": "Плитки в группе, чате, друзьях и профиле"
 }
