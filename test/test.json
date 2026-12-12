@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 41,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b41.exe",
-  "sha256": "7eb953744138005a715a96d6434755e375bdc968abbc0f682dd97f2039a58fc2",
-  "notes": "Меню в трее: плитки"
+  "build": 42,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b42.exe",
+  "sha256": "8935c06c2e2688354746683c56e552e6baec20c24e0af5b08378e140c70bf4eb",
+  "notes": "Жалобы и блокировка игроков"
 }
