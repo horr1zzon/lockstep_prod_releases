@@ -1,7 +1,7 @@
 {
   "v": "2.8.4",
-  "build": 50,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b50.exe",
-  "sha256": "c3524f28d6ab9f09681e1a7f496e8853c021bc15cebb24cb51eb325a069a324f",
-  "notes": "Новые баннеры профиля"
+  "build": 51,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.4_b51.exe",
+  "sha256": "ff4b72c3bb85eff2c8954a433ddd3ed98e5f67c0a688183cf82c001961e291f7",
+  "notes": "Фон чата, закреп 85%"
 }
