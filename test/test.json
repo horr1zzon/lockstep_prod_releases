@@ -1,7 +1,7 @@
 {
   "version": "2.8.6",
-  "build": 13,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.6_b13.exe",
-  "sha256": "975c465a590f8029ea8ed1fb8ad5b0d3f4e0edf51c7463ef298b92999fe2a783",
-  "notes": "Полоса прокрутки во Внешнем виде тянется мышью"
+  "build": 14,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.6_b14.exe",
+  "sha256": "f02bdd586c9b0497de0a3b5dad77b8f185ffd4c0b7e5b64cc8be4b3ec3f1dd5f",
+  "notes": "Прокрутка мышью во Внешнем виде, аватарка не прыгает при рамке"
 }
