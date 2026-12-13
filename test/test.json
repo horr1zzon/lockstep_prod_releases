@@ -1,0 +1,7 @@
+{
+  "version": "2.8.6",
+  "build": 8,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.6_b8.exe",
+  "sha256": "9020753d41a1fd669fd805395aa9dffe0e6d0b788db9b76a3c13997383331e2f",
+  "notes": "Недоступные награды снизу в окне выбора"
+}
