@@ -1,0 +1,7 @@
+{
+  "version": "2.8.6",
+  "build": 15,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.6_b15.exe",
+  "sha256": "4faff49f539d1a7f1486efd98b1888abdb99880c30ab8db25687d1dc0bbe5f95",
+  "notes": "Цветные смайлики в поле ввода, загрузка профиля"
+}
