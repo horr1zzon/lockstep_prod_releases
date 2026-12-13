@@ -1,8 +1,8 @@
 {
   "version": "2.8.6",
-  "build": 17,
+  "build": 19,
   "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.6.exe",
   "stats": "https://api.cadentastudio.com",
   "notes": "Новые фоны профиля, рамки аватара, профиль постоянного размера, переходы назад и вперёд в профиле.",
-  "sha256": "6ab7ed59c9522b28ba34f72f5eedbef49bfb3fd228848130cb838c4eb928af64"
+  "sha256": "30aaf00f07fb364143a2e74704783c629326313fafe0f2a131ca1d98a783564e"
 }
