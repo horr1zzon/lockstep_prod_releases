@@ -2,6 +2,6 @@
   "version": "2.8.6",
   "build": 7,
   "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.8.6_b7.exe",
-  "sha256": "ce0f0acd75b6146ddac1fb09d0c778e18f0f5a165b4ee03f3d685bd341eb21a8",
-  "notes": "Точка новой версии на закреплённом оверлее"
+  "sha256": "807d08b42858368c4dc1bec225ded450af34f64d13bbacb3ef10d4d19a56e31e",
+  "notes": "Значки новой версии и сообщений на закреплённом оверлее"
 }
