@@ -1,5 +1,54 @@
 [
  {
+  "v": "2.9.0",
+  "d": "2026-12-14",
+  "ru": {
+   "n": [
+    "Переделана доставка изменений в группе. Раньше «Готов», смена секунд отсчёта и сообщения в чате доходили до остальных за 3-4 секунды. Теперь сервер отправляет изменение всем участникам сразу, вместе с данными, без лишнего запроса.",
+    "Выход участника из группы виден остальным сразу. Раньше на это могло уйти до полутора минут.",
+    "Ускорена доставка приглашений в группу. Раньше вне группы приглашение могло ждать до минуты.",
+    "Изменено поведение группы при исключении. Если лидер исключил последнего участника, группа больше не расформировывается. Она остаётся, пока лидер сам не выйдет или не расформирует её.",
+    "Изменено ожидание ответа сервера: 6 секунд вместо 16, повтор через 2, 5 и 10 секунд. Раньше после нескольких сбоев программа переходила на запрос раз в минуту.",
+    "Обрыв соединения теперь замечается за 25 секунд вместо 70, переподключение идёт сразу.",
+    "Обновлено оформление установщика: с логотипом и текстом после ребрендинга."
+   ],
+   "f": [
+    "Исправлен старт отсчёта. Раньше у участника 10 секунд могли начаться с 6: команда приходила к нему позже, чем к лидеру. Теперь сервер сначала получает ответ от пользователя, и только потом назначает общее время. Отсчёт у всех идёт с одного числа.",
+    "Строки про старт и остановку отсчёта в журнале программы писались нечитаемыми символами."
+   ]
+  },
+  "en": {
+   "n": [
+    "Reworked how group changes are delivered. Before, Ready, countdown seconds and chat messages reached the others in 3-4 seconds. Now the server sends each change to all members right away, together with the data, without an extra request.",
+    "When a member leaves the group, the others see it right away. Before, it could take up to a minute and a half.",
+    "Group invites arrive faster. Before, outside a group an invite could wait up to a minute.",
+    "Changed what happens on kick. If the leader kicks the last member, the group is no longer disbanded. It stays until the leader leaves or disbands it.",
+    "Changed the server response wait: 6 seconds instead of 16, retries after 2, 5 and 10 seconds. Before, after a few failures the app switched to one request per minute.",
+    "A dropped connection is now noticed in 25 seconds instead of 70, and it reconnects right away.",
+    "Updated the installer design: new logo and text after the rebranding."
+   ],
+   "f": [
+    "Fixed the countdown start. Before, a member's 10 seconds could start from 6: the command reached them later than the leader. Now the server first gets a reply from each player and only then sets the common start time. The countdown starts from the same number for everyone.",
+    "Countdown start and stop lines in the app log were written as unreadable characters."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Übertragung von Änderungen in der Gruppe wurde überarbeitet. Bisher kamen Bereit, die Countdown-Sekunden und Chatnachrichten nach 3-4 Sekunden bei den anderen an. Jetzt sendet der Server jede Änderung sofort mit den Daten an alle Mitglieder, ohne zusätzliche Anfrage.",
+    "Verlässt ein Mitglied die Gruppe, sehen es die anderen sofort. Bisher konnte das bis zu anderthalb Minuten dauern.",
+    "Gruppeneinladungen kommen schneller an. Bisher konnte eine Einladung außerhalb einer Gruppe bis zu einer Minute warten.",
+    "Das Verhalten beim Entfernen wurde geändert. Entfernt der Anführer das letzte Mitglied, wird die Gruppe nicht mehr aufgelöst. Sie bleibt bestehen, bis der Anführer sie verlässt oder auflöst.",
+    "Die Wartezeit auf den Server wurde geändert: 6 Sekunden statt 16, neue Versuche nach 2, 5 und 10 Sekunden. Bisher wechselte die App nach einigen Fehlern zu einer Anfrage pro Minute.",
+    "Ein Verbindungsabbruch wird jetzt nach 25 statt 70 Sekunden erkannt, die Verbindung wird sofort neu aufgebaut.",
+    "Das Design des Installationsprogramms wurde aktualisiert: neues Logo und Text nach dem Rebranding."
+   ],
+   "f": [
+    "Der Start des Countdowns wurde korrigiert. Bisher konnten die 10 Sekunden bei einem Mitglied bei 6 beginnen: Der Befehl kam später an als beim Anführer. Jetzt wartet der Server zuerst auf die Antwort jedes Spielers und legt erst dann die gemeinsame Startzeit fest. Der Countdown beginnt bei allen mit derselben Zahl.",
+    "Die Zeilen zu Start und Stopp des Countdowns im Protokoll der App wurden als unlesbare Zeichen geschrieben."
+   ]
+  }
+ },
+ {
   "v": "2.8.7",
   "d": "2026-12-14",
   "ru": {
