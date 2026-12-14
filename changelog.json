@@ -1,5 +1,93 @@
 [
  {
+  "v": "2.8.7",
+  "d": "2026-12-14",
+  "ru": {
+   "n": [
+    "Сообщения, приглашения в группу, «Готов» и старт отсчёта приходят за доли секунды. Раньше они ждали следующего опроса сервера, в игре до 20 секунд.",
+    "Программа держит одно соединение с сервером, а не открывает новое на каждый запрос. Каждое действие уходит быстрее, особенно при плохой связи.",
+    "На Windows 11 связь идёт по HTTP/3. Это выручает, когда провайдер рвёт обычные соединения.",
+    "Сервер собирает ответ быстрее: независимые проверки идут одновременно, а не по очереди.",
+    "Отправка сообщения больше не ждёт, пока загрузится чужой профиль или аватарки.",
+    "Своё сообщение в чате группы видно сразу. Если не ушло, текст возвращается в поле, а не пропадает.",
+    "«Готов» отмечается сразу при нажатии.",
+    "Окно группы можно закрепить поверх игры, как личный чат.",
+    "Участник группы, который не в друзьях, но в одном рейде с вами, виден на оверлее друзей в золотой рамке.",
+    "Игрок, которого заблокировал лидер, не может войти в группу по коду.",
+    "Рамки аватара, 14 штук. Видны в профиле, в списке друзей и в мини-профиле.",
+    "16 новых фонов профиля и 12 фонов личного чата.",
+    "В профиле можно переходить назад и вперёд: стрелки вверху, Backspace, боковые кнопки мыши. F5 обновляет страницу.",
+    "Комментарии в профиле пишутся прямо в блоке, со смайликами.",
+    "Цветные смайлики в поле ввода. Сообщение только из смайликов показывается крупнее.",
+    "Значки у ника в личном чате, с подсказкой при наведении.",
+    "На закреплённом оверлее видно, что пришли новые сообщения или вышла новая версия."
+   ],
+   "f": [
+    "Отсчёт по горячей клавише шёл во время анимации, и к её концу на экране было не то число.",
+    "Если игрока добили после нока, друзья около 2 минут видели его в своём рейде. Теперь он выходит из рейда через 30 секунд.",
+    "Рамка наезжала на аватарку.",
+    "Точка статуса у друзей не брала свой цвет.",
+    "Полосу прокрутки во «Внешнем виде» можно тянуть мышью."
+   ]
+  },
+  "en": {
+   "n": [
+    "Messages, group invites, Ready and the countdown start arrive in a fraction of a second. Before, they waited for the next server poll, up to 20 seconds in game.",
+    "The app keeps one connection to the server instead of opening a new one for every request. Every action goes out faster, especially on a poor connection.",
+    "On Windows 11 the connection uses HTTP/3. This helps when your provider drops regular connections.",
+    "The server builds its reply faster: independent checks run at the same time, not one after another.",
+    "Sending a message no longer waits for someone's profile or avatars to load.",
+    "Your own message in the group chat shows up right away. If it didn't go through, the text goes back into the input field instead of getting lost.",
+    "Ready is marked as soon as you press it.",
+    "The group window can be pinned on top of the game, like a direct chat.",
+    "A group member who is not your friend but is in the same raid shows up on the friends overlay with a gold frame.",
+    "A player blocked by the leader can't join the group by code.",
+    "Avatar frames, 14 of them. Shown in the profile, the friends list and the mini profile.",
+    "16 new profile backgrounds and 12 direct chat backgrounds.",
+    "You can go back and forward in profiles: arrows at the top, Backspace, side mouse buttons. F5 refreshes the page.",
+    "Profile comments are written right in the block, with emoji.",
+    "Color emoji in the input field. A message made only of emoji is shown larger.",
+    "Badges next to the nickname in direct chat, with a tooltip on hover.",
+    "The locked overlay shows when new messages arrive or a new version is out."
+   ],
+   "f": [
+    "The hotkey countdown ran during the animation, so by its end the screen showed the wrong number.",
+    "If a player was finished off after being downed, friends saw them in their raid for about 2 minutes. Now they leave the raid after 30 seconds.",
+    "The frame overlapped the avatar.",
+    "The status dot of friends didn't use its own color.",
+    "The scrollbar in Appearance can be dragged with the mouse."
+   ]
+  },
+  "de": {
+   "n": [
+    "Nachrichten, Gruppeneinladungen, Bereit und der Start des Countdowns kommen in Sekundenbruchteilen an. Vorher warteten sie auf die nächste Serverabfrage, im Spiel bis zu 20 Sekunden.",
+    "Die App hält eine Verbindung zum Server, statt für jede Anfrage eine neue zu öffnen. Jede Aktion geht schneller raus, besonders bei schlechter Verbindung.",
+    "Unter Windows 11 läuft die Verbindung über HTTP/3. Das hilft, wenn der Anbieter normale Verbindungen abbricht.",
+    "Der Server stellt seine Antwort schneller zusammen: unabhängige Prüfungen laufen gleichzeitig, nicht nacheinander.",
+    "Das Senden einer Nachricht wartet nicht mehr, bis ein fremdes Profil oder Avatare geladen sind.",
+    "Die eigene Nachricht im Gruppenchat ist sofort zu sehen. Wurde sie nicht gesendet, kommt der Text zurück ins Eingabefeld und geht nicht verloren.",
+    "Bereit wird sofort beim Klicken markiert.",
+    "Das Gruppenfenster lässt sich über dem Spiel anheften, wie der Direktchat.",
+    "Ein Gruppenmitglied, das nicht in deiner Freundesliste ist, aber im selben Raid, erscheint im Freunde-Overlay mit goldenem Rahmen.",
+    "Ein vom Anführer blockierter Spieler kann der Gruppe nicht per Code beitreten.",
+    "Avatarrahmen, 14 Stück. Sichtbar im Profil, in der Freundesliste und im Mini-Profil.",
+    "16 neue Profilhintergründe und 12 Hintergründe für den Direktchat.",
+    "Im Profil kann man vor und zurück gehen: Pfeile oben, Rücktaste, seitliche Maustasten. F5 lädt die Seite neu.",
+    "Profilkommentare werden direkt im Block geschrieben, mit Emojis.",
+    "Farbige Emojis im Eingabefeld. Eine Nachricht nur aus Emojis wird größer angezeigt.",
+    "Abzeichen neben dem Nickname im Direktchat, mit Hinweis beim Darüberfahren.",
+    "Das angeheftete Overlay zeigt neue Nachrichten und eine neue Version an."
+   ],
+   "f": [
+    "Der Countdown per Hotkey lief während der Animation, an ihrem Ende stand die falsche Zahl auf dem Bildschirm.",
+    "Wurde ein Spieler nach dem Niederschlag erledigt, sahen ihn Freunde noch etwa 2 Minuten in ihrem Raid. Jetzt verlässt er den Raid nach 30 Sekunden.",
+    "Der Rahmen überdeckte den Avatar.",
+    "Der Statuspunkt bei Freunden nahm nicht seine eigene Farbe an.",
+    "Die Bildlaufleiste unter Darstellung lässt sich mit der Maus ziehen."
+   ]
+  }
+ },
+ {
   "v": "2.8.2",
   "d": "2026-12-10",
   "ru": {
