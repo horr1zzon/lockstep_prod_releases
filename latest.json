@@ -1,8 +1,8 @@
 {
   "version": "2.9.1",
-  "build": 5,
+  "build": 6,
   "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.1.exe",
   "stats": "https://api.cadentastudio.com",
   "notes": "Звуки уведомлений тише по умолчанию. Ползунки стрелками и колесиком. Английские карты.",
-  "sha256": "917d71e6d0dd95329b1545826603a9ab7755bc0cb72f768844bde1cf4b849aa9"
+  "sha256": "defb2301a640a7fd6127c53a940e04329bc6d404d1188c7507e4b74fa0c27273"
 }
