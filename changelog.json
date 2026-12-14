@@ -1,5 +1,36 @@
 [
  {
+  "v": "2.9.1",
+  "d": "2026-12-14",
+  "ru": {
+   "n": [
+    "Изменена громкость звуков уведомлений по умолчанию: 40% вместо 100%. У тех, кто громкость не менял, она станет 40% после обновления. Если громкость уже настроена под себя, она останется прежней.",
+    "Добавлено управление ползунками с клавиатуры и мыши. Стрелки ← и → двигают ползунок на 1%, при удержании быстрее. Колесико мыши над ползунком двигает его на 1% за 1 прокрут."
+   ],
+   "f": [
+    "У звука «Новая награда» не получалось ввести громкость вручную."
+   ]
+  },
+  "en": {
+   "n": [
+    "Changed the default volume of notification sounds: 40% instead of 100%. If you never changed the volume, it becomes 40% after the update. If you already set your own volume, it stays the same.",
+    "Sliders can now be moved with the keyboard and mouse. The ← and → arrows move a slider by 1%, faster when held. The mouse wheel over a slider moves it by 1% per notch."
+   ],
+   "f": [
+    "The New award sound volume could not be entered manually."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Standardlautstärke der Benachrichtigungstöne wurde geändert: 40% statt 100%. Wer die Lautstärke nie geändert hat, bekommt nach dem Update 40%. Eine bereits eigene Einstellung bleibt erhalten.",
+    "Schieberegler lassen sich jetzt mit Tastatur und Maus bedienen. Die Pfeiltasten ← und → bewegen den Regler um 1%, beim Gedrückthalten schneller. Das Mausrad über einem Regler bewegt ihn um 1% pro Raste."
+   ],
+   "f": [
+    "Die Lautstärke für den Ton Neue Auszeichnung ließ sich nicht manuell eingeben."
+   ]
+  }
+ },
+ {
   "v": "2.9.0",
   "d": "2026-12-14",
   "ru": {
