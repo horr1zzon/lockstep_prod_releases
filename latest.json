@@ -1,8 +1,8 @@
 {
-  "version": "2.8.8",
+  "version": "2.8.9",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.8.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.8.9.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Новое оформление установщика.",
-  "sha256": "cfc6add04badfbde283715b99737e6f050e770081ec14e8eb7f90a8ffc264af0"
+  "notes": "Группа обновляется у всех сразу: «Готов», отсчёт, чат, выход участника. Быстрее восстановление связи.",
+  "sha256": "c802742fdd0612073c4d2a66cfe1a2cbdb1f9362cbfee55253f8e463ade7d222"
 }
