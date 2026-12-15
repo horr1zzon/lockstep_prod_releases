@@ -1,8 +1,8 @@
 {
   "version": "2.9.1",
-  "build": 10,
+  "build": 11,
   "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.1.exe",
   "stats": "https://api.cadentastudio.com",
   "notes": "Смайлики в комментариях профиля, точные дата и время комментария.",
-  "sha256": "f75f9a9a4c66799b89764571b32bd2c1fb813bb028a32d39f637c640d912d6d3"
+  "sha256": "47a16974f1e0722ff6ce5a2fca3d455c0b9097902879d0fb5734487f3e9592ca"
 }
