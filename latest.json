@@ -1,8 +1,8 @@
 {
   "version": "2.9.3",
-  "build": 1,
+  "build": 2,
   "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.3.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Выбор значка без подписей, исправления профиля.",
-  "sha256": "228200b5a95fd517179b1132711886c0c7468208902c32c5e5a7a0b52c0582df"
+  "notes": "Кнопки фона профиля и приватности перенесены в угол баннера.",
+  "sha256": "24ccf1567e4a22a39005738fec0cf7a56ff0c00012385d6cf820a052afd618a7"
 }
