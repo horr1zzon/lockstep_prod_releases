@@ -1,8 +1,8 @@
 {
-  "version": "2.9.1",
-  "build": 20,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.1.exe",
+  "version": "2.9.2",
+  "build": 1,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.2.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Списки друзей и значков открываются внутри профиля.",
-  "sha256": "f03fdad1e43ddbdbee0841b0c4da69d01c434b1202859fc8c75a804374cfc2f6"
+  "notes": "Новая правка профиля и настройки приватности.",
+  "sha256": "cddd2a8175d0048a8c8eb658dd85aef2f246a6a7137ded861cf3a38b1d12e1c9"
 }
