@@ -1,7 +1,7 @@
 {
   "v": "2.9.3",
-  "build": 12,
-  "url": "https://github.com/horr1zzon/lockstep_prod_releases/raw/main/test/Lockstep-Setup_v2.9.3_b12.exe",
-  "sha256": "3f58f7a37cdc3f67549c194ebd4a35ac860239d84d65b91d84d99b270167aab7",
+  "build": 13,
+  "url": "https://github.com/horr1zzon/lockstep_prod_releases/raw/main/test/Lockstep-Setup_v2.9.3_b13.exe",
+  "sha256": "8e34e45662480f72e8c78c13b8eb65df7aba26a2dc66ada0ae01c50d1a7572d9",
   "notes": "Меню своего ника в профиле и в окне друзей, уведомления, окно «Мои награды»."
 }
