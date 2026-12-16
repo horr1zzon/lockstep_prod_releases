@@ -1,700 +1,773 @@
 [
-  {
-    "v": "2.9.3",
-    "d": "2026-12-15",
-    "ru": {
-      "n": [
-        "Переделано окно выбора значка у ника. Подписи под значками убраны, сами значки стали крупнее. Название и описание видны при наведении, как в окне всех значков."
-      ],
-      "f": [
-        "Панель «Настройки приватности» не была переведена на английский и немецкий.",
-        "Колесо мыши над панелью приватности листало профиль под ней.",
-        "В окне выбора значка подсказка закрывала значки, если они стояли в один ряд.",
-        "Закрытие профиля во время смены панелей могло открыть панель в закрывающемся окне."
-      ]
-    },
-    "en": {
-      "n": [
-        "Nick badge picker reworked. Captions under badges removed, the badges themselves are larger. Name and description show on hover, like in the all badges window."
-      ],
-      "f": [
-        "The Privacy settings panel was not translated into English and German.",
-        "The mouse wheel over the privacy panel scrolled the profile under it.",
-        "In the badge picker the tooltip covered the badges when they were in one row.",
-        "Closing the profile while panels were switching could open a panel in the closing window."
-      ]
-    },
-    "de": {
-      "n": [
-        "Auswahlfenster für Abzeichen am Namen überarbeitet. Beschriftungen unter den Abzeichen entfernt, die Abzeichen sind größer. Name und Beschreibung erscheinen beim Darüberfahren, wie im Fenster mit allen Abzeichen."
-      ],
-      "f": [
-        "Der Bereich Privatsphäre war nicht ins Englische und Deutsche übersetzt.",
-        "Das Mausrad über dem Privatsphäre-Bereich scrollte das Profil darunter.",
-        "Im Abzeichen-Auswahlfenster verdeckte der Hinweis die Abzeichen, wenn sie in einer Reihe standen.",
-        "Das Schließen des Profils während eines Bereichswechsels konnte einen Bereich im schließenden Fenster öffnen."
-      ]
-    }
+ {
+  "v": "2.9.4",
+  "d": "2026-12-16",
+  "ru": {
+   "n": [
+    "Добавлено меню своего ника в профиле и в окне друзей: профиль, правка профиля, награды, «Не беспокоить», друзья, настройки.",
+    "Добавлен колокольчик в верхней панели профиля со счётчиком непрочитанного. В ленте видно новые награды, принятые заявки, комментарии в профиле, ответы на комментарии, пропущенные сообщения, ответы по обратной связи и рассмотренные жалобы.",
+    "Добавлено окно «Мои награды»: все значки, баннеры, фоны и рамки с датой получения.",
+    "На комментарий теперь можно ответить, ник автора подставляется сам.",
+    "Ссылки в комментариях открываются. Ролики YouTube запускаются в отдельном окне программы, без браузера.",
+    "Аватарка и ник автора комментария открывают его профиль.",
+    "Панель настроек приватности стала более компактной.",
+    "При переходе к редактированию профиля пролистанный профиль поднимается наверх.",
+    "Добавлена категория «Обжалование наказания». Из окна блокировки она выбирается сама, причина и дата блокировки подставляются.",
+    "Поле «Текст» в обратной связи переименовано в «Обращение».",
+    "В настройках появилась ссылка на Telegram-канал проекта."
+   ],
+   "f": [
+    "Число рейдов в профиле пересчитано.",
+    "При наведении подсвечивается только то место, где курсор. Раньше один игрок подсвечивался сразу в нескольких блоках.",
+    "Профиль друга больше не становится пустым после ответа на комментарий.",
+    "Кнопка «Обновить» во всплывающем окне больше не закрывает его без загрузки.",
+    "После блокировки программа больше не мешает работать с рабочим столом и закрывается сама.",
+    "Поля только для чтения в обратной связи больше не принимают курсор."
+   ]
   },
-  {
-    "v": "2.9.2",
-    "d": "2026-12-15",
-    "ru": {
-      "n": [
-        "Переделана правка профиля. «О себе» правится прямо в блоке, по значку карандаша. Рамка аватара меняется кисточкой рядом с аватаркой, значки у ника меняются кисточкой в их плашке. Раньше для этого были отдельные кнопки, а рамка менялась нажатием на аватарку.",
-        "Добавлены настройки приватности в одной панели: кто видит список друзей, привязанные аккаунты, частых напарников, комментарии и кто может их оставлять. Раньше выбор стоял поверх каждого блока.",
-        "Список друзей в профиле теперь показывает до 300 друзей, раньше 40. Открывается по «и ещё N» в блоке «Друзья».",
-        "Добавлено окно со всеми значками игрока, по «все N» у витрины значков. Название и описание значка видны при наведении.",
-        "Списки друзей, значков и настройки приватности открываются внутри окна профиля. Открыто всегда что-то одно, нажатие в любом месте профиля или Esc закрывает.",
-        "В списках друзей профиля видны значки у никнейма.",
-        "У комментариев в профиле указаны точные дата и время по вашему часовому поясу.",
-        "Уведомление о сообщении в личные сообщения или чате группы приходит, если окно чата свёрнуто, закрыто другими окнами или открыто, но не активно. Раньше в этих случаях уведомления не было.",
-        "Звуки уведомлений больше не накладываются друг на друга: новый звук начинается сразу, прежний затихает. Звук из одного чата звучит не чаще раза в 1,5 секунды.",
-        "Звук теперь есть и при новом сообщении в уже показанной карточке уведомления.",
-        "В уведомлении о получении личного сообщения добавлена кнопка «Ответить», у чата группы кнопка «Открыть», название и значок группы.",
-        "Вторая галочка «прочитано» ставится сразу, как только друг открыл чат.",
-        "Громкость звуков уведомлений по умолчанию снижена до 40% (если настраивали под себя - ничего не поменяется).",
-        "В чате группы свои сообщения стоят справа на лёгкой подложке. У каждого участника ник своего постоянного цвета.",
-        "Группа показывается в списке друзей отдельной строкой сверху, с числом непрочитанных.",
-        "Крестик окна группы спрашивает, покинуть группу или свернуть окно.",
-        "В меню трея добавлен пункт «Открыть группу».",
-        "Все 225 смайликов перерисованы в стиле Lockstep и рисуются чётче, без размытия при уменьшении.",
-        "Меню трея переделано: пункты «Мой профиль», «Друзья», «Настройки», плитки с анимацией нажатия.",
-        "Добавлена клавиша Ctrl+Alt+U, чтобы открыть список друзей. Меняется во вкладке «Управление».",
-        "Ползунки в настройках двигаются стрелками на клавиатуре и колесиком мыши."
-      ],
-      "f": [
-        "В комментариях работают смайлики, раньше кнопка не открывала панель.",
-        "Друг в одном рейде больше не пропадает с оверлея на несколько секунд.",
-        "В окнах выбора больше не показываются недоступные баннеры, рамки и фоны."
-      ]
-    },
-    "en": {
-      "n": [
-        "Profile editing reworked. “About me” is edited right in its block with the pencil icon. The avatar frame is changed with the brush next to the avatar, nick badges with the brush on their plaque. Before, these had separate buttons and the frame was changed by clicking the avatar.",
-        "Privacy settings added in one panel: who sees your friends list, linked accounts, frequent teammates, comments, and who can post comments. Before, the choice was shown on top of each block.",
-        "The friends list in a profile now shows up to 300 friends instead of 40. It opens with “and N more” in the Friends block.",
-        "Added a window with all of a player’s badges, opened with “all N” at the badge showcase. Badge name and description show on hover.",
-        "Friends, badges and privacy settings open inside the profile window. Only one is open at a time, a click anywhere in the profile or Esc closes it.",
-        "Friends lists in profiles show badges next to nicknames.",
-        "Profile comments show the exact date and time in your time zone.",
-        "A notification for a direct message or group chat message now arrives when the chat window is minimized, covered by other windows, or open but not active. Before, there was no notification in these cases.",
-        "Notification sounds no longer overlap: a new sound starts right away and the previous one fades out. Sounds from the same chat play no more than once every 1.5 seconds.",
-        "A sound now also plays for a new message in a notification card that is already shown.",
-        "Direct message notifications got a Reply button, group chat notifications got an Open button, the group name and icon.",
-        "The second “read” check mark appears as soon as your friend opens the chat.",
-        "Default notification sound volume lowered to 40% (if you set your own volume, nothing changes).",
-        "In group chat your own messages are on the right on a light background. Each member’s nick has its own constant color.",
-        "The group is shown in the friends list as a separate row at the top, with the unread count.",
-        "The group window’s close button asks whether to leave the group or minimize the window.",
-        "Added “Open group” to the tray menu.",
-        "All 225 emoji redrawn in the Lockstep style and drawn sharper, without blur when scaled down.",
-        "Tray menu reworked: My profile, Friends, Settings, tiles with a press animation.",
-        "Added Ctrl+Alt+U to open the friends list. It can be changed on the Controls tab.",
-        "Sliders in settings can be moved with the arrow keys and the mouse wheel."
-      ],
-      "f": [
-        "Emoji work in profile comments; before, the button did not open the panel.",
-        "A friend in the same raid no longer disappears from the overlay for a few seconds.",
-        "Picker windows no longer show unavailable banners, frames and backgrounds."
-      ]
-    },
-    "de": {
-      "n": [
-        "Profilbearbeitung überarbeitet. „Über mich“ wird direkt im Block über das Stiftsymbol bearbeitet. Der Avatarrahmen wird mit dem Pinsel neben dem Avatar geändert, Abzeichen am Namen mit dem Pinsel auf ihrer Plakette. Vorher gab es dafür eigene Schaltflächen, und der Rahmen wurde per Klick auf den Avatar geändert.",
-        "Privatsphäre-Einstellungen in einem Bereich: wer deine Freundesliste, verknüpfte Konten, häufige Mitspieler und Kommentare sieht und wer kommentieren darf. Vorher stand die Auswahl über jedem Block.",
-        "Die Freundesliste im Profil zeigt jetzt bis zu 300 Freunde statt 40. Sie öffnet sich über „und N weitere“ im Block Freunde.",
-        "Neues Fenster mit allen Abzeichen eines Spielers, geöffnet über „alle N“ an der Abzeichenvitrine. Name und Beschreibung erscheinen beim Darüberfahren.",
-        "Freunde, Abzeichen und Privatsphäre öffnen sich im Profilfenster. Es ist immer nur eins offen, ein Klick irgendwo im Profil oder Esc schließt es.",
-        "Freundeslisten im Profil zeigen Abzeichen neben den Namen.",
-        "Profilkommentare zeigen genaues Datum und Uhrzeit in deiner Zeitzone.",
-        "Eine Benachrichtigung über eine Direktnachricht oder Gruppenchat-Nachricht kommt jetzt auch, wenn das Chatfenster minimiert, von anderen Fenstern verdeckt oder offen, aber nicht aktiv ist. Vorher gab es in diesen Fällen keine Benachrichtigung.",
-        "Benachrichtigungstöne überlagern sich nicht mehr: ein neuer Ton startet sofort, der vorherige klingt aus. Töne aus demselben Chat höchstens einmal alle 1,5 Sekunden.",
-        "Ein Ton erklingt jetzt auch bei einer neuen Nachricht in einer bereits angezeigten Benachrichtigungskarte.",
-        "Benachrichtigungen über Direktnachrichten haben eine Schaltfläche „Antworten“, Gruppenchats eine Schaltfläche „Öffnen“, Gruppenname und Symbol.",
-        "Das zweite Häkchen „gelesen“ erscheint, sobald dein Freund den Chat öffnet.",
-        "Standardlautstärke der Benachrichtigungstöne auf 40% gesenkt (eigene Einstellungen bleiben unverändert).",
-        "Im Gruppenchat stehen eigene Nachrichten rechts auf leichtem Hintergrund. Jedes Mitglied hat eine feste Namensfarbe.",
-        "Die Gruppe erscheint in der Freundesliste als eigene Zeile oben, mit Zahl der ungelesenen Nachrichten.",
-        "Das Schließen-Kreuz des Gruppenfensters fragt, ob du die Gruppe verlassen oder das Fenster minimieren willst.",
-        "Im Tray-Menü gibt es den Punkt „Gruppe öffnen“.",
-        "Alle 225 Emojis im Lockstep-Stil neu gezeichnet und schärfer dargestellt, ohne Unschärfe beim Verkleinern.",
-        "Tray-Menü überarbeitet: Mein Profil, Freunde, Einstellungen, Kacheln mit Klickanimation.",
-        "Neue Taste Strg+Alt+U öffnet die Freundesliste. Änderbar im Tab Steuerung.",
-        "Schieberegler in den Einstellungen lassen sich mit den Pfeiltasten und dem Mausrad bewegen."
-      ],
-      "f": [
-        "Emojis funktionieren in Profilkommentaren; vorher öffnete die Schaltfläche das Feld nicht.",
-        "Ein Freund in derselben Runde verschwindet nicht mehr für ein paar Sekunden vom Overlay.",
-        "Auswahlfenster zeigen keine nicht verfügbaren Banner, Rahmen und Hintergründe mehr."
-      ]
-    }
+  "en": {
+   "n": [
+    "Added a menu on your own nickname in the profile and the friends window: profile, edit profile, awards, Do Not Disturb, friends, settings.",
+    "Added a bell in the profile top bar with an unread counter. The feed shows new awards, accepted requests, comments on your profile, replies to comments, missed messages, feedback replies and reviewed reports.",
+    "Added the My awards window: all badges, banners, backgrounds and frames with the date received.",
+    "You can now reply to a comment, the author's nickname is filled in automatically.",
+    "Links in comments can be opened. YouTube videos play in a separate program window, without a browser.",
+    "The comment author's avatar and nickname open their profile.",
+    "The privacy settings panel is now more compact.",
+    "When you switch to editing, a scrolled profile moves back to the top.",
+    "Added the Ban appeal category. From the ban window it is selected automatically, and the ban reason and date are filled in.",
+    "The Text field in feedback is renamed to Message.",
+    "Settings now have a link to the project's Telegram channel."
+   ],
+   "f": [
+    "Raid count in the profile has been recalculated.",
+    "Hover highlights only the spot under the cursor. Before, one player was highlighted in several blocks at once.",
+    "A friend's profile no longer goes blank after replying to a comment.",
+    "The Update button in the popup no longer closes it without downloading.",
+    "After a ban the program no longer blocks the desktop and closes on its own.",
+    "Read-only fields in feedback no longer take the cursor."
+   ]
   },
-  {
-    "v": "2.9.1",
-    "d": "2026-12-14",
-    "ru": {
-      "n": [
-        "Изменена громкость звуков уведомлений по умолчанию: 40% вместо 100%. У тех, кто громкость не менял, она станет 40% после обновления. Если громкость уже настроена под себя, она останется прежней.",
-        "Добавлено управление ползунками с клавиатуры и мыши. Стрелки ← и → двигают ползунок на 1%, при удержании быстрее. Колесико мыши над ползунком двигает его на 1% за 1 прокрут."
-      ],
-      "f": [
-        "У звука «Новая награда» не получалось ввести громкость вручную."
-      ]
-    },
-    "en": {
-      "n": [
-        "Changed the default volume of notification sounds: 40% instead of 100%. If you never changed the volume, it becomes 40% after the update. If you already set your own volume, it stays the same.",
-        "Sliders can now be moved with the keyboard and mouse. The ← and → arrows move a slider by 1%, faster when held. The mouse wheel over a slider moves it by 1% per notch."
-      ],
-      "f": [
-        "The New award sound volume could not be entered manually."
-      ]
-    },
-    "de": {
-      "n": [
-        "Die Standardlautstärke der Benachrichtigungstöne wurde geändert: 40% statt 100%. Wer die Lautstärke nie geändert hat, bekommt nach dem Update 40%. Eine bereits eigene Einstellung bleibt erhalten.",
-        "Schieberegler lassen sich jetzt mit Tastatur und Maus bedienen. Die Pfeiltasten ← und → bewegen den Regler um 1%, beim Gedrückthalten schneller. Das Mausrad über einem Regler bewegt ihn um 1% pro Raste."
-      ],
-      "f": [
-        "Die Lautstärke für den Ton Neue Auszeichnung ließ sich nicht manuell eingeben."
-      ]
-    }
-  },
-  {
-    "v": "2.9.0",
-    "d": "2026-12-14",
-    "ru": {
-      "n": [
-        "Переделана доставка изменений в группе. Раньше «Готов», смена секунд отсчёта и сообщения в чате доходили до остальных за 3-4 секунды. Теперь сервер отправляет изменение всем участникам сразу, вместе с данными, без лишнего запроса.",
-        "Выход участника из группы виден остальным сразу. Раньше на это могло уйти до полутора минут.",
-        "Ускорена доставка приглашений в группу. Раньше вне группы приглашение могло ждать до минуты.",
-        "Изменено поведение группы при исключении. Если лидер исключил последнего участника, группа больше не расформировывается. Она остаётся, пока лидер сам не выйдет или не расформирует её.",
-        "Изменено ожидание ответа сервера: 6 секунд вместо 16, повтор через 2, 5 и 10 секунд. Раньше после нескольких сбоев программа переходила на запрос раз в минуту.",
-        "Обрыв соединения теперь замечается за 25 секунд вместо 70, переподключение идёт сразу.",
-        "Обновлено оформление установщика: с логотипом и текстом после ребрендинга."
-      ],
-      "f": [
-        "Исправлен старт отсчёта. Раньше у участника 10 секунд могли начаться с 6: команда приходила к нему позже, чем к лидеру. Теперь сервер сначала получает ответ от пользователя, и только потом назначает общее время. Отсчёт у всех идёт с одного числа.",
-        "Строки про старт и остановку отсчёта в журнале программы писались нечитаемыми символами."
-      ]
-    },
-    "en": {
-      "n": [
-        "Reworked how group changes are delivered. Before, Ready, countdown seconds and chat messages reached the others in 3-4 seconds. Now the server sends each change to all members right away, together with the data, without an extra request.",
-        "When a member leaves the group, the others see it right away. Before, it could take up to a minute and a half.",
-        "Group invites arrive faster. Before, outside a group an invite could wait up to a minute.",
-        "Changed what happens on kick. If the leader kicks the last member, the group is no longer disbanded. It stays until the leader leaves or disbands it.",
-        "Changed the server response wait: 6 seconds instead of 16, retries after 2, 5 and 10 seconds. Before, after a few failures the app switched to one request per minute.",
-        "A dropped connection is now noticed in 25 seconds instead of 70, and it reconnects right away.",
-        "Updated the installer design: new logo and text after the rebranding."
-      ],
-      "f": [
-        "Fixed the countdown start. Before, a member's 10 seconds could start from 6: the command reached them later than the leader. Now the server first gets a reply from each player and only then sets the common start time. The countdown starts from the same number for everyone.",
-        "Countdown start and stop lines in the app log were written as unreadable characters."
-      ]
-    },
-    "de": {
-      "n": [
-        "Die Übertragung von Änderungen in der Gruppe wurde überarbeitet. Bisher kamen Bereit, die Countdown-Sekunden und Chatnachrichten nach 3-4 Sekunden bei den anderen an. Jetzt sendet der Server jede Änderung sofort mit den Daten an alle Mitglieder, ohne zusätzliche Anfrage.",
-        "Verlässt ein Mitglied die Gruppe, sehen es die anderen sofort. Bisher konnte das bis zu anderthalb Minuten dauern.",
-        "Gruppeneinladungen kommen schneller an. Bisher konnte eine Einladung außerhalb einer Gruppe bis zu einer Minute warten.",
-        "Das Verhalten beim Entfernen wurde geändert. Entfernt der Anführer das letzte Mitglied, wird die Gruppe nicht mehr aufgelöst. Sie bleibt bestehen, bis der Anführer sie verlässt oder auflöst.",
-        "Die Wartezeit auf den Server wurde geändert: 6 Sekunden statt 16, neue Versuche nach 2, 5 und 10 Sekunden. Bisher wechselte die App nach einigen Fehlern zu einer Anfrage pro Minute.",
-        "Ein Verbindungsabbruch wird jetzt nach 25 statt 70 Sekunden erkannt, die Verbindung wird sofort neu aufgebaut.",
-        "Das Design des Installationsprogramms wurde aktualisiert: neues Logo und Text nach dem Rebranding."
-      ],
-      "f": [
-        "Der Start des Countdowns wurde korrigiert. Bisher konnten die 10 Sekunden bei einem Mitglied bei 6 beginnen: Der Befehl kam später an als beim Anführer. Jetzt wartet der Server zuerst auf die Antwort jedes Spielers und legt erst dann die gemeinsame Startzeit fest. Der Countdown beginnt bei allen mit derselben Zahl.",
-        "Die Zeilen zu Start und Stopp des Countdowns im Protokoll der App wurden als unlesbare Zeichen geschrieben."
-      ]
-    }
-  },
-  {
-    "v": "2.8.7",
-    "d": "2026-12-14",
-    "ru": {
-      "n": [
-        "Сообщения, приглашения в группу, «Готов» и старт отсчёта приходят за доли секунды. Раньше они ждали следующего опроса сервера, в игре до 20 секунд.",
-        "Программа держит одно соединение с сервером, а не открывает новое на каждый запрос. Каждое действие уходит быстрее, особенно при плохой связи.",
-        "На Windows 11 связь идёт по HTTP/3. Это выручает, когда провайдер рвёт обычные соединения.",
-        "Сервер собирает ответ быстрее: независимые проверки идут одновременно, а не по очереди.",
-        "Отправка сообщения больше не ждёт, пока загрузится чужой профиль или аватарки.",
-        "Своё сообщение в чате группы видно сразу. Если не ушло, текст возвращается в поле, а не пропадает.",
-        "«Готов» отмечается сразу при нажатии.",
-        "Окно группы можно закрепить поверх игры, как личный чат.",
-        "Участник группы, который не в друзьях, но в одном рейде с вами, виден на оверлее друзей в золотой рамке.",
-        "Игрок, которого заблокировал лидер, не может войти в группу по коду.",
-        "Рамки аватара, 14 штук. Видны в профиле, в списке друзей и в мини-профиле.",
-        "16 новых фонов профиля и 12 фонов личного чата.",
-        "В профиле можно переходить назад и вперёд: стрелки вверху, Backspace, боковые кнопки мыши. F5 обновляет страницу.",
-        "Комментарии в профиле пишутся прямо в блоке, со смайликами.",
-        "Цветные смайлики в поле ввода. Сообщение только из смайликов показывается крупнее.",
-        "Значки у ника в личном чате, с подсказкой при наведении.",
-        "На закреплённом оверлее видно, что пришли новые сообщения или вышла новая версия."
-      ],
-      "f": [
-        "Отсчёт по горячей клавише шёл во время анимации, и к её концу на экране было не то число.",
-        "Если игрока добили после нока, друзья около 2 минут видели его в своём рейде. Теперь он выходит из рейда через 30 секунд.",
-        "Рамка наезжала на аватарку.",
-        "Точка статуса у друзей не брала свой цвет.",
-        "Полосу прокрутки во «Внешнем виде» можно тянуть мышью."
-      ]
-    },
-    "en": {
-      "n": [
-        "Messages, group invites, Ready and the countdown start arrive in a fraction of a second. Before, they waited for the next server poll, up to 20 seconds in game.",
-        "The app keeps one connection to the server instead of opening a new one for every request. Every action goes out faster, especially on a poor connection.",
-        "On Windows 11 the connection uses HTTP/3. This helps when your provider drops regular connections.",
-        "The server builds its reply faster: independent checks run at the same time, not one after another.",
-        "Sending a message no longer waits for someone's profile or avatars to load.",
-        "Your own message in the group chat shows up right away. If it didn't go through, the text goes back into the input field instead of getting lost.",
-        "Ready is marked as soon as you press it.",
-        "The group window can be pinned on top of the game, like a direct chat.",
-        "A group member who is not your friend but is in the same raid shows up on the friends overlay with a gold frame.",
-        "A player blocked by the leader can't join the group by code.",
-        "Avatar frames, 14 of them. Shown in the profile, the friends list and the mini profile.",
-        "16 new profile backgrounds and 12 direct chat backgrounds.",
-        "You can go back and forward in profiles: arrows at the top, Backspace, side mouse buttons. F5 refreshes the page.",
-        "Profile comments are written right in the block, with emoji.",
-        "Color emoji in the input field. A message made only of emoji is shown larger.",
-        "Badges next to the nickname in direct chat, with a tooltip on hover.",
-        "The locked overlay shows when new messages arrive or a new version is out."
-      ],
-      "f": [
-        "The hotkey countdown ran during the animation, so by its end the screen showed the wrong number.",
-        "If a player was finished off after being downed, friends saw them in their raid for about 2 minutes. Now they leave the raid after 30 seconds.",
-        "The frame overlapped the avatar.",
-        "The status dot of friends didn't use its own color.",
-        "The scrollbar in Appearance can be dragged with the mouse."
-      ]
-    },
-    "de": {
-      "n": [
-        "Nachrichten, Gruppeneinladungen, Bereit und der Start des Countdowns kommen in Sekundenbruchteilen an. Vorher warteten sie auf die nächste Serverabfrage, im Spiel bis zu 20 Sekunden.",
-        "Die App hält eine Verbindung zum Server, statt für jede Anfrage eine neue zu öffnen. Jede Aktion geht schneller raus, besonders bei schlechter Verbindung.",
-        "Unter Windows 11 läuft die Verbindung über HTTP/3. Das hilft, wenn der Anbieter normale Verbindungen abbricht.",
-        "Der Server stellt seine Antwort schneller zusammen: unabhängige Prüfungen laufen gleichzeitig, nicht nacheinander.",
-        "Das Senden einer Nachricht wartet nicht mehr, bis ein fremdes Profil oder Avatare geladen sind.",
-        "Die eigene Nachricht im Gruppenchat ist sofort zu sehen. Wurde sie nicht gesendet, kommt der Text zurück ins Eingabefeld und geht nicht verloren.",
-        "Bereit wird sofort beim Klicken markiert.",
-        "Das Gruppenfenster lässt sich über dem Spiel anheften, wie der Direktchat.",
-        "Ein Gruppenmitglied, das nicht in deiner Freundesliste ist, aber im selben Raid, erscheint im Freunde-Overlay mit goldenem Rahmen.",
-        "Ein vom Anführer blockierter Spieler kann der Gruppe nicht per Code beitreten.",
-        "Avatarrahmen, 14 Stück. Sichtbar im Profil, in der Freundesliste und im Mini-Profil.",
-        "16 neue Profilhintergründe und 12 Hintergründe für den Direktchat.",
-        "Im Profil kann man vor und zurück gehen: Pfeile oben, Rücktaste, seitliche Maustasten. F5 lädt die Seite neu.",
-        "Profilkommentare werden direkt im Block geschrieben, mit Emojis.",
-        "Farbige Emojis im Eingabefeld. Eine Nachricht nur aus Emojis wird größer angezeigt.",
-        "Abzeichen neben dem Nickname im Direktchat, mit Hinweis beim Darüberfahren.",
-        "Das angeheftete Overlay zeigt neue Nachrichten und eine neue Version an."
-      ],
-      "f": [
-        "Der Countdown per Hotkey lief während der Animation, an ihrem Ende stand die falsche Zahl auf dem Bildschirm.",
-        "Wurde ein Spieler nach dem Niederschlag erledigt, sahen ihn Freunde noch etwa 2 Minuten in ihrem Raid. Jetzt verlässt er den Raid nach 30 Sekunden.",
-        "Der Rahmen überdeckte den Avatar.",
-        "Der Statuspunkt bei Freunden nahm nicht seine eigene Farbe an.",
-        "Die Bildlaufleiste unter Darstellung lässt sich mit der Maus ziehen."
-      ]
-    }
-  },
-  {
-    "v": "2.8.2",
-    "d": "2026-12-10",
-    "ru": {
-      "n": [
-        "Поиск игроков открывается прямо в окне друзей, без отдельного окна."
-      ],
-      "f": [
-        "После удаления через Windows программа могла остаться открытой."
-      ]
-    },
-    "en": {
-      "n": [
-        "Player search opens right in the friends window, no separate window."
-      ],
-      "f": [
-        "After uninstalling through Windows the app could stay open."
-      ]
-    },
-    "de": {
-      "n": [
-        "Die Spielersuche öffnet sich direkt im Freundesfenster, ohne eigenes Fenster."
-      ],
-      "f": [
-        "Nach der Deinstallation über Windows konnte die App geöffnet bleiben."
-      ]
-    }
-  },
-  {
-    "v": "2.8.1",
-    "d": "2026-12-10",
-    "ru": {
-      "n": [
-        "Сообщения группы, уведомления и ошибки сервера теперь на английском и немецком.",
-        "Перед установкой обновление проверяется: повреждённый файл не запустится."
-      ],
-      "f": [
-        "Приглашение в группу закрывалось само через несколько секунд.",
-        "Если сообщение в чате не отправилось, текст больше не пропадает.",
-        "Программа могла предложить уже убранную версию, если вышла ещё более новая."
-      ]
-    },
-    "en": {
-      "n": [
-        "Group messages, notifications and server errors are now in English and German.",
-        "Updates are checked before installing: a damaged file won't run."
-      ],
-      "f": [
-        "A group invite closed by itself after a few seconds.",
-        "If a chat message fails to send, its text is no longer lost.",
-        "The app could offer an older version that was already removed when a newer one was out."
-      ]
-    },
-    "de": {
-      "n": [
-        "Gruppennachrichten, Benachrichtigungen und Serverfehler gibt es jetzt auf Englisch und Deutsch.",
-        "Updates werden vor der Installation geprüft: Eine beschädigte Datei startet nicht."
-      ],
-      "f": [
-        "Eine Gruppeneinladung schloss sich nach wenigen Sekunden von selbst.",
-        "Wenn eine Chatnachricht nicht gesendet wird, geht ihr Text nicht mehr verloren.",
-        "Die App konnte eine bereits entfernte Version anbieten, obwohl eine neuere erschienen war."
-      ]
-    }
-  },
-  {
-    "v": "2.8.0",
-    "d": "2026-12-10",
-    "ru": {
-      "n": [
-        "Новый значок «Пчёлка».",
-        "Чат с другом открывается двойным щелчком по его строке в списке."
-      ],
-      "f": [
-        "Панель смайликов закрывалась после выбора смайлика."
-      ]
-    },
-    "en": {
-      "n": [
-        "New \"Bee\" badge.",
-        "Double-click a friend in the list to open the chat."
-      ],
-      "f": [
-        "The emoji panel closed after picking an emoji."
-      ]
-    },
-    "de": {
-      "n": [
-        "Neues Abzeichen „Biene“.",
-        "Doppelklick auf einen Freund in der Liste öffnet den Chat."
-      ],
-      "f": [
-        "Das Emoji-Fenster schloss sich nach der Auswahl eines Emojis."
-      ]
-    }
-  },
-  {
-    "v": "2.7.9",
-    "d": "2026-12-09",
-    "ru": {
-      "f": [
-        "Время в рейде сбрасывалось на ноль, если код рейда пропадал с экрана (открыта карта или инвентарь) или программу перезапускали посреди рейда. Такой рейд ещё и засчитывался в статистику дважды."
-      ]
-    },
-    "en": {
-      "f": [
-        "Raid time reset to zero when the raid code disappeared from the screen (map or inventory open) or the app was restarted mid-raid. Such a raid was also counted twice in the stats."
-      ]
-    },
-    "de": {
-      "f": [
-        "Die Raidzeit wurde auf null gesetzt, wenn der Raidcode vom Bildschirm verschwand (Karte oder Inventar offen) oder die App mitten im Raid neu gestartet wurde. Ein solcher Raid wurde außerdem doppelt gezählt."
-      ]
-    }
-  },
-  {
-    "v": "2.7.8",
-    "d": "2026-12-09",
-    "ru": {
-      "n": [
-        "Новые смайлики: больше 200 штук, по вкладкам «Часто», «Лица», «Жесты», «Игра», «Сердца и праздник», «Символы». Во вкладке «Часто» те, что вы выбираете чаще всего.",
-        "Смайлики в сообщениях и реакциях выглядят одинаково у всех, на Windows 10 и 11."
-      ],
-      "f": [
-        "Статус «в игре» мог включиться без запущенной игры."
-      ]
-    },
-    "en": {
-      "n": [
-        "New emoji: more than 200, sorted into tabs Frequent, Faces, Gestures, Game, Hearts and party, Symbols. The Frequent tab shows the ones you pick most.",
-        "Emoji in messages and reactions look the same for everyone, on Windows 10 and 11."
-      ],
-      "f": [
-        "The \"in game\" status could turn on without the game running."
-      ]
-    },
-    "de": {
-      "n": [
-        "Neue Emojis: mehr als 200, in den Tabs Häufig, Gesichter, Gesten, Spiel, Herzen und Feier, Symbole. Unter Häufig stehen die, die du am meisten wählst.",
-        "Emojis in Nachrichten und Reaktionen sehen bei allen gleich aus, unter Windows 10 und 11."
-      ],
-      "f": [
-        "Der Status „im Spiel“ konnte sich ohne laufendes Spiel einschalten."
-      ]
-    }
-  },
-  {
-    "v": "2.7.7",
-    "d": "2026-12-09",
-    "ru": {
-      "n": [
-        "Секунды отсчёта в группе можно ввести вручную: нажмите на число."
-      ],
-      "f": [
-        "Кнопки + и − у отсчёта срабатывали с задержкой при быстрых нажатиях.",
-        "Сообщение «Приглашение отправлено» пряталось за чатом."
-      ]
-    },
-    "en": {
-      "n": [
-        "You can type the countdown seconds in a group: click the number."
-      ],
-      "f": [
-        "The + and − countdown buttons lagged when pressed quickly.",
-        "The \"Invite sent\" message was hidden behind the chat."
-      ]
-    },
-    "de": {
-      "n": [
-        "Die Countdown-Sekunden in der Gruppe lassen sich eintippen: auf die Zahl klicken."
-      ],
-      "f": [
-        "Die Tasten + und − beim Countdown reagierten bei schnellem Drücken verzögert.",
-        "Die Meldung „Einladung gesendet“ war hinter dem Chat versteckt."
-      ]
-    }
-  },
-  {
-    "v": "2.7.6",
-    "d": "2026-12-09",
-    "ru": {
-      "n": [
-        "Чат с друзьями. Кнопка у ника в списке друзей или «Написать сообщение» в меню друга. История хранится неделю.",
-        "Новые сообщения видно по метке у ника и красной точке на оверлее.",
-        "Звать в группу можно прямо из окна группы, со списком друзей и поиском. Приглашение можно отменить.",
-        "Приглашение действует 5 минут. Тем, кто в рейде, оно не вылезает поверх игры, а приходит в чат.",
-        "Если закрыть программу, будучи в группе, вы из неё выйдете. Перед этим программа спросит.",
-        "Кто не в сети больше 20 минут, выходит из группы. Лидерство переходит другому.",
-        "Когда выходит новая версия, программа показывает окно справа внизу (не в рейде), на оверлее строка «Доступна» с номером версии, в трее значок с точкой и пункт «Обновить».",
-        "Новые кнопки в окнах группы, чата и друзей."
-      ]
-    },
-    "en": {
-      "n": [
-        "Chat with friends. Button next to the nick in the friends list or \"Send a message\" in the friend menu. History is kept for a week.",
-        "New messages show as a badge next to the nick and a red dot on the overlay.",
-        "Invite to a group right from the group window, with a friends list and search. Invites can be cancelled.",
-        "An invite lasts 5 minutes. Friends in a raid get it in the chat instead of a popup over the game.",
-        "Closing the app while in a group makes you leave it. The app asks first.",
-        "Anyone offline for more than 20 minutes leaves the group. Leadership passes to someone else.",
-        "When a new version is out, the app shows a window in the bottom right (not during a raid), the overlay says \"Available\", and the tray icon gets a dot and an \"Update\" item.",
-        "New buttons in the group, chat and friends windows."
-      ]
-    },
-    "de": {
-      "n": [
-        "Chat mit Freunden. Taste neben dem Nick in der Freundesliste oder „Nachricht schreiben“ im Freundesmenü. Der Verlauf bleibt eine Woche.",
-        "Neue Nachrichten erkennt man an einem Zähler am Nick und einem roten Punkt im Overlay.",
-        "In eine Gruppe einladen geht direkt im Gruppenfenster, mit Freundesliste und Suche. Einladungen lassen sich zurückziehen.",
-        "Eine Einladung gilt 5 Minuten. Wer im Raid ist, bekommt sie im Chat statt als Fenster über dem Spiel.",
-        "Wer die App in einer Gruppe schließt, verlässt die Gruppe. Die App fragt vorher.",
-        "Wer länger als 20 Minuten offline ist, verlässt die Gruppe. Die Leitung geht an jemand anderen.",
-        "Wenn eine neue Version erscheint, zeigt die App unten rechts ein Fenster (nicht im Raid), im Overlay steht „Verfügbar“, das Tray-Symbol bekommt einen Punkt und den Punkt „Aktualisieren“.",
-        "Neue Tasten in den Fenstern Gruppe, Chat und Freunde."
-      ]
-    }
-  },
-  {
-    "v": "2.7.5",
-    "d": "2026-12-09",
-    "ru": {
-      "n": [
-        "Во «Внешнем виде» появился раздел «Обратный отсчёт»: шрифт, размер и цвета отсчёта настраиваются отдельно. Что не настроено, берётся у таймера.",
-        "Обновления скачиваются с сайта lockstep.cadentastudio.com.",
-        "Меньше запросов к серверу, когда в группе ничего не происходит."
-      ]
-    },
-    "en": {
-      "n": [
-        "Appearance has a new Countdown section: font, size and colors of the countdown are set separately. Anything not set is taken from the timer.",
-        "Updates are downloaded from lockstep.cadentastudio.com.",
-        "Fewer requests to the server when nothing is happening in the group."
-      ]
-    },
-    "de": {
-      "n": [
-        "Im Aussehen gibt es den neuen Bereich Countdown: Schrift, Größe und Farben werden getrennt eingestellt. Was nicht eingestellt ist, kommt vom Timer.",
-        "Updates werden von lockstep.cadentastudio.com heruntergeladen.",
-        "Weniger Anfragen an den Server, wenn in der Gruppe nichts passiert."
-      ]
-    }
-  },
-  {
-    "v": "2.7.3",
-    "d": "2026-12-08",
-    "ru": {
-      "n": [
-        "Переключение между таймером и обратным отсчётом с анимацией."
-      ]
-    },
-    "en": {
-      "n": [
-        "Switching between the timer and the countdown is now animated."
-      ]
-    },
-    "de": {
-      "n": [
-        "Der Wechsel zwischen Timer und Countdown ist jetzt animiert."
-      ]
-    }
-  },
-  {
-    "v": "2.7.2",
-    "d": "2026-12-08",
-    "ru": {
-      "n": [
-        "Обратный отсчёт на оверлее: Ctrl+Alt+C - переключить, Ctrl+Alt+X - старт и стоп.",
-        "В группе отсчёт запускает лидер, у всех участников он идёт одновременно.",
-        "Горячие клавиши в настройках разбиты по блокам."
-      ]
-    },
-    "en": {
-      "n": [
-        "Countdown on the overlay: Ctrl+Alt+C to switch, Ctrl+Alt+X to start and stop.",
-        "In a group the leader starts the countdown and it runs for everyone at the same time.",
-        "Hotkeys in the settings are grouped into sections."
-      ]
-    },
-    "de": {
-      "n": [
-        "Countdown im Overlay: Strg+Alt+C zum Umschalten, Strg+Alt+X zum Starten und Stoppen.",
-        "In einer Gruppe startet der Leiter den Countdown, er läuft bei allen gleichzeitig.",
-        "Tastenkürzel in den Einstellungen sind in Bereiche gegliedert."
-      ]
-    }
-  },
-  {
-    "v": "2.7.1",
-    "d": "2026-12-08",
-    "ru": {
-      "n": [
-        "Смайлики и быстрые реакции в чате группы.",
-        "Вход в группу по коду."
-      ],
-      "f": [
-        "Реакции на сообщения не были видны другим участникам."
-      ]
-    },
-    "en": {
-      "n": [
-        "Emoji and quick reactions in the group chat.",
-        "Joining a group by code."
-      ],
-      "f": [
-        "Reactions to messages were not visible to other members."
-      ]
-    },
-    "de": {
-      "n": [
-        "Emojis und schnelle Reaktionen im Gruppenchat.",
-        "Gruppenbeitritt per Code."
-      ],
-      "f": [
-        "Reaktionen auf Nachrichten waren für andere Mitglieder nicht sichtbar."
-      ]
-    }
-  },
-  {
-    "v": "2.7.0",
-    "d": "2026-12-08",
-    "ru": {
-      "n": [
-        "Группы: чат, список участников, отметка «Готов» и проверка готовности.",
-        "Лидер может передать лидерство или исключить участника.",
-        "О новой версии программа сообщает уведомлением, когда вы не в рейде."
-      ]
-    },
-    "en": {
-      "n": [
-        "Groups: chat, member list, ready marks and ready check.",
-        "The leader can pass leadership or remove a member.",
-        "The app tells you about a new version with a notification when you are not in a raid."
-      ]
-    },
-    "de": {
-      "n": [
-        "Gruppen: Chat, Mitgliederliste, Bereit-Markierung und Bereitschaftsprüfung.",
-        "Der Leiter kann die Leitung abgeben oder ein Mitglied entfernen.",
-        "Über eine neue Version informiert das Programm per Benachrichtigung, wenn du nicht im Raid bist."
-      ]
-    }
-  },
-  {
-    "v": "2.6.13",
-    "d": "2026-12-08",
-    "ru": {
-      "n": [
-        "Значки у ника в списке друзей и в профиле. Первый - «Бета-тестер»."
-      ]
-    },
-    "en": {
-      "n": [
-        "Badges next to the nickname in the friends list and in the profile. The first one is Beta tester."
-      ]
-    },
-    "de": {
-      "n": [
-        "Abzeichen neben dem Namen in der Freundesliste und im Profil. Das erste ist Betatester."
-      ]
-    }
-  },
-  {
-    "v": "2.6.12",
-    "d": "2026-12-08",
-    "ru": {
-      "n": [
-        "Число заявок в друзья на кнопке друзей у таймера и уведомление о новой заявке."
-      ]
-    },
-    "en": {
-      "n": [
-        "The number of friend requests on the friends button and a notification about a new request."
-      ]
-    },
-    "de": {
-      "n": [
-        "Anzahl der Freundschaftsanfragen auf der Freunde-Taste und eine Benachrichtigung bei neuen Anfragen."
-      ]
-    }
-  },
-  {
-    "v": "2.6.10",
-    "d": "2026-12-07",
-    "ru": {
-      "f": [
-        "При повторном скрытии таймера панель друзей возвращается на прежнее место."
-      ]
-    },
-    "en": {
-      "f": [
-        "When the timer is hidden again, the friends panel returns to where it was."
-      ]
-    },
-    "de": {
-      "f": [
-        "Wird der Timer erneut ausgeblendet, kehrt das Freunde-Panel an seinen Platz zurück."
-      ]
-    }
+  "de": {
+   "n": [
+    "Menü am eigenen Namen im Profil und im Freundesfenster hinzugefügt: Profil, Profil bearbeiten, Auszeichnungen, Nicht stören, Freunde, Einstellungen.",
+    "Glocke in der oberen Leiste des Profils mit Zähler für Ungelesenes hinzugefügt. Im Verlauf stehen neue Auszeichnungen, angenommene Anfragen, Kommentare im Profil, Antworten auf Kommentare, verpasste Nachrichten, Antworten auf Feedback und geprüfte Meldungen.",
+    "Fenster Meine Auszeichnungen hinzugefügt: alle Abzeichen, Banner, Hintergründe und Rahmen mit Datum des Erhalts.",
+    "Auf einen Kommentar kann jetzt geantwortet werden, der Name des Autors wird automatisch eingesetzt.",
+    "Links in Kommentaren lassen sich öffnen. YouTube-Videos laufen in einem eigenen Programmfenster, ohne Browser.",
+    "Avatar und Name des Kommentarautors öffnen sein Profil.",
+    "Der Bereich Privatsphäre-Einstellungen ist kompakter.",
+    "Beim Wechsel zur Bearbeitung springt ein gescrolltes Profil nach oben.",
+    "Kategorie Einspruch gegen Sperre hinzugefügt. Aus dem Sperrfenster wird sie automatisch gewählt, Grund und Datum der Sperre werden eingesetzt.",
+    "Das Feld Text im Feedback heißt jetzt Anliegen.",
+    "In den Einstellungen gibt es einen Link zum Telegram-Kanal des Projekts."
+   ],
+   "f": [
+    "Die Anzahl der Raids im Profil wurde neu berechnet.",
+    "Beim Darüberfahren wird nur die Stelle unter dem Cursor hervorgehoben. Vorher wurde ein Spieler in mehreren Blöcken gleichzeitig hervorgehoben.",
+    "Das Profil eines Freundes wird nach einer Antwort auf einen Kommentar nicht mehr leer.",
+    "Die Schaltfläche Aktualisieren im Popup schließt es nicht mehr ohne Download.",
+    "Nach einer Sperre blockiert das Programm den Desktop nicht mehr und schließt sich selbst.",
+    "Schreibgeschützte Felder im Feedback nehmen keinen Cursor mehr an."
+   ]
   }
+ },
+ {
+  "v": "2.9.3",
+  "d": "2026-12-15",
+  "ru": {
+   "n": [
+    "Переделано окно выбора значка у ника. Подписи под значками убраны, сами значки стали крупнее. Название и описание видны при наведении, как в окне всех значков."
+   ],
+   "f": [
+    "Панель «Настройки приватности» не была переведена на английский и немецкий.",
+    "Колесо мыши над панелью приватности листало профиль под ней.",
+    "В окне выбора значка подсказка закрывала значки, если они стояли в один ряд.",
+    "Закрытие профиля во время смены панелей могло открыть панель в закрывающемся окне."
+   ]
+  },
+  "en": {
+   "n": [
+    "Nick badge picker reworked. Captions under badges removed, the badges themselves are larger. Name and description show on hover, like in the all badges window."
+   ],
+   "f": [
+    "The Privacy settings panel was not translated into English and German.",
+    "The mouse wheel over the privacy panel scrolled the profile under it.",
+    "In the badge picker the tooltip covered the badges when they were in one row.",
+    "Closing the profile while panels were switching could open a panel in the closing window."
+   ]
+  },
+  "de": {
+   "n": [
+    "Auswahlfenster für Abzeichen am Namen überarbeitet. Beschriftungen unter den Abzeichen entfernt, die Abzeichen sind größer. Name und Beschreibung erscheinen beim Darüberfahren, wie im Fenster mit allen Abzeichen."
+   ],
+   "f": [
+    "Der Bereich Privatsphäre war nicht ins Englische und Deutsche übersetzt.",
+    "Das Mausrad über dem Privatsphäre-Bereich scrollte das Profil darunter.",
+    "Im Abzeichen-Auswahlfenster verdeckte der Hinweis die Abzeichen, wenn sie in einer Reihe standen.",
+    "Das Schließen des Profils während eines Bereichswechsels konnte einen Bereich im schließenden Fenster öffnen."
+   ]
+  }
+ },
+ {
+  "v": "2.9.2",
+  "d": "2026-12-15",
+  "ru": {
+   "n": [
+    "Переделана правка профиля. «О себе» правится прямо в блоке, по значку карандаша. Рамка аватара меняется кисточкой рядом с аватаркой, значки у ника меняются кисточкой в их плашке. Раньше для этого были отдельные кнопки, а рамка менялась нажатием на аватарку.",
+    "Добавлены настройки приватности в одной панели: кто видит список друзей, привязанные аккаунты, частых напарников, комментарии и кто может их оставлять. Раньше выбор стоял поверх каждого блока.",
+    "Список друзей в профиле теперь показывает до 300 друзей, раньше 40. Открывается по «и ещё N» в блоке «Друзья».",
+    "Добавлено окно со всеми значками игрока, по «все N» у витрины значков. Название и описание значка видны при наведении.",
+    "Списки друзей, значков и настройки приватности открываются внутри окна профиля. Открыто всегда что-то одно, нажатие в любом месте профиля или Esc закрывает.",
+    "В списках друзей профиля видны значки у никнейма.",
+    "У комментариев в профиле указаны точные дата и время по вашему часовому поясу.",
+    "Уведомление о сообщении в личные сообщения или чате группы приходит, если окно чата свёрнуто, закрыто другими окнами или открыто, но не активно. Раньше в этих случаях уведомления не было.",
+    "Звуки уведомлений больше не накладываются друг на друга: новый звук начинается сразу, прежний затихает. Звук из одного чата звучит не чаще раза в 1,5 секунды.",
+    "Звук теперь есть и при новом сообщении в уже показанной карточке уведомления.",
+    "В уведомлении о получении личного сообщения добавлена кнопка «Ответить», у чата группы кнопка «Открыть», название и значок группы.",
+    "Вторая галочка «прочитано» ставится сразу, как только друг открыл чат.",
+    "Громкость звуков уведомлений по умолчанию снижена до 40% (если настраивали под себя - ничего не поменяется).",
+    "В чате группы свои сообщения стоят справа на лёгкой подложке. У каждого участника ник своего постоянного цвета.",
+    "Группа показывается в списке друзей отдельной строкой сверху, с числом непрочитанных.",
+    "Крестик окна группы спрашивает, покинуть группу или свернуть окно.",
+    "В меню трея добавлен пункт «Открыть группу».",
+    "Все 225 смайликов перерисованы в стиле Lockstep и рисуются чётче, без размытия при уменьшении.",
+    "Меню трея переделано: пункты «Мой профиль», «Друзья», «Настройки», плитки с анимацией нажатия.",
+    "Добавлена клавиша Ctrl+Alt+U, чтобы открыть список друзей. Меняется во вкладке «Управление».",
+    "Ползунки в настройках двигаются стрелками на клавиатуре и колесиком мыши."
+   ],
+   "f": [
+    "В комментариях работают смайлики, раньше кнопка не открывала панель.",
+    "Друг в одном рейде больше не пропадает с оверлея на несколько секунд.",
+    "В окнах выбора больше не показываются недоступные баннеры, рамки и фоны."
+   ]
+  },
+  "en": {
+   "n": [
+    "Profile editing reworked. “About me” is edited right in its block with the pencil icon. The avatar frame is changed with the brush next to the avatar, nick badges with the brush on their plaque. Before, these had separate buttons and the frame was changed by clicking the avatar.",
+    "Privacy settings added in one panel: who sees your friends list, linked accounts, frequent teammates, comments, and who can post comments. Before, the choice was shown on top of each block.",
+    "The friends list in a profile now shows up to 300 friends instead of 40. It opens with “and N more” in the Friends block.",
+    "Added a window with all of a player’s badges, opened with “all N” at the badge showcase. Badge name and description show on hover.",
+    "Friends, badges and privacy settings open inside the profile window. Only one is open at a time, a click anywhere in the profile or Esc closes it.",
+    "Friends lists in profiles show badges next to nicknames.",
+    "Profile comments show the exact date and time in your time zone.",
+    "A notification for a direct message or group chat message now arrives when the chat window is minimized, covered by other windows, or open but not active. Before, there was no notification in these cases.",
+    "Notification sounds no longer overlap: a new sound starts right away and the previous one fades out. Sounds from the same chat play no more than once every 1.5 seconds.",
+    "A sound now also plays for a new message in a notification card that is already shown.",
+    "Direct message notifications got a Reply button, group chat notifications got an Open button, the group name and icon.",
+    "The second “read” check mark appears as soon as your friend opens the chat.",
+    "Default notification sound volume lowered to 40% (if you set your own volume, nothing changes).",
+    "In group chat your own messages are on the right on a light background. Each member’s nick has its own constant color.",
+    "The group is shown in the friends list as a separate row at the top, with the unread count.",
+    "The group window’s close button asks whether to leave the group or minimize the window.",
+    "Added “Open group” to the tray menu.",
+    "All 225 emoji redrawn in the Lockstep style and drawn sharper, without blur when scaled down.",
+    "Tray menu reworked: My profile, Friends, Settings, tiles with a press animation.",
+    "Added Ctrl+Alt+U to open the friends list. It can be changed on the Controls tab.",
+    "Sliders in settings can be moved with the arrow keys and the mouse wheel."
+   ],
+   "f": [
+    "Emoji work in profile comments; before, the button did not open the panel.",
+    "A friend in the same raid no longer disappears from the overlay for a few seconds.",
+    "Picker windows no longer show unavailable banners, frames and backgrounds."
+   ]
+  },
+  "de": {
+   "n": [
+    "Profilbearbeitung überarbeitet. „Über mich“ wird direkt im Block über das Stiftsymbol bearbeitet. Der Avatarrahmen wird mit dem Pinsel neben dem Avatar geändert, Abzeichen am Namen mit dem Pinsel auf ihrer Plakette. Vorher gab es dafür eigene Schaltflächen, und der Rahmen wurde per Klick auf den Avatar geändert.",
+    "Privatsphäre-Einstellungen in einem Bereich: wer deine Freundesliste, verknüpfte Konten, häufige Mitspieler und Kommentare sieht und wer kommentieren darf. Vorher stand die Auswahl über jedem Block.",
+    "Die Freundesliste im Profil zeigt jetzt bis zu 300 Freunde statt 40. Sie öffnet sich über „und N weitere“ im Block Freunde.",
+    "Neues Fenster mit allen Abzeichen eines Spielers, geöffnet über „alle N“ an der Abzeichenvitrine. Name und Beschreibung erscheinen beim Darüberfahren.",
+    "Freunde, Abzeichen und Privatsphäre öffnen sich im Profilfenster. Es ist immer nur eins offen, ein Klick irgendwo im Profil oder Esc schließt es.",
+    "Freundeslisten im Profil zeigen Abzeichen neben den Namen.",
+    "Profilkommentare zeigen genaues Datum und Uhrzeit in deiner Zeitzone.",
+    "Eine Benachrichtigung über eine Direktnachricht oder Gruppenchat-Nachricht kommt jetzt auch, wenn das Chatfenster minimiert, von anderen Fenstern verdeckt oder offen, aber nicht aktiv ist. Vorher gab es in diesen Fällen keine Benachrichtigung.",
+    "Benachrichtigungstöne überlagern sich nicht mehr: ein neuer Ton startet sofort, der vorherige klingt aus. Töne aus demselben Chat höchstens einmal alle 1,5 Sekunden.",
+    "Ein Ton erklingt jetzt auch bei einer neuen Nachricht in einer bereits angezeigten Benachrichtigungskarte.",
+    "Benachrichtigungen über Direktnachrichten haben eine Schaltfläche „Antworten“, Gruppenchats eine Schaltfläche „Öffnen“, Gruppenname und Symbol.",
+    "Das zweite Häkchen „gelesen“ erscheint, sobald dein Freund den Chat öffnet.",
+    "Standardlautstärke der Benachrichtigungstöne auf 40% gesenkt (eigene Einstellungen bleiben unverändert).",
+    "Im Gruppenchat stehen eigene Nachrichten rechts auf leichtem Hintergrund. Jedes Mitglied hat eine feste Namensfarbe.",
+    "Die Gruppe erscheint in der Freundesliste als eigene Zeile oben, mit Zahl der ungelesenen Nachrichten.",
+    "Das Schließen-Kreuz des Gruppenfensters fragt, ob du die Gruppe verlassen oder das Fenster minimieren willst.",
+    "Im Tray-Menü gibt es den Punkt „Gruppe öffnen“.",
+    "Alle 225 Emojis im Lockstep-Stil neu gezeichnet und schärfer dargestellt, ohne Unschärfe beim Verkleinern.",
+    "Tray-Menü überarbeitet: Mein Profil, Freunde, Einstellungen, Kacheln mit Klickanimation.",
+    "Neue Taste Strg+Alt+U öffnet die Freundesliste. Änderbar im Tab Steuerung.",
+    "Schieberegler in den Einstellungen lassen sich mit den Pfeiltasten und dem Mausrad bewegen."
+   ],
+   "f": [
+    "Emojis funktionieren in Profilkommentaren; vorher öffnete die Schaltfläche das Feld nicht.",
+    "Ein Freund in derselben Runde verschwindet nicht mehr für ein paar Sekunden vom Overlay.",
+    "Auswahlfenster zeigen keine nicht verfügbaren Banner, Rahmen und Hintergründe mehr."
+   ]
+  }
+ },
+ {
+  "v": "2.9.1",
+  "d": "2026-12-14",
+  "ru": {
+   "n": [
+    "Изменена громкость звуков уведомлений по умолчанию: 40% вместо 100%. У тех, кто громкость не менял, она станет 40% после обновления. Если громкость уже настроена под себя, она останется прежней.",
+    "Добавлено управление ползунками с клавиатуры и мыши. Стрелки ← и → двигают ползунок на 1%, при удержании быстрее. Колесико мыши над ползунком двигает его на 1% за 1 прокрут."
+   ],
+   "f": [
+    "У звука «Новая награда» не получалось ввести громкость вручную."
+   ]
+  },
+  "en": {
+   "n": [
+    "Changed the default volume of notification sounds: 40% instead of 100%. If you never changed the volume, it becomes 40% after the update. If you already set your own volume, it stays the same.",
+    "Sliders can now be moved with the keyboard and mouse. The ← and → arrows move a slider by 1%, faster when held. The mouse wheel over a slider moves it by 1% per notch."
+   ],
+   "f": [
+    "The New award sound volume could not be entered manually."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Standardlautstärke der Benachrichtigungstöne wurde geändert: 40% statt 100%. Wer die Lautstärke nie geändert hat, bekommt nach dem Update 40%. Eine bereits eigene Einstellung bleibt erhalten.",
+    "Schieberegler lassen sich jetzt mit Tastatur und Maus bedienen. Die Pfeiltasten ← und → bewegen den Regler um 1%, beim Gedrückthalten schneller. Das Mausrad über einem Regler bewegt ihn um 1% pro Raste."
+   ],
+   "f": [
+    "Die Lautstärke für den Ton Neue Auszeichnung ließ sich nicht manuell eingeben."
+   ]
+  }
+ },
+ {
+  "v": "2.9.0",
+  "d": "2026-12-14",
+  "ru": {
+   "n": [
+    "Переделана доставка изменений в группе. Раньше «Готов», смена секунд отсчёта и сообщения в чате доходили до остальных за 3-4 секунды. Теперь сервер отправляет изменение всем участникам сразу, вместе с данными, без лишнего запроса.",
+    "Выход участника из группы виден остальным сразу. Раньше на это могло уйти до полутора минут.",
+    "Ускорена доставка приглашений в группу. Раньше вне группы приглашение могло ждать до минуты.",
+    "Изменено поведение группы при исключении. Если лидер исключил последнего участника, группа больше не расформировывается. Она остаётся, пока лидер сам не выйдет или не расформирует её.",
+    "Изменено ожидание ответа сервера: 6 секунд вместо 16, повтор через 2, 5 и 10 секунд. Раньше после нескольких сбоев программа переходила на запрос раз в минуту.",
+    "Обрыв соединения теперь замечается за 25 секунд вместо 70, переподключение идёт сразу.",
+    "Обновлено оформление установщика: с логотипом и текстом после ребрендинга."
+   ],
+   "f": [
+    "Исправлен старт отсчёта. Раньше у участника 10 секунд могли начаться с 6: команда приходила к нему позже, чем к лидеру. Теперь сервер сначала получает ответ от пользователя, и только потом назначает общее время. Отсчёт у всех идёт с одного числа.",
+    "Строки про старт и остановку отсчёта в журнале программы писались нечитаемыми символами."
+   ]
+  },
+  "en": {
+   "n": [
+    "Reworked how group changes are delivered. Before, Ready, countdown seconds and chat messages reached the others in 3-4 seconds. Now the server sends each change to all members right away, together with the data, without an extra request.",
+    "When a member leaves the group, the others see it right away. Before, it could take up to a minute and a half.",
+    "Group invites arrive faster. Before, outside a group an invite could wait up to a minute.",
+    "Changed what happens on kick. If the leader kicks the last member, the group is no longer disbanded. It stays until the leader leaves or disbands it.",
+    "Changed the server response wait: 6 seconds instead of 16, retries after 2, 5 and 10 seconds. Before, after a few failures the app switched to one request per minute.",
+    "A dropped connection is now noticed in 25 seconds instead of 70, and it reconnects right away.",
+    "Updated the installer design: new logo and text after the rebranding."
+   ],
+   "f": [
+    "Fixed the countdown start. Before, a member's 10 seconds could start from 6: the command reached them later than the leader. Now the server first gets a reply from each player and only then sets the common start time. The countdown starts from the same number for everyone.",
+    "Countdown start and stop lines in the app log were written as unreadable characters."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Übertragung von Änderungen in der Gruppe wurde überarbeitet. Bisher kamen Bereit, die Countdown-Sekunden und Chatnachrichten nach 3-4 Sekunden bei den anderen an. Jetzt sendet der Server jede Änderung sofort mit den Daten an alle Mitglieder, ohne zusätzliche Anfrage.",
+    "Verlässt ein Mitglied die Gruppe, sehen es die anderen sofort. Bisher konnte das bis zu anderthalb Minuten dauern.",
+    "Gruppeneinladungen kommen schneller an. Bisher konnte eine Einladung außerhalb einer Gruppe bis zu einer Minute warten.",
+    "Das Verhalten beim Entfernen wurde geändert. Entfernt der Anführer das letzte Mitglied, wird die Gruppe nicht mehr aufgelöst. Sie bleibt bestehen, bis der Anführer sie verlässt oder auflöst.",
+    "Die Wartezeit auf den Server wurde geändert: 6 Sekunden statt 16, neue Versuche nach 2, 5 und 10 Sekunden. Bisher wechselte die App nach einigen Fehlern zu einer Anfrage pro Minute.",
+    "Ein Verbindungsabbruch wird jetzt nach 25 statt 70 Sekunden erkannt, die Verbindung wird sofort neu aufgebaut.",
+    "Das Design des Installationsprogramms wurde aktualisiert: neues Logo und Text nach dem Rebranding."
+   ],
+   "f": [
+    "Der Start des Countdowns wurde korrigiert. Bisher konnten die 10 Sekunden bei einem Mitglied bei 6 beginnen: Der Befehl kam später an als beim Anführer. Jetzt wartet der Server zuerst auf die Antwort jedes Spielers und legt erst dann die gemeinsame Startzeit fest. Der Countdown beginnt bei allen mit derselben Zahl.",
+    "Die Zeilen zu Start und Stopp des Countdowns im Protokoll der App wurden als unlesbare Zeichen geschrieben."
+   ]
+  }
+ },
+ {
+  "v": "2.8.7",
+  "d": "2026-12-14",
+  "ru": {
+   "n": [
+    "Сообщения, приглашения в группу, «Готов» и старт отсчёта приходят за доли секунды. Раньше они ждали следующего опроса сервера, в игре до 20 секунд.",
+    "Программа держит одно соединение с сервером, а не открывает новое на каждый запрос. Каждое действие уходит быстрее, особенно при плохой связи.",
+    "На Windows 11 связь идёт по HTTP/3. Это выручает, когда провайдер рвёт обычные соединения.",
+    "Сервер собирает ответ быстрее: независимые проверки идут одновременно, а не по очереди.",
+    "Отправка сообщения больше не ждёт, пока загрузится чужой профиль или аватарки.",
+    "Своё сообщение в чате группы видно сразу. Если не ушло, текст возвращается в поле, а не пропадает.",
+    "«Готов» отмечается сразу при нажатии.",
+    "Окно группы можно закрепить поверх игры, как личный чат.",
+    "Участник группы, который не в друзьях, но в одном рейде с вами, виден на оверлее друзей в золотой рамке.",
+    "Игрок, которого заблокировал лидер, не может войти в группу по коду.",
+    "Рамки аватара, 14 штук. Видны в профиле, в списке друзей и в мини-профиле.",
+    "16 новых фонов профиля и 12 фонов личного чата.",
+    "В профиле можно переходить назад и вперёд: стрелки вверху, Backspace, боковые кнопки мыши. F5 обновляет страницу.",
+    "Комментарии в профиле пишутся прямо в блоке, со смайликами.",
+    "Цветные смайлики в поле ввода. Сообщение только из смайликов показывается крупнее.",
+    "Значки у ника в личном чате, с подсказкой при наведении.",
+    "На закреплённом оверлее видно, что пришли новые сообщения или вышла новая версия."
+   ],
+   "f": [
+    "Отсчёт по горячей клавише шёл во время анимации, и к её концу на экране было не то число.",
+    "Если игрока добили после нока, друзья около 2 минут видели его в своём рейде. Теперь он выходит из рейда через 30 секунд.",
+    "Рамка наезжала на аватарку.",
+    "Точка статуса у друзей не брала свой цвет.",
+    "Полосу прокрутки во «Внешнем виде» можно тянуть мышью."
+   ]
+  },
+  "en": {
+   "n": [
+    "Messages, group invites, Ready and the countdown start arrive in a fraction of a second. Before, they waited for the next server poll, up to 20 seconds in game.",
+    "The app keeps one connection to the server instead of opening a new one for every request. Every action goes out faster, especially on a poor connection.",
+    "On Windows 11 the connection uses HTTP/3. This helps when your provider drops regular connections.",
+    "The server builds its reply faster: independent checks run at the same time, not one after another.",
+    "Sending a message no longer waits for someone's profile or avatars to load.",
+    "Your own message in the group chat shows up right away. If it didn't go through, the text goes back into the input field instead of getting lost.",
+    "Ready is marked as soon as you press it.",
+    "The group window can be pinned on top of the game, like a direct chat.",
+    "A group member who is not your friend but is in the same raid shows up on the friends overlay with a gold frame.",
+    "A player blocked by the leader can't join the group by code.",
+    "Avatar frames, 14 of them. Shown in the profile, the friends list and the mini profile.",
+    "16 new profile backgrounds and 12 direct chat backgrounds.",
+    "You can go back and forward in profiles: arrows at the top, Backspace, side mouse buttons. F5 refreshes the page.",
+    "Profile comments are written right in the block, with emoji.",
+    "Color emoji in the input field. A message made only of emoji is shown larger.",
+    "Badges next to the nickname in direct chat, with a tooltip on hover.",
+    "The locked overlay shows when new messages arrive or a new version is out."
+   ],
+   "f": [
+    "The hotkey countdown ran during the animation, so by its end the screen showed the wrong number.",
+    "If a player was finished off after being downed, friends saw them in their raid for about 2 minutes. Now they leave the raid after 30 seconds.",
+    "The frame overlapped the avatar.",
+    "The status dot of friends didn't use its own color.",
+    "The scrollbar in Appearance can be dragged with the mouse."
+   ]
+  },
+  "de": {
+   "n": [
+    "Nachrichten, Gruppeneinladungen, Bereit und der Start des Countdowns kommen in Sekundenbruchteilen an. Vorher warteten sie auf die nächste Serverabfrage, im Spiel bis zu 20 Sekunden.",
+    "Die App hält eine Verbindung zum Server, statt für jede Anfrage eine neue zu öffnen. Jede Aktion geht schneller raus, besonders bei schlechter Verbindung.",
+    "Unter Windows 11 läuft die Verbindung über HTTP/3. Das hilft, wenn der Anbieter normale Verbindungen abbricht.",
+    "Der Server stellt seine Antwort schneller zusammen: unabhängige Prüfungen laufen gleichzeitig, nicht nacheinander.",
+    "Das Senden einer Nachricht wartet nicht mehr, bis ein fremdes Profil oder Avatare geladen sind.",
+    "Die eigene Nachricht im Gruppenchat ist sofort zu sehen. Wurde sie nicht gesendet, kommt der Text zurück ins Eingabefeld und geht nicht verloren.",
+    "Bereit wird sofort beim Klicken markiert.",
+    "Das Gruppenfenster lässt sich über dem Spiel anheften, wie der Direktchat.",
+    "Ein Gruppenmitglied, das nicht in deiner Freundesliste ist, aber im selben Raid, erscheint im Freunde-Overlay mit goldenem Rahmen.",
+    "Ein vom Anführer blockierter Spieler kann der Gruppe nicht per Code beitreten.",
+    "Avatarrahmen, 14 Stück. Sichtbar im Profil, in der Freundesliste und im Mini-Profil.",
+    "16 neue Profilhintergründe und 12 Hintergründe für den Direktchat.",
+    "Im Profil kann man vor und zurück gehen: Pfeile oben, Rücktaste, seitliche Maustasten. F5 lädt die Seite neu.",
+    "Profilkommentare werden direkt im Block geschrieben, mit Emojis.",
+    "Farbige Emojis im Eingabefeld. Eine Nachricht nur aus Emojis wird größer angezeigt.",
+    "Abzeichen neben dem Nickname im Direktchat, mit Hinweis beim Darüberfahren.",
+    "Das angeheftete Overlay zeigt neue Nachrichten und eine neue Version an."
+   ],
+   "f": [
+    "Der Countdown per Hotkey lief während der Animation, an ihrem Ende stand die falsche Zahl auf dem Bildschirm.",
+    "Wurde ein Spieler nach dem Niederschlag erledigt, sahen ihn Freunde noch etwa 2 Minuten in ihrem Raid. Jetzt verlässt er den Raid nach 30 Sekunden.",
+    "Der Rahmen überdeckte den Avatar.",
+    "Der Statuspunkt bei Freunden nahm nicht seine eigene Farbe an.",
+    "Die Bildlaufleiste unter Darstellung lässt sich mit der Maus ziehen."
+   ]
+  }
+ },
+ {
+  "v": "2.8.2",
+  "d": "2026-12-10",
+  "ru": {
+   "n": [
+    "Поиск игроков открывается прямо в окне друзей, без отдельного окна."
+   ],
+   "f": [
+    "После удаления через Windows программа могла остаться открытой."
+   ]
+  },
+  "en": {
+   "n": [
+    "Player search opens right in the friends window, no separate window."
+   ],
+   "f": [
+    "After uninstalling through Windows the app could stay open."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Spielersuche öffnet sich direkt im Freundesfenster, ohne eigenes Fenster."
+   ],
+   "f": [
+    "Nach der Deinstallation über Windows konnte die App geöffnet bleiben."
+   ]
+  }
+ },
+ {
+  "v": "2.8.1",
+  "d": "2026-12-10",
+  "ru": {
+   "n": [
+    "Сообщения группы, уведомления и ошибки сервера теперь на английском и немецком.",
+    "Перед установкой обновление проверяется: повреждённый файл не запустится."
+   ],
+   "f": [
+    "Приглашение в группу закрывалось само через несколько секунд.",
+    "Если сообщение в чате не отправилось, текст больше не пропадает.",
+    "Программа могла предложить уже убранную версию, если вышла ещё более новая."
+   ]
+  },
+  "en": {
+   "n": [
+    "Group messages, notifications and server errors are now in English and German.",
+    "Updates are checked before installing: a damaged file won't run."
+   ],
+   "f": [
+    "A group invite closed by itself after a few seconds.",
+    "If a chat message fails to send, its text is no longer lost.",
+    "The app could offer an older version that was already removed when a newer one was out."
+   ]
+  },
+  "de": {
+   "n": [
+    "Gruppennachrichten, Benachrichtigungen und Serverfehler gibt es jetzt auf Englisch und Deutsch.",
+    "Updates werden vor der Installation geprüft: Eine beschädigte Datei startet nicht."
+   ],
+   "f": [
+    "Eine Gruppeneinladung schloss sich nach wenigen Sekunden von selbst.",
+    "Wenn eine Chatnachricht nicht gesendet wird, geht ihr Text nicht mehr verloren.",
+    "Die App konnte eine bereits entfernte Version anbieten, obwohl eine neuere erschienen war."
+   ]
+  }
+ },
+ {
+  "v": "2.8.0",
+  "d": "2026-12-10",
+  "ru": {
+   "n": [
+    "Новый значок «Пчёлка».",
+    "Чат с другом открывается двойным щелчком по его строке в списке."
+   ],
+   "f": [
+    "Панель смайликов закрывалась после выбора смайлика."
+   ]
+  },
+  "en": {
+   "n": [
+    "New \"Bee\" badge.",
+    "Double-click a friend in the list to open the chat."
+   ],
+   "f": [
+    "The emoji panel closed after picking an emoji."
+   ]
+  },
+  "de": {
+   "n": [
+    "Neues Abzeichen „Biene“.",
+    "Doppelklick auf einen Freund in der Liste öffnet den Chat."
+   ],
+   "f": [
+    "Das Emoji-Fenster schloss sich nach der Auswahl eines Emojis."
+   ]
+  }
+ },
+ {
+  "v": "2.7.9",
+  "d": "2026-12-09",
+  "ru": {
+   "f": [
+    "Время в рейде сбрасывалось на ноль, если код рейда пропадал с экрана (открыта карта или инвентарь) или программу перезапускали посреди рейда. Такой рейд ещё и засчитывался в статистику дважды."
+   ]
+  },
+  "en": {
+   "f": [
+    "Raid time reset to zero when the raid code disappeared from the screen (map or inventory open) or the app was restarted mid-raid. Such a raid was also counted twice in the stats."
+   ]
+  },
+  "de": {
+   "f": [
+    "Die Raidzeit wurde auf null gesetzt, wenn der Raidcode vom Bildschirm verschwand (Karte oder Inventar offen) oder die App mitten im Raid neu gestartet wurde. Ein solcher Raid wurde außerdem doppelt gezählt."
+   ]
+  }
+ },
+ {
+  "v": "2.7.8",
+  "d": "2026-12-09",
+  "ru": {
+   "n": [
+    "Новые смайлики: больше 200 штук, по вкладкам «Часто», «Лица», «Жесты», «Игра», «Сердца и праздник», «Символы». Во вкладке «Часто» те, что вы выбираете чаще всего.",
+    "Смайлики в сообщениях и реакциях выглядят одинаково у всех, на Windows 10 и 11."
+   ],
+   "f": [
+    "Статус «в игре» мог включиться без запущенной игры."
+   ]
+  },
+  "en": {
+   "n": [
+    "New emoji: more than 200, sorted into tabs Frequent, Faces, Gestures, Game, Hearts and party, Symbols. The Frequent tab shows the ones you pick most.",
+    "Emoji in messages and reactions look the same for everyone, on Windows 10 and 11."
+   ],
+   "f": [
+    "The \"in game\" status could turn on without the game running."
+   ]
+  },
+  "de": {
+   "n": [
+    "Neue Emojis: mehr als 200, in den Tabs Häufig, Gesichter, Gesten, Spiel, Herzen und Feier, Symbole. Unter Häufig stehen die, die du am meisten wählst.",
+    "Emojis in Nachrichten und Reaktionen sehen bei allen gleich aus, unter Windows 10 und 11."
+   ],
+   "f": [
+    "Der Status „im Spiel“ konnte sich ohne laufendes Spiel einschalten."
+   ]
+  }
+ },
+ {
+  "v": "2.7.7",
+  "d": "2026-12-09",
+  "ru": {
+   "n": [
+    "Секунды отсчёта в группе можно ввести вручную: нажмите на число."
+   ],
+   "f": [
+    "Кнопки + и − у отсчёта срабатывали с задержкой при быстрых нажатиях.",
+    "Сообщение «Приглашение отправлено» пряталось за чатом."
+   ]
+  },
+  "en": {
+   "n": [
+    "You can type the countdown seconds in a group: click the number."
+   ],
+   "f": [
+    "The + and − countdown buttons lagged when pressed quickly.",
+    "The \"Invite sent\" message was hidden behind the chat."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Countdown-Sekunden in der Gruppe lassen sich eintippen: auf die Zahl klicken."
+   ],
+   "f": [
+    "Die Tasten + und − beim Countdown reagierten bei schnellem Drücken verzögert.",
+    "Die Meldung „Einladung gesendet“ war hinter dem Chat versteckt."
+   ]
+  }
+ },
+ {
+  "v": "2.7.6",
+  "d": "2026-12-09",
+  "ru": {
+   "n": [
+    "Чат с друзьями. Кнопка у ника в списке друзей или «Написать сообщение» в меню друга. История хранится неделю.",
+    "Новые сообщения видно по метке у ника и красной точке на оверлее.",
+    "Звать в группу можно прямо из окна группы, со списком друзей и поиском. Приглашение можно отменить.",
+    "Приглашение действует 5 минут. Тем, кто в рейде, оно не вылезает поверх игры, а приходит в чат.",
+    "Если закрыть программу, будучи в группе, вы из неё выйдете. Перед этим программа спросит.",
+    "Кто не в сети больше 20 минут, выходит из группы. Лидерство переходит другому.",
+    "Когда выходит новая версия, программа показывает окно справа внизу (не в рейде), на оверлее строка «Доступна» с номером версии, в трее значок с точкой и пункт «Обновить».",
+    "Новые кнопки в окнах группы, чата и друзей."
+   ]
+  },
+  "en": {
+   "n": [
+    "Chat with friends. Button next to the nick in the friends list or \"Send a message\" in the friend menu. History is kept for a week.",
+    "New messages show as a badge next to the nick and a red dot on the overlay.",
+    "Invite to a group right from the group window, with a friends list and search. Invites can be cancelled.",
+    "An invite lasts 5 minutes. Friends in a raid get it in the chat instead of a popup over the game.",
+    "Closing the app while in a group makes you leave it. The app asks first.",
+    "Anyone offline for more than 20 minutes leaves the group. Leadership passes to someone else.",
+    "When a new version is out, the app shows a window in the bottom right (not during a raid), the overlay says \"Available\", and the tray icon gets a dot and an \"Update\" item.",
+    "New buttons in the group, chat and friends windows."
+   ]
+  },
+  "de": {
+   "n": [
+    "Chat mit Freunden. Taste neben dem Nick in der Freundesliste oder „Nachricht schreiben“ im Freundesmenü. Der Verlauf bleibt eine Woche.",
+    "Neue Nachrichten erkennt man an einem Zähler am Nick und einem roten Punkt im Overlay.",
+    "In eine Gruppe einladen geht direkt im Gruppenfenster, mit Freundesliste und Suche. Einladungen lassen sich zurückziehen.",
+    "Eine Einladung gilt 5 Minuten. Wer im Raid ist, bekommt sie im Chat statt als Fenster über dem Spiel.",
+    "Wer die App in einer Gruppe schließt, verlässt die Gruppe. Die App fragt vorher.",
+    "Wer länger als 20 Minuten offline ist, verlässt die Gruppe. Die Leitung geht an jemand anderen.",
+    "Wenn eine neue Version erscheint, zeigt die App unten rechts ein Fenster (nicht im Raid), im Overlay steht „Verfügbar“, das Tray-Symbol bekommt einen Punkt und den Punkt „Aktualisieren“.",
+    "Neue Tasten in den Fenstern Gruppe, Chat und Freunde."
+   ]
+  }
+ },
+ {
+  "v": "2.7.5",
+  "d": "2026-12-09",
+  "ru": {
+   "n": [
+    "Во «Внешнем виде» появился раздел «Обратный отсчёт»: шрифт, размер и цвета отсчёта настраиваются отдельно. Что не настроено, берётся у таймера.",
+    "Обновления скачиваются с сайта lockstep.cadentastudio.com.",
+    "Меньше запросов к серверу, когда в группе ничего не происходит."
+   ]
+  },
+  "en": {
+   "n": [
+    "Appearance has a new Countdown section: font, size and colors of the countdown are set separately. Anything not set is taken from the timer.",
+    "Updates are downloaded from lockstep.cadentastudio.com.",
+    "Fewer requests to the server when nothing is happening in the group."
+   ]
+  },
+  "de": {
+   "n": [
+    "Im Aussehen gibt es den neuen Bereich Countdown: Schrift, Größe und Farben werden getrennt eingestellt. Was nicht eingestellt ist, kommt vom Timer.",
+    "Updates werden von lockstep.cadentastudio.com heruntergeladen.",
+    "Weniger Anfragen an den Server, wenn in der Gruppe nichts passiert."
+   ]
+  }
+ },
+ {
+  "v": "2.7.3",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Переключение между таймером и обратным отсчётом с анимацией."
+   ]
+  },
+  "en": {
+   "n": [
+    "Switching between the timer and the countdown is now animated."
+   ]
+  },
+  "de": {
+   "n": [
+    "Der Wechsel zwischen Timer und Countdown ist jetzt animiert."
+   ]
+  }
+ },
+ {
+  "v": "2.7.2",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Обратный отсчёт на оверлее: Ctrl+Alt+C - переключить, Ctrl+Alt+X - старт и стоп.",
+    "В группе отсчёт запускает лидер, у всех участников он идёт одновременно.",
+    "Горячие клавиши в настройках разбиты по блокам."
+   ]
+  },
+  "en": {
+   "n": [
+    "Countdown on the overlay: Ctrl+Alt+C to switch, Ctrl+Alt+X to start and stop.",
+    "In a group the leader starts the countdown and it runs for everyone at the same time.",
+    "Hotkeys in the settings are grouped into sections."
+   ]
+  },
+  "de": {
+   "n": [
+    "Countdown im Overlay: Strg+Alt+C zum Umschalten, Strg+Alt+X zum Starten und Stoppen.",
+    "In einer Gruppe startet der Leiter den Countdown, er läuft bei allen gleichzeitig.",
+    "Tastenkürzel in den Einstellungen sind in Bereiche gegliedert."
+   ]
+  }
+ },
+ {
+  "v": "2.7.1",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Смайлики и быстрые реакции в чате группы.",
+    "Вход в группу по коду."
+   ],
+   "f": [
+    "Реакции на сообщения не были видны другим участникам."
+   ]
+  },
+  "en": {
+   "n": [
+    "Emoji and quick reactions in the group chat.",
+    "Joining a group by code."
+   ],
+   "f": [
+    "Reactions to messages were not visible to other members."
+   ]
+  },
+  "de": {
+   "n": [
+    "Emojis und schnelle Reaktionen im Gruppenchat.",
+    "Gruppenbeitritt per Code."
+   ],
+   "f": [
+    "Reaktionen auf Nachrichten waren für andere Mitglieder nicht sichtbar."
+   ]
+  }
+ },
+ {
+  "v": "2.7.0",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Группы: чат, список участников, отметка «Готов» и проверка готовности.",
+    "Лидер может передать лидерство или исключить участника.",
+    "О новой версии программа сообщает уведомлением, когда вы не в рейде."
+   ]
+  },
+  "en": {
+   "n": [
+    "Groups: chat, member list, ready marks and ready check.",
+    "The leader can pass leadership or remove a member.",
+    "The app tells you about a new version with a notification when you are not in a raid."
+   ]
+  },
+  "de": {
+   "n": [
+    "Gruppen: Chat, Mitgliederliste, Bereit-Markierung und Bereitschaftsprüfung.",
+    "Der Leiter kann die Leitung abgeben oder ein Mitglied entfernen.",
+    "Über eine neue Version informiert das Programm per Benachrichtigung, wenn du nicht im Raid bist."
+   ]
+  }
+ },
+ {
+  "v": "2.6.13",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Значки у ника в списке друзей и в профиле. Первый - «Бета-тестер»."
+   ]
+  },
+  "en": {
+   "n": [
+    "Badges next to the nickname in the friends list and in the profile. The first one is Beta tester."
+   ]
+  },
+  "de": {
+   "n": [
+    "Abzeichen neben dem Namen in der Freundesliste und im Profil. Das erste ist Betatester."
+   ]
+  }
+ },
+ {
+  "v": "2.6.12",
+  "d": "2026-12-08",
+  "ru": {
+   "n": [
+    "Число заявок в друзья на кнопке друзей у таймера и уведомление о новой заявке."
+   ]
+  },
+  "en": {
+   "n": [
+    "The number of friend requests on the friends button and a notification about a new request."
+   ]
+  },
+  "de": {
+   "n": [
+    "Anzahl der Freundschaftsanfragen auf der Freunde-Taste und eine Benachrichtigung bei neuen Anfragen."
+   ]
+  }
+ },
+ {
+  "v": "2.6.10",
+  "d": "2026-12-07",
+  "ru": {
+   "f": [
+    "При повторном скрытии таймера панель друзей возвращается на прежнее место."
+   ]
+  },
+  "en": {
+   "f": [
+    "When the timer is hidden again, the friends panel returns to where it was."
+   ]
+  },
+  "de": {
+   "f": [
+    "Wird der Timer erneut ausgeblendet, kehrt das Freunde-Panel an seinen Platz zurück."
+   ]
+  }
+ }
 ]
