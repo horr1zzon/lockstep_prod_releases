@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 13,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b13.exe",
-  "sha256": "90711c053f5dfd602323c876a66a2855a7e4e7a9728f078a56d1cfa88ae93667",
-  "notes": "Тест: плавная прокрутка чата с инерцией; мягкое появление сообщения одним доездом, без качания."
+  "build": 14,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b14.exe",
+  "sha256": "7a27002cb0d04734dc952b0bfa4a9e7be7caf96799d1057c0a8a3a039be4c4b7",
+  "notes": "Тест: автопрокрутка при выделении у краёв и перетягивании средней кнопкой; плавнее прокрутка (кэш текста); галочка Удалить для всех по умолчанию."
 }
