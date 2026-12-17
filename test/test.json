@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 4,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b4.exe",
-  "sha256": "71085c7a1e4ee29107f53a3a35f63211dd4b4789dfcf1f5adf7837dd219404f9",
-  "notes": "Тест: максимум 3 реакции на сообщение (4-я заменяет самую старую). Время у сообщения крупнее и справа как в Telegram. Выделение сообщений протягиванием мыши и клавишей Delete, мягкая анимация. Ширина пузыря под ряд реакций."
+  "build": 5,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b5.exe",
+  "sha256": "f975eb4d5b2538983bb89204691f5375777897e52770f38763ca1bf86df5a448",
+  "notes": "Тест: при удалении сообщения распыляются на частицы. Плюс максимум 3 реакции, время как в Telegram, выделение протягиванием и Delete."
 }
