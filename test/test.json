@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 6,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b6.exe",
-  "sha256": "10a1f0ce5724566ad5a3690acf9e760303891dd8984b1fc199566b1b4f709bfc",
-  "notes": "Тест: зажми на сообщении и веди мышь - выделение включается само, без ПКМ и «Выделить». Плюс распыление при удалении, 3 реакции, время как в Telegram."
+  "build": 7,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b7.exe",
+  "sha256": "683de78ea012a60f8c7f5a23713269c5d4462a09d8dcd4a36bfde4ff931170f6",
+  "notes": "Тест: сообщение ловится во всю ширину диалога - зажать и тянуть для выделения можно и мимо пузыря, слева. Плюс зажатие включает выделение, распыление при удалении."
 }
