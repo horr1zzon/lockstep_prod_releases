@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 10,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b10.exe",
-  "sha256": "ed2c54cd7f28f3951ad1be13db98e07dca1d0509601d7a80ad852df8e0eb5587",
-  "notes": "Тест: удаление сообщения - распыление на мелкие частицы его же цветов (как в Telegram), 1.2 с."
+  "build": 11,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b11.exe",
+  "sha256": "c4071a78122382c89e33b926d0b0bc0b598b461f67f03f6e0daacae5b3b9b973",
+  "notes": "Тест: новое сообщение (своё и входящее) въезжает со своей стороны с пружинкой. Удаление - распыление."
 }
