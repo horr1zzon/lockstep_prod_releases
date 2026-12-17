@@ -1,7 +1,0 @@
-{
-  "v": "2.9.8",
-  "build": 16,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b16.exe",
-  "sha256": "15e8b256af9c52a50de96d0d334fe8da4600a36c8bd9f4c4a6cef0378e1f2c02",
-  "notes": "Тест: автопрокрутка средней кнопкой по клику (как в браузере): клик включает, движение мыши листает, повторный клик/Esc/другой клик выключает."
-}
