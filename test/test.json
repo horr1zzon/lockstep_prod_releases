@@ -1,0 +1,7 @@
+{
+  "v": "2.9.8",
+  "build": 1,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b1.exe",
+  "sha256": "7e146c806b7b41cef105a70fc780f8e29efc800eb8c956f65086752607a0f98f",
+  "notes": "Тест: в личном чате меню по правой кнопке - реакции, ответить, изменить, закрепить, копировать, удалить. Двойной клик - ответить."
+}
