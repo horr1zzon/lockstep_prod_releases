@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 15,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b15.exe",
-  "sha256": "6f92a9a669813b0981c79c3a6fe1049df8329af8260ffebedd3b51d5f002b460",
-  "notes": "Тест: анимация удаления доигрывает на месте (верхние сообщения опускаются, частицы не едут вниз)."
+  "build": 16,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b16.exe",
+  "sha256": "15e8b256af9c52a50de96d0d334fe8da4600a36c8bd9f4c4a6cef0378e1f2c02",
+  "notes": "Тест: автопрокрутка средней кнопкой по клику (как в браузере): клик включает, движение мыши листает, повторный клик/Esc/другой клик выключает."
 }
