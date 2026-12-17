@@ -1,0 +1,7 @@
+{
+  "version": "2.9.6",
+  "build": 1,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.6_b1.exe",
+  "sha256": "11af888a5ed0925f0862b79b5af46a3952ee1a5b100f02992bfbe0d0fb0afe42",
+  "notes": "Тест: 12 языков интерфейса (выпадающий список с флагами), исправлено мерцание поля ввода в чате."
+}
