@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 11,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b11.exe",
-  "sha256": "c4071a78122382c89e33b926d0b0bc0b598b461f67f03f6e0daacae5b3b9b973",
-  "notes": "Тест: новое сообщение (своё и входящее) въезжает со своей стороны с пружинкой. Удаление - распыление."
+  "build": 12,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b12.exe",
+  "sha256": "6e821773f00b4b830074530a341ba9ec797ad2a4db369720dbbc8cc7131fec9a",
+  "notes": "Тест: удаление плавнее (кэш буфера окна), сообщения сразу занимают место удалённого во время анимации; при отправке одна анимация появления без второго дёрганья."
 }
