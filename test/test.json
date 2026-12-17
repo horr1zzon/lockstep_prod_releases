@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 5,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b5.exe",
-  "sha256": "f975eb4d5b2538983bb89204691f5375777897e52770f38763ca1bf86df5a448",
-  "notes": "Тест: при удалении сообщения распыляются на частицы. Плюс максимум 3 реакции, время как в Telegram, выделение протягиванием и Delete."
+  "build": 6,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b6.exe",
+  "sha256": "10a1f0ce5724566ad5a3690acf9e760303891dd8984b1fc199566b1b4f709bfc",
+  "notes": "Тест: зажми на сообщении и веди мышь - выделение включается само, без ПКМ и «Выделить». Плюс распыление при удалении, 3 реакции, время как в Telegram."
 }
