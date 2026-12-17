@@ -1,8 +1,8 @@
 {
-  "version": "2.9.4",
+  "version": "2.9.5",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.4.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.5.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Уведомления, меню своего ника, «Мои награды», обжалование блокировки, исправления профиля.",
-  "sha256": "6d0d5b64925891344938fef8278108cb3aff487d2cfbab5e1b875b451a1ca29c"
+  "notes": "Пчелиные баннеры и фоны профиля. В выборе баннеров, фонов и значков добавлены страницы и поиск.",
+  "sha256": "0850091c0a142727258ed777957dd2ee47d8efa2c85d9e29ca76589324a6b367"
 }
