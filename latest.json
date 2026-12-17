@@ -1,8 +1,8 @@
 {
-  "version": "2.9.7",
+  "version": "2.9.9",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.7.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.9.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Интерфейс теперь на 12 языках, выбор языка с флагами в настройках и окне входа. Убрано мерцание текста в поле ввода чата.",
-  "sha256": "22e98a32e4b3b9a540aaf9101308357771c59ae59fc6207e605c6208ec5513ad"
+  "notes": "В личных чатах появились реакции, ответы, правка и удаление сообщений, закрепление и фон чата. Можно выделять несколько сообщений сразу. Прокрутка и анимации сообщений стали плавнее.",
+  "sha256": "3626a0d78cea848326317b21efea58e9ab8be8d8d93541f2d648c287e0e76661"
 }
