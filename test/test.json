@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 8,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b8.exe",
-  "sha256": "16b8f0a6734267efb3b61d6f150e0c02fc7f17fd3d9ff830d18f65444fa5e8d6",
-  "notes": "Тест: зажать на строке сообщения (в т.ч. в пустой зоне слева) и потянуть - выделение включается сразу, без ожидания долгого нажатия."
+  "build": 9,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b9.exe",
+  "sha256": "194379ab5d23c49b89b58527bb34c6189cffb22b5fe423d46b534b4f36cd66d8",
+  "notes": "Тест: удаление сообщения - анимация «сгорает с края» вместо распыления. Плюс зажать слева и потянуть для выделения."
 }
