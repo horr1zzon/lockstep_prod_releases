@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 7,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b7.exe",
-  "sha256": "683de78ea012a60f8c7f5a23713269c5d4462a09d8dcd4a36bfde4ff931170f6",
-  "notes": "Тест: сообщение ловится во всю ширину диалога - зажать и тянуть для выделения можно и мимо пузыря, слева. Плюс зажатие включает выделение, распыление при удалении."
+  "build": 8,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b8.exe",
+  "sha256": "16b8f0a6734267efb3b61d6f150e0c02fc7f17fd3d9ff830d18f65444fa5e8d6",
+  "notes": "Тест: зажать на строке сообщения (в т.ч. в пустой зоне слева) и потянуть - выделение включается сразу, без ожидания долгого нажатия."
 }
