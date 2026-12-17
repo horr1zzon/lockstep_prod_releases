@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 9,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b9.exe",
-  "sha256": "194379ab5d23c49b89b58527bb34c6189cffb22b5fe423d46b534b4f36cd66d8",
-  "notes": "Тест: удаление сообщения - анимация «сгорает с края» вместо распыления. Плюс зажать слева и потянуть для выделения."
+  "build": 10,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b10.exe",
+  "sha256": "ed2c54cd7f28f3951ad1be13db98e07dca1d0509601d7a80ad852df8e0eb5587",
+  "notes": "Тест: удаление сообщения - распыление на мелкие частицы его же цветов (как в Telegram), 1.2 с."
 }
