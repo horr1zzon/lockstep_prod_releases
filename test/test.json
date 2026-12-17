@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 12,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b12.exe",
-  "sha256": "6e821773f00b4b830074530a341ba9ec797ad2a4db369720dbbc8cc7131fec9a",
-  "notes": "Тест: удаление плавнее (кэш буфера окна), сообщения сразу занимают место удалённого во время анимации; при отправке одна анимация появления без второго дёрганья."
+  "build": 13,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b13.exe",
+  "sha256": "90711c053f5dfd602323c876a66a2855a7e4e7a9728f078a56d1cfa88ae93667",
+  "notes": "Тест: плавная прокрутка чата с инерцией; мягкое появление сообщения одним доездом, без качания."
 }
