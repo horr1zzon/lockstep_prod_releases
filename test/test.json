@@ -1,7 +1,7 @@
 {
   "v": "2.9.8",
-  "build": 14,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b14.exe",
-  "sha256": "7a27002cb0d04734dc952b0bfa4a9e7be7caf96799d1057c0a8a3a039be4c4b7",
-  "notes": "Тест: автопрокрутка при выделении у краёв и перетягивании средней кнопкой; плавнее прокрутка (кэш текста); галочка Удалить для всех по умолчанию."
+  "build": 15,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.8_b15.exe",
+  "sha256": "6f92a9a669813b0981c79c3a6fe1049df8329af8260ffebedd3b51d5f002b460",
+  "notes": "Тест: анимация удаления доигрывает на месте (верхние сообщения опускаются, частицы не едут вниз)."
 }
