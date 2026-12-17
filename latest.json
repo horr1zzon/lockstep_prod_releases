@@ -1,8 +1,8 @@
 {
-  "version": "2.9.5",
+  "version": "2.9.7",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.5.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.7.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Пчелиные баннеры и фоны профиля. В выборе баннеров, фонов и значков добавлены страницы и поиск.",
-  "sha256": "0850091c0a142727258ed777957dd2ee47d8efa2c85d9e29ca76589324a6b367"
+  "notes": "Интерфейс теперь на 12 языках, выбор языка с флагами в настройках и окне входа. Убрано мерцание текста в поле ввода чата.",
+  "sha256": "22e98a32e4b3b9a540aaf9101308357771c59ae59fc6207e605c6208ec5513ad"
 }
