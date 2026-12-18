@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 52,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b52.exe",
-  "sha256": "f116b5686a72d36d39342696e159334c97c78975e88c9e6e29934c7dcfc92e5d",
-  "notes": "Меню трея поверх оверлеев."
+  "build": 53,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b53.exe",
+  "sha256": "b0502dfbebb85417d8459bc611988d8eccf152ceda93483161c68d5750186779",
+  "notes": "Число друзей в оверлее + фильтры; рейд-оверлей не прячется тумблером списка."
 }
