@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 50,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b50.exe",
-  "sha256": "e64967d735d5b560ce3352f6648c95ce0269acc8402ee8d9352ab61279e0a50a",
-  "notes": "Кнопки окна впритык к углу - друзья и чат (образец)."
+  "build": 51,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b51.exe",
+  "sha256": "09f273a05d3ee2ead0cc930c8ad12db7b13406d9819f8c680ebbaed2fb66159d",
+  "notes": "Отступы в «Управление оверлеями», сброс расположения внизу."
 }
