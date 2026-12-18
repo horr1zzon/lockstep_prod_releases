@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 54,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b54.exe",
-  "sha256": "8d28c7f699617acadf7a7f01398b1aaa07287e56691689d3f2fab8ca76a89729",
-  "notes": "Независимая ширина оверлея списка друзей."
+  "build": 55,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b55.exe",
+  "sha256": "ee9553e1b0503f8973e00c1d1435ee6c11c83d25a63c9dd8c0cf39e6b707a7e3",
+  "notes": "Анимация старта: затемнение + GO по центру (как в редакторе)."
 }
