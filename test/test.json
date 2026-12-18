@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 77,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b77.exe",
-  "sha256": "f3d9505932737ac72c560f0e954f8a87bb1146144af9c16b773c2925721179a7",
-  "notes": "Плавная прокрутка: чат группы, награды, уведомления, настройки."
+  "build": 78,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b78.exe",
+  "sha256": "d64adef5d05e053bae0f4d7fb6e5cf307de39a17bcfe546cb97e7d6fde85ff34",
+  "notes": "Ультра-плавный скролл: друзья, чат, профиль."
 }
