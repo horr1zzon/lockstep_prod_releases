@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 19,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b19.exe",
-  "sha256": "038c124fa8eab9b073d31d6037217e21fe4ef1b3928097105a00eb5a0bddbb79",
-  "notes": "Панель смайликов открывается по наведению на кнопку (чат, группа, комментарии, «О себе») и закрывается, когда уводишь мышь. Реакции на сообщения - по-прежнему по клику."
+  "build": 20,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b20.exe",
+  "sha256": "8e92b700b3872857b991ca02c1c1aff36bae17939328afad4c1cac991d8dd193",
+  "notes": "Кнопка «вниз» в личном чате по твоим настройкам: по центру, полупрозрачный фон, серая обводка и стрелка, порог 500 px."
 }
