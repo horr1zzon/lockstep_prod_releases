@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 33,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b33.exe",
-  "sha256": "f46b42f1308bddc5e20a9df4cca28f12497b8c2b2c8fd371e1e7afa41269027e",
-  "notes": "Пустой оверлей рейда виден в режиме перемещения - можно поставить место заранее."
+  "build": 34,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b34.exe",
+  "sha256": "c98048ec766ac5026393e125d1d925470f0d4b250265f7290f83dea5e00b2ab7",
+  "notes": "Блок «Управление оверлеями»: показ пустого рейд-оверлея в режиме перемещения."
 }
