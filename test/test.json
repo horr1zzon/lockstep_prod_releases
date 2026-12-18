@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 72,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b72.exe",
-  "sha256": "e620ae7ef60afe05bc8b8c0ba66dd464a89324bc0d853513fd9f66a91a56b31d",
-  "notes": "Отсчёт новой группы = число лидера."
+  "build": 73,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b73.exe",
+  "sha256": "82d5dcd6e6b4c84b826b07525132c31ee0fea082d7a1e91e0abc98e5309c3f7b",
+  "notes": "Двухтоновая подсказка значка."
 }
