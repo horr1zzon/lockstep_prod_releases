@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 28,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b28.exe",
-  "sha256": "707866c88e484f14f3bf1d61b3d25d0cf9f46517967736fe999ccc24a044a3dd",
-  "notes": "В полосе вкладок чата видно 2, остальные - в выпадающем списке."
+  "build": 29,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b29.exe",
+  "sha256": "fbf7f28b7e36922cd4b73b32243b8a29c5cfb6877f90eaf9e7f35bc31dab7270",
+  "notes": "Смайлики в превью закреплённого сообщения теперь маленькие под размер строки - не вылезают и не обрезаются."
 }
