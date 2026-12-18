@@ -1,0 +1,7 @@
+{
+  "v": "2.9.10",
+  "build": 2,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b2.exe",
+  "sha256": "84f7ce7cf90c4d6f64b271806edb412d1d11caff4fe7f1301b810b66a4f7c6e6",
+  "notes": "Переход к сообщению по клику на цитату. Ctrl+Backspace удаляет слово."
+}
