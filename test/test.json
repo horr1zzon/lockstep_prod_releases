@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 41,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b41.exe",
-  "sha256": "91ab0fcb1d84463fb695b58761cbddcc96e3db995cba0e9dfe859dec74c2d9a2",
-  "notes": "Анимация старта «Сияние снизу»; читаемые вкладки чата."
+  "build": 42,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b42.exe",
+  "sha256": "2834acaa9c672445155d82a962b81b4a35711cf16047820efffb626be2e1f4c6",
+  "notes": "Вставка друзей между таймером и рейдом; в чате мини-профиль и меню друга по вкладке."
 }
