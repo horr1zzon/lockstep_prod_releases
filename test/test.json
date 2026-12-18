@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 24,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b24.exe",
-  "sha256": "0b47ee1fd9f50438f0ddbbf0b819259dc48ceb0f860da1e0e90aa132a9180ea2",
-  "notes": "Разделители дат в личном чате - всегда полная дата (понедельник, 14 декабря 2026 г.)."
+  "build": 25,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b25.exe",
+  "sha256": "f33864aabf934eadc6120b9543b43ecc2b4f8be9834f7b9133b9e2a6797d0917",
+  "notes": "Вкладки открытых диалогов (первая версия): в шапке полоса вкладок (аватар + ник + крестик), до 3 видно, остальные под кнопкой со стрелкой; максимум 10, клик - переключение, крестик - закрыть, закрытие окна сбрасывает все."
 }
