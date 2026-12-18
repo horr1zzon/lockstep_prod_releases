@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 71,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b71.exe",
-  "sha256": "a83f11b9e355bf157e4fbdc4e239657f5c4c9cd2355a17fb07ad00883d9008ab",
-  "notes": "Тумблер секунды старта на таймере."
+  "build": 72,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b72.exe",
+  "sha256": "e620ae7ef60afe05bc8b8c0ba66dd464a89324bc0d853513fd9f66a91a56b31d",
+  "notes": "Отсчёт новой группы = число лидера."
 }
