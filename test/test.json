@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 35,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b35.exe",
-  "sha256": "2daa5383fff5b87e71b40ab5caa693a7c8270d2ba7143e2cdb580836db0bf0a6",
-  "notes": "Прикрепление оверлея рейда к таймеру и к оверлею друзей + кнопка открепления."
+  "build": 36,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b36.exe",
+  "sha256": "cf563ed677c4f68ce16be1844d110e0243fa0a6449a6566d588079f2acf2da06",
+  "notes": "Вставка оверлея рейда между оверлеями: соседний плавно отъезжает, без наложения."
 }
