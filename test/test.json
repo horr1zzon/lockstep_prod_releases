@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 36,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b36.exe",
-  "sha256": "cf563ed677c4f68ce16be1844d110e0243fa0a6449a6566d588079f2acf2da06",
-  "notes": "Вставка оверлея рейда между оверлеями: соседний плавно отъезжает, без наложения."
+  "build": 37,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b37.exe",
+  "sha256": "19aecea59470f505b3c9fdc3015353e2f2ebd01725a095fcc35122bad4713b8e",
+  "notes": "Тумблер «Отображать список друзей» в блоке «Управление оверлеями»."
 }
