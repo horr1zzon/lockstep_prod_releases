@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 3,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b3.exe",
-  "sha256": "3d808a5902f536bc533db7606e0789d39d7c16c8da5920dada10a64c87636dd6",
+  "build": 4,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b4.exe",
+  "sha256": "077a5011e8e37313deef4fc95b9dde8d965240111ef156b70d2958c149d49eeb",
   "notes": "Подсветка сообщения при ответе и переходе. Переход к закреплённому. Ctrl+Backspace удаляет слово."
 }
