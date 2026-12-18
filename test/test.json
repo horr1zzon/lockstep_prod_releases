@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 40,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b40.exe",
-  "sha256": "f109a50b929f65220e07739633c5c87f289576c2f96282d743d0b91e3c0d1f52",
-  "notes": "Больше отступ снизу в плашке закреплённого сообщения."
+  "build": 41,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b41.exe",
+  "sha256": "91ab0fcb1d84463fb695b58761cbddcc96e3db995cba0e9dfe859dec74c2d9a2",
+  "notes": "Анимация старта «Сияние снизу»; читаемые вкладки чата."
 }
