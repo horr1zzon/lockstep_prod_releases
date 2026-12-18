@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 37,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b37.exe",
-  "sha256": "19aecea59470f505b3c9fdc3015353e2f2ebd01725a095fcc35122bad4713b8e",
-  "notes": "Тумблер «Отображать список друзей» в блоке «Управление оверлеями»."
+  "build": 38,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b38.exe",
+  "sha256": "b4861c149d881a500884e1fb6466eaf972066033ca60fca65af2028a4c217387",
+  "notes": "Вертикальная регулировка рейд-оверлея слева/справа; кнопка сброса расположения оверлеев."
 }
