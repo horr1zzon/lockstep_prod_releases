@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 20,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b20.exe",
-  "sha256": "8e92b700b3872857b991ca02c1c1aff36bae17939328afad4c1cac991d8dd193",
-  "notes": "Кнопка «вниз» в личном чате по твоим настройкам: по центру, полупрозрачный фон, серая обводка и стрелка, порог 500 px."
+  "build": 21,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b21.exe",
+  "sha256": "8b1e64ba95594a42cdf814847d1f82f49b2557dedff776c3f659aff6bae737e4",
+  "notes": "Панель смайликов закрывается быстрее, когда уводишь мышь (около 100 мс вместо 300)."
 }
