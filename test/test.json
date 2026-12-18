@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 21,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b21.exe",
-  "sha256": "8b1e64ba95594a42cdf814847d1f82f49b2557dedff776c3f659aff6bae737e4",
-  "notes": "Панель смайликов закрывается быстрее, когда уводишь мышь (около 100 мс вместо 300)."
+  "build": 22,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b22.exe",
+  "sha256": "43f7b2c667754bc12e1b0c19401a60dd4e282b0507acdbf0321bd80979796229",
+  "notes": "Массовое удаление: распыление частицами играет максимум у 6 видимых сообщений, остальные убираются мгновенно - без лагов при удалении многих сразу."
 }
