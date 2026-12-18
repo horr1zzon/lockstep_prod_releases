@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 7,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b7.exe",
-  "sha256": "ab0aee786aad35051a349542e4bd4d9c3630d88bd39e9bfff8646a591474fea9",
-  "notes": "Подсветка сообщения: короче и заметнее (2 вспышки за 1.4 с). Плюс чаты без лагов при прокрутке, переход к закреплённому, Ctrl+Backspace удаляет слово."
+  "build": 8,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b8.exe",
+  "sha256": "2588196817715e8900a6747cf6843b5b9f1024af9cf2e343d0a425214a85e065",
+  "notes": "Прокрутка личного чата ровнее: доводка привязана ко времени, а не к числу кадров (ровнее при любом fps). Плюс всё из прошлых сборок."
 }
