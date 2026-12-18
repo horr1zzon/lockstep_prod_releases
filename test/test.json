@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 31,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b31.exe",
-  "sha256": "6413127b7a6347698132a9f5bf7386b98f32a59003c4980f205f59b4d664aa95",
-  "notes": "Отдельный оверлей для тех, кто с тобой в рейде."
+  "build": 32,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b32.exe",
+  "sha256": "4e8e2935712af70f07e40266767267f85e4b8a564d3fcf2d7b00e148bbd27fcf",
+  "notes": "Бинд на скрытие оверлея рейда (Ctrl+Alt+R)."
 }
