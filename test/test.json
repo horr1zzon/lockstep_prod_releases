@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 60,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b60.exe",
-  "sha256": "cadfd7e0a37ad86b0a3011929280654164002b3833d1c6e32f43db766c7c812a",
-  "notes": "Стиль окна списка, фикс анимации GO, переключатель значков оверлея."
+  "build": 61,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b61.exe",
+  "sha256": "91574d3fd4246032179c6dd7221002f20c4cebcc72bee0311ccf88943c53cade",
+  "notes": "GO без ореола, окно списка 95% и прежний крестик."
 }
