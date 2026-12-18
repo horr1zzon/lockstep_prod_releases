@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 69,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b69.exe",
-  "sha256": "c1ba98b1d52eb64e872172dc389f4d8e6739413892aafe38a845df9f85a1c5c1",
-  "notes": "Список друзей растёт сам до 30."
+  "build": 70,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b70.exe",
+  "sha256": "519054f6b00f81b2259038c9c131575c3130794cbff3cc11aaf204004353c69a",
+  "notes": "Плавная прокрутка списка друзей."
 }
