@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 38,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b38.exe",
-  "sha256": "b4861c149d881a500884e1fb6466eaf972066033ca60fca65af2028a4c217387",
-  "notes": "Вертикальная регулировка рейд-оверлея слева/справа; кнопка сброса расположения оверлеев."
+  "build": 39,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b39.exe",
+  "sha256": "1d26bc3d2678e8891ea9e0b055e3971cf39f7e1198f6b5dc8f45f5f7e48e88da",
+  "notes": "Прикреплённые оверлеи двигаются с таймером как целое; открепление перетаскиванием, без кнопок."
 }
