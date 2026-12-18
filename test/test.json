@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 73,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b73.exe",
-  "sha256": "82d5dcd6e6b4c84b826b07525132c31ee0fea082d7a1e91e0abc98e5309c3f7b",
-  "notes": "Двухтоновая подсказка значка."
+  "build": 74,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b74.exe",
+  "sha256": "58af5f6f2ef75564c7273d59efad7cc132ebb6330ed0d92073feae41155d6210",
+  "notes": "Подсказка значка «Графит с бликом» 97%."
 }
