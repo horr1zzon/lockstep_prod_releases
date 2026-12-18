@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 61,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b61.exe",
-  "sha256": "91574d3fd4246032179c6dd7221002f20c4cebcc72bee0311ccf88943c53cade",
-  "notes": "GO без ореола, окно списка 95% и прежний крестик."
+  "build": 62,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b62.exe",
+  "sha256": "24b2a2be10d428cfd0777de3e92a7ffc60582fef8b7cdc13d0c0dd6dfb1fe0bf",
+  "notes": "Окно списка тащится за любое место."
 }
