@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 13,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b13.exe",
-  "sha256": "6ca1aaf9ea957b628437ca350b31d6be5114da3e68235a7ee700938dff9b96b4",
-  "notes": "Панель смайликов больше не перекрывает поле ввода (встаёт над самим полем во всех местах: чат, группа, комментарии, «О себе»)."
+  "build": 14,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b14.exe",
+  "sha256": "742da29dafd7dbccd6f64b325361fd584b16b390e43112713e4e15639f5e84d0",
+  "notes": "Правка профиля: ESC и «Отмена» при несохранённом «О себе» дают ту же тряску, что и «Применить» (редактор больше не остаётся открытым); ESC в правке отменяет правку, а не закрывает окно."
 }
