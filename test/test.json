@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 43,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b43.exe",
-  "sha256": "362e19039029392f934d15c9d408456e17b2aaae9760197bbb1e8f95c0bc8ee5",
-  "notes": "Настройка списка оверлея друзей (окно «Настроить список»); по умолчанию никого + подсказка."
+  "build": 44,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b44.exe",
+  "sha256": "c1ef7161585a327241e6fb136cc3a8483ca12ec9112c5352458adc9c16772c79",
+  "notes": "Анимация старта «Сияние снизу» заметнее."
 }
