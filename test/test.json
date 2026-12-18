@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 12,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b12.exe",
-  "sha256": "23b9d4bd1e0865d2edec7a067d0ddb7027b9596c9ac892fa9653b59ef4253571",
-  "notes": "В «О себе» можно вставлять смайлики (кнопка в правке + цветные смайлики в поле и при показе). Клик по всей плашке закрепа, батчинг текста личного чата."
+  "build": 13,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b13.exe",
+  "sha256": "6ca1aaf9ea957b628437ca350b31d6be5114da3e68235a7ee700938dff9b96b4",
+  "notes": "Панель смайликов больше не перекрывает поле ввода (встаёт над самим полем во всех местах: чат, группа, комментарии, «О себе»)."
 }
