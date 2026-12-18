@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 30,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b30.exe",
-  "sha256": "1e8d186d6f5035b319f5021f8f14c6143af99c86cf92d198e4f15d38ee8beb81",
-  "notes": "Вкладка настроек «Таймер» переименована в «Оверлей»."
+  "build": 31,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b31.exe",
+  "sha256": "6413127b7a6347698132a9f5bf7386b98f32a59003c4980f205f59b4d664aa95",
+  "notes": "Отдельный оверлей для тех, кто с тобой в рейде."
 }
