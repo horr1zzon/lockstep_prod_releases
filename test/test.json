@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 55,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b55.exe",
-  "sha256": "ee9553e1b0503f8973e00c1d1435ee6c11c83d25a63c9dd8c0cf39e6b707a7e3",
-  "notes": "Анимация старта: затемнение + GO по центру (как в редакторе)."
+  "build": 56,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b56.exe",
+  "sha256": "63108683250e4539c14bb7fe97d23736b157606214d5916da582b5235249fb9b",
+  "notes": "Секунды отсчёта в настройках + синхронизация экрана новым участникам."
 }
