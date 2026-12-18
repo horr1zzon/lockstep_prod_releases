@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 42,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b42.exe",
-  "sha256": "2834acaa9c672445155d82a962b81b4a35711cf16047820efffb626be2e1f4c6",
-  "notes": "Вставка друзей между таймером и рейдом; в чате мини-профиль и меню друга по вкладке."
+  "build": 43,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b43.exe",
+  "sha256": "362e19039029392f934d15c9d408456e17b2aaae9760197bbb1e8f95c0bc8ee5",
+  "notes": "Настройка списка оверлея друзей (окно «Настроить список»); по умолчанию никого + подсказка."
 }
