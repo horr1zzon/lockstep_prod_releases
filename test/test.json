@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 39,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b39.exe",
-  "sha256": "1d26bc3d2678e8891ea9e0b055e3971cf39f7e1198f6b5dc8f45f5f7e48e88da",
-  "notes": "Прикреплённые оверлеи двигаются с таймером как целое; открепление перетаскиванием, без кнопок."
+  "build": 40,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b40.exe",
+  "sha256": "f109a50b929f65220e07739633c5c87f289576c2f96282d743d0b91e3c0d1f52",
+  "notes": "Больше отступ снизу в плашке закреплённого сообщения."
 }
