@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 48,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b48.exe",
-  "sha256": "e49a13383fc52c19d19ee9b25e1b075ef0a9ff4ca56fe1b6803d178f14ab3da2",
-  "notes": "Всплеск GO на секунде старта."
+  "build": 49,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b49.exe",
+  "sha256": "65869c8757666c35ef90e93e15d35726450b2318542d1e246fa05a733b7dd266",
+  "notes": "Рейд-оверлей между таймером и друзьями с любой стороны."
 }
