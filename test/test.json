@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 58,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b58.exe",
-  "sha256": "934e472fa295feba3d6ddf982f3720e69226aea55a2303a7edd98e48da7de4f1",
-  "notes": "Пункт меню: Создать группу вне группы."
+  "build": 60,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b60.exe",
+  "sha256": "cadfd7e0a37ad86b0a3011929280654164002b3833d1c6e32f43db766c7c812a",
+  "notes": "Стиль окна списка, фикс анимации GO, переключатель значков оверлея."
 }
