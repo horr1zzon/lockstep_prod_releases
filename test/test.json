@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 15,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b15.exe",
-  "sha256": "552c06919ea8e0b93a7f575a7c74b76add56694dd8a988d9509c6ac5d941da4d",
-  "notes": "В личном чате при прокрутке вверх внизу справа появляется кнопка со стрелкой вниз - клик плавно возвращает к концу переписки (появляется и исчезает с анимацией)."
+  "build": 16,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b16.exe",
+  "sha256": "913a810f399a27807af0ba79754eec162380684a41812dd9f4f44a00cc999d91",
+  "notes": "Батчинг текста перенесён на чат группы и комментарии профиля - прокрутка там тоже плавнее. Проверь, что текст и смайлики в группе и в комментариях на месте."
 }
