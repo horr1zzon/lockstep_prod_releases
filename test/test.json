@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 11,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b11.exe",
-  "sha256": "eb24558decf0507eeb176bee32dcac4dddd5c27626c47beda2a71b0ed6ce42de",
-  "notes": "Клик по всей плашке закреплённого сообщения ведёт к нему (зона больше не перехватывается сообщениями при прокрутке). Плюс батчинг текста личного чата из прошлой сборки."
+  "build": 12,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b12.exe",
+  "sha256": "23b9d4bd1e0865d2edec7a067d0ddb7027b9596c9ac892fa9653b59ef4253571",
+  "notes": "В «О себе» можно вставлять смайлики (кнопка в правке + цветные смайлики в поле и при показе). Клик по всей плашке закрепа, батчинг текста личного чата."
 }
