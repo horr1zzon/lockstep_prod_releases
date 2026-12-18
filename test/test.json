@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 29,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b29.exe",
-  "sha256": "fbf7f28b7e36922cd4b73b32243b8a29c5cfb6877f90eaf9e7f35bc31dab7270",
-  "notes": "Смайлики в превью закреплённого сообщения теперь маленькие под размер строки - не вылезают и не обрезаются."
+  "build": 30,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b30.exe",
+  "sha256": "1e8d186d6f5035b319f5021f8f14c6143af99c86cf92d198e4f15d38ee8beb81",
+  "notes": "Вкладка настроек «Таймер» переименована в «Оверлей»."
 }
