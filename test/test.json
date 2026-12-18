@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 66,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b66.exe",
-  "sha256": "fc59b2cc4c7769029d4321bab19104536ecb0db39677de4428250c6cd5eec60c",
-  "notes": "Значки в закреплённом оверлее по тумблеру."
+  "build": 67,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b67.exe",
+  "sha256": "d88040e85f882403f31b7525887d9e30ff0ed8f1114ea762e3e5556f9b218d6b",
+  "notes": "Подпись тумблера значков."
 }
