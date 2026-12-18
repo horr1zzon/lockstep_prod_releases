@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 67,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b67.exe",
-  "sha256": "d88040e85f882403f31b7525887d9e30ff0ed8f1114ea762e3e5556f9b218d6b",
-  "notes": "Подпись тумблера значков."
+  "build": 68,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b68.exe",
+  "sha256": "0553778ce3601f221682f237f142a35f65f6dbb2073e5a04e1898becd1f48247",
+  "notes": "Вертикаль друзей = число друзей; рейд независим."
 }
