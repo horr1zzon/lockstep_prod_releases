@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 56,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b56.exe",
-  "sha256": "63108683250e4539c14bb7fe97d23736b157606214d5916da582b5235249fb9b",
-  "notes": "Секунды отсчёта в настройках + синхронизация экрана новым участникам."
+  "build": 57,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b57.exe",
+  "sha256": "1db42fcb0ac0221db57afb68e369e0066b880129d3d81459a55c7af52f1dd02f",
+  "notes": "Фикс id степперов/галочек, ручной ввод числа, перетаскивание окна списка."
 }
