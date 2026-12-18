@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 53,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b53.exe",
-  "sha256": "b0502dfbebb85417d8459bc611988d8eccf152ceda93483161c68d5750186779",
-  "notes": "Число друзей в оверлее + фильтры; рейд-оверлей не прячется тумблером списка."
+  "build": 54,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b54.exe",
+  "sha256": "8d28c7f699617acadf7a7f01398b1aaa07287e56691689d3f2fab8ca76a89729",
+  "notes": "Независимая ширина оверлея списка друзей."
 }
