@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 64,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b64.exe",
-  "sha256": "1aa89fb2722e6dc64d25a940163209f181c67fb27d451d44da487c9b0a3bae22",
-  "notes": "Цвет анимации GO + выбор цвета; плавные ползунки."
+  "build": 65,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b65.exe",
+  "sha256": "50fcd1bef9c70ceb6765be30ea2866318b08a570f09335e3ffcf42cb11ef6db2",
+  "notes": "Окно списка 98%."
 }
