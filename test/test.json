@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 75,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b75.exe",
-  "sha256": "0810cd62e5bc790a29ef306947d7848f279c34cfda7c39d99a98b1389c0251fd",
-  "notes": "Подсказка значка не обрезается."
+  "build": 76,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b76.exe",
+  "sha256": "35aba71bc43953ddfed34c76ffca5ae3bf8a33a23bcb2488e31e6596551dc110",
+  "notes": "Подсказка значка не прячется под полем поиска."
 }
