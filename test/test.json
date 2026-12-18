@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 8,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b8.exe",
-  "sha256": "2588196817715e8900a6747cf6843b5b9f1024af9cf2e343d0a425214a85e065",
-  "notes": "Прокрутка личного чата ровнее: доводка привязана ко времени, а не к числу кадров (ровнее при любом fps). Плюс всё из прошлых сборок."
+  "build": 9,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b9.exe",
+  "sha256": "d27dbb4fd9b7279b55dae56d97e170dc1edb2f5faab672ea416040fdd19a45d4",
+  "notes": "Подсветка сообщения теперь синяя (была тусклой на сером акценте). Окна закрываются быстрее. Прокрутка личного чата ровнее."
 }
