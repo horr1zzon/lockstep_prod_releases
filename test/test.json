@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 46,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b46.exe",
-  "sha256": "029260553e82a89a0f8b5d103eeab911e90f1fd237abf31d1e063e733732c70c",
-  "notes": "Заглушки оверлеев крупнее, мини-профиль по аватарке вкладки."
+  "build": 47,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b47.exe",
+  "sha256": "52a7024f9bc52561f8a20068366461f6c7e1c935ce635fef39788f67d2002230",
+  "notes": "Скролл настроек, размер рейд-оверлея, меню ПКМ поверх."
 }
