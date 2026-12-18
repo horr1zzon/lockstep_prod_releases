@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 76,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b76.exe",
-  "sha256": "35aba71bc43953ddfed34c76ffca5ae3bf8a33a23bcb2488e31e6596551dc110",
-  "notes": "Подсказка значка не прячется под полем поиска."
+  "build": 77,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b77.exe",
+  "sha256": "f3d9505932737ac72c560f0e954f8a87bb1146144af9c16b773c2925721179a7",
+  "notes": "Плавная прокрутка: чат группы, награды, уведомления, настройки."
 }
