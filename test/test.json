@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 27,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b27.exe",
-  "sha256": "b814b7c22506dc0d0a193e050c33133031e299f9f31fe68672db6a1bb90ae625",
-  "notes": "Звук нока участника играет только если он в одном рейде с тобой (раньше срабатывал и на того, кто в другой игре). Плюс переподключение после обрыва, автооткрытие группы, снятие готовности после рейда."
+  "build": 28,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b28.exe",
+  "sha256": "707866c88e484f14f3bf1d61b3d25d0cf9f46517967736fe999ccc24a044a3dd",
+  "notes": "В полосе вкладок чата видно 2, остальные - в выпадающем списке."
 }
