@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 32,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b32.exe",
-  "sha256": "4e8e2935712af70f07e40266767267f85e4b8a564d3fcf2d7b00e148bbd27fcf",
-  "notes": "Бинд на скрытие оверлея рейда (Ctrl+Alt+R)."
+  "build": 33,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b33.exe",
+  "sha256": "f46b42f1308bddc5e20a9df4cca28f12497b8c2b2c8fd371e1e7afa41269027e",
+  "notes": "Пустой оверлей рейда виден в режиме перемещения - можно поставить место заранее."
 }
