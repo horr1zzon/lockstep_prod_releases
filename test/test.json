@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 22,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b22.exe",
-  "sha256": "43f7b2c667754bc12e1b0c19401a60dd4e282b0507acdbf0321bd80979796229",
-  "notes": "Массовое удаление: распыление частицами играет максимум у 6 видимых сообщений, остальные убираются мгновенно - без лагов при удалении многих сразу."
+  "build": 23,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b23.exe",
+  "sha256": "7b8ba7b39709e6ba439d8514b355ad65267b01037f104d04f1d488053a7ff879",
+  "notes": "Смайлики в превью закреплённого сообщения теперь цветные (были квадратиками)."
 }
