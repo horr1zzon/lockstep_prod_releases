@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 6,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b6.exe",
-  "sha256": "73e51a5dc66aafdc7bf758197b72c17cd154d9d98e6548ff385bf06cb6f6b79e",
-  "notes": "Чат группы не лагает при прокрутке. Плюс всё из прошлых сборок: чат с другом без лагов, подсветка при ответе и переходе, переход к закреплённому, Ctrl+Backspace удаляет слово."
+  "build": 7,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b7.exe",
+  "sha256": "ab0aee786aad35051a349542e4bd4d9c3630d88bd39e9bfff8646a591474fea9",
+  "notes": "Подсветка сообщения: короче и заметнее (2 вспышки за 1.4 с). Плюс чаты без лагов при прокрутке, переход к закреплённому, Ctrl+Backspace удаляет слово."
 }
