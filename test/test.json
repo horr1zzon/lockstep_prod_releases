@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 57,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b57.exe",
-  "sha256": "1db42fcb0ac0221db57afb68e369e0066b880129d3d81459a55c7af52f1dd02f",
-  "notes": "Фикс id степперов/галочек, ручной ввод числа, перетаскивание окна списка."
+  "build": 58,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b58.exe",
+  "sha256": "934e472fa295feba3d6ddf982f3720e69226aea55a2303a7edd98e48da7de4f1",
+  "notes": "Пункт меню: Создать группу вне группы."
 }
