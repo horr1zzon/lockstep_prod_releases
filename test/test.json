@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 47,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b47.exe",
-  "sha256": "52a7024f9bc52561f8a20068366461f6c7e1c935ce635fef39788f67d2002230",
-  "notes": "Скролл настроек, размер рейд-оверлея, меню ПКМ поверх."
+  "build": 48,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b48.exe",
+  "sha256": "e49a13383fc52c19d19ee9b25e1b075ef0a9ff4ca56fe1b6803d178f14ab3da2",
+  "notes": "Всплеск GO на секунде старта."
 }
