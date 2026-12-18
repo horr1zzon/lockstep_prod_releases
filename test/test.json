@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 16,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b16.exe",
-  "sha256": "913a810f399a27807af0ba79754eec162380684a41812dd9f4f44a00cc999d91",
-  "notes": "Батчинг текста перенесён на чат группы и комментарии профиля - прокрутка там тоже плавнее. Проверь, что текст и смайлики в группе и в комментариях на месте."
+  "build": 17,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b17.exe",
+  "sha256": "1988680e09785670c28ac22b52dd9ca75fba803b0345e07cec7b5cac4ac268bf",
+  "notes": "Панель смайликов в «О себе» открывается вниз, под кнопкой (в чате и комментариях - по-прежнему над полем)."
 }
