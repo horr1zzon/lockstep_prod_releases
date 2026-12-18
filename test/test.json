@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 10,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b10.exe",
-  "sha256": "ea6b44b1a35cf51cf9fb4a9b7f5749b6d6ad476a22c26b595af08030551efa31",
-  "notes": "Личный чат: весь текст ленты рисуется одним заходом вместо десятков за кадр - прокрутка должна стать заметно плавнее. Проверь, что текст и смайлики в личном чате на месте."
+  "build": 11,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b11.exe",
+  "sha256": "eb24558decf0507eeb176bee32dcac4dddd5c27626c47beda2a71b0ed6ce42de",
+  "notes": "Клик по всей плашке закреплённого сообщения ведёт к нему (зона больше не перехватывается сообщениями при прокрутке). Плюс батчинг текста личного чата из прошлой сборки."
 }
