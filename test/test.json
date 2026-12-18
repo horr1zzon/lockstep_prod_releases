@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 14,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b14.exe",
-  "sha256": "742da29dafd7dbccd6f64b325361fd584b16b390e43112713e4e15639f5e84d0",
-  "notes": "Правка профиля: ESC и «Отмена» при несохранённом «О себе» дают ту же тряску, что и «Применить» (редактор больше не остаётся открытым); ESC в правке отменяет правку, а не закрывает окно."
+  "build": 15,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b15.exe",
+  "sha256": "552c06919ea8e0b93a7f575a7c74b76add56694dd8a988d9509c6ac5d941da4d",
+  "notes": "В личном чате при прокрутке вверх внизу справа появляется кнопка со стрелкой вниз - клик плавно возвращает к концу переписки (появляется и исчезает с анимацией)."
 }
