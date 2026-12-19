@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 81,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b81.exe",
-  "sha256": "b99bd917616d867b790e61c55e35c77871e2a9850ff6d76cefbe65319559f2f4",
-  "notes": "Новый фон личного чата (градиент) и цвета пузырей."
+  "build": 83,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b83.exe",
+  "sha256": "9121e0c6459d4794f3af44fa104d85f56fb5d555351229e6c7ae6d306872a92c",
+  "notes": "Цвета пузырей чата под каждый фон, фон стрелки вниз плотнее."
 }
