@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 96,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b96.exe",
-  "sha256": "a30c796239ef3aa9875798bb65c9a47d244c9b180bd0f65fba7fa510759e666a",
-  "notes": "Удаление нескольких сообщений у собеседника теперь распыляется разом, а не по очереди."
+  "build": 97,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b97.exe",
+  "sha256": "fa96d8083f90b8f8f55943b4a7c7fa9b2ca0a9fe7af3351d92444a0dce85a6e8",
+  "notes": "Переводы интерфейса добиты на всех 12 языках (длинные подсказки больше не на английском). Профиль прокручивается плавнее."
 }
