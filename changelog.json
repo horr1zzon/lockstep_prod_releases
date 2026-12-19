@@ -1,5 +1,114 @@
 [
  {
+  "v": "2.9.11",
+  "d": "2026-12-19",
+  "ru": {
+   "n": [
+    "«В рейде» вынесен в отдельный оверлей своим окном. Его можно поставить между таймером и списком друзей с любой стороны, оверлеи держатся цепочкой.",
+    "Добавлен бинд показа и скрытия оверлея «В рейде».",
+    "Вкладка настроек «Таймер» переименована в «Оверлей», в ней блок «Управление оверлеями»: показ списка друзей, рейд-оверлея, значков и сброс расположения.",
+    "Оверлей списка друзей переработан: окно «Настроить список», где отмечаются нужные игроки. Оверлей растёт сам по их числу, до 30, добавлены фильтры «только онлайн» и «нет на месте».",
+    "Таймер при перетаскивании тащит прикреплённые оверлеи как единое целое, открепление теперь перетаскиванием.",
+    "Прокрутка списка друзей, чатов, профиля, наград и уведомлений стала плавной, с инерцией.",
+    "На секунде старта в таймере и обратном отсчёте всплывает «GO» со вспышкой снизу.",
+    "Цвет анимации GO настраивается, рядом с выбором добавлена иконка сброса.",
+    "Тумблер «Старт на таймере» отключает метку секунды старта и вспышку только на таймере.",
+    "Число секунд обратного отсчёта задаётся в настройках. У лидера оно синхронизируется в группу, новый участник при входе сразу получает экран лидера.",
+    "Открытые диалоги собраны во вкладки в одном окне. Наведение на вкладку показывает мини-профиль, правый клик открывает меню друга.",
+    "По правому клику на сообщении открывается меню реакций: полоса быстрых смайликов и полная панель, в личном чате и в группе.",
+    "По правому клику на реакции открывается список, кто её поставил, с аватаркой, ником и временем. Клик по человеку открывает его профиль.",
+    "В личный чат добавлены множественные закрепы: до 20 сообщений, переключение по кругу.",
+    "Входящие сообщения появляются в открытом чате сразу.",
+    "Удаление сообщения проигрывается анимацией распыления и у собеседника, несколько сообщений распыляются одновременно.",
+    "Снятая реакция пропадает и у собеседника.",
+    "Смайлики в цитатах ответа и в уведомлениях отображаются, а не иероглифами.",
+    "Добавлена кнопка перехода к концу переписки. Панель смайликов открывается по наведению и встаёт над полем ввода.",
+    "Клик по цитате ответа перематывает к исходному сообщению с подсветкой. Ctrl+Backspace удаляет слово слева.",
+    "Цвета фонов сообщений адаптированы под фон чата.",
+    "Интерфейс переведён на 12 языков целиком.",
+    "Кнопка «По умолчанию» теперь сбрасывает размер оверлея и цвет анимации GO.",
+    "Профиль прокручивается плавнее."
+   ],
+   "f": [
+    "Правый клик по реакции больше не залипает.",
+    "«По умолчанию» перестал сбрасывать секунды обратного отсчёта.",
+    "Пустая полоса под шапкой чата теперь тянет окно, а не выделяет сообщения.",
+    "Стрелки степперов в настройках больше не конфликтуют с вкладкой «Аккаунт».",
+    "Новая версия предлагается быстрее, пока открыто окно настроек."
+   ]
+  },
+  "en": {
+   "n": [
+    "The in-raid display is now a separate overlay in its own window. It can be placed between the timer and the friends list on any side, and the overlays stay linked as a chain.",
+    "Added a hotkey to show and hide the in-raid overlay.",
+    "The Timer settings tab is now Overlay. It holds the Overlay management block: showing the friends list, the raid overlay, badges, and resetting the layout.",
+    "The friends overlay was reworked: a Set up list window where you mark the players you want. The overlay grows to fit their number, up to 30, with filters for online only and away.",
+    "Dragging the timer moves the overlays attached to it as one, and detaching is now done by dragging.",
+    "Scrolling of the friends list, chats, profile, awards and notifications is now smooth, with inertia.",
+    "At the start second the timer and the countdown show GO with a flash from below.",
+    "The GO animation color is adjustable, with a reset icon next to the choice.",
+    "The Start on timer toggle turns off the start-second marker and the flash on the timer only.",
+    "The countdown length in seconds is set in the settings. For the leader it syncs to the group, and a new member gets the leader's screen on joining.",
+    "Open chats are gathered into tabs in one window. Hovering a tab shows a mini profile, right click opens the friend menu.",
+    "Right clicking a message opens the reaction menu: a quick emoji strip and the full panel, in private chat and in a group.",
+    "Right clicking a reaction opens a list of who added it, with avatar, nickname and time. Clicking a person opens their profile.",
+    "Multiple pins were added to private chat: up to 20 messages, cycled through.",
+    "Incoming messages now appear in an open chat right away.",
+    "Deleting a message plays the dissolve animation for the other person too, and several messages dissolve at once.",
+    "A removed reaction disappears for the other person as well.",
+    "Emoji in reply quotes and in notifications now render instead of showing boxes.",
+    "Added a button to jump to the end of the chat. The emoji panel opens on hover and sits above the input field.",
+    "Clicking a reply quote scrolls to the original message with a highlight. Ctrl+Backspace deletes the word to the left.",
+    "Message bubble colors were matched to the chat background.",
+    "The interface is now fully translated into 12 languages.",
+    "The Default button now resets the overlay size and the GO animation color.",
+    "The profile scrolls more smoothly."
+   ],
+   "f": [
+    "A right click on a reaction no longer sticks.",
+    "Default no longer resets the countdown seconds.",
+    "The empty strip under the chat header now drags the window instead of selecting messages.",
+    "The stepper arrows in settings no longer conflict with the Account tab.",
+    "A new version is offered faster while the settings window is open."
+   ]
+  },
+  "de": {
+   "n": [
+    "Die Raid-Anzeige ist jetzt ein eigenes Overlay in einem eigenen Fenster. Es lässt sich zwischen Timer und Freundesliste an jeder Seite platzieren, die Overlays bleiben als Kette verbunden.",
+    "Ein Tastenkürzel zum Ein- und Ausblenden des Raid-Overlays wurde hinzugefügt.",
+    "Der Einstellungsreiter „Timer“ heißt jetzt „Overlay“. Darin der Block „Overlay-Verwaltung“: Anzeige der Freundesliste, des Raid-Overlays, der Abzeichen und Zurücksetzen der Anordnung.",
+    "Das Freunde-Overlay wurde überarbeitet: ein Fenster „Liste einrichten“, in dem die gewünschten Spieler markiert werden. Das Overlay wächst mit ihrer Zahl, bis zu 30, mit Filtern „nur online“ und „abwesend“.",
+    "Beim Ziehen nimmt der Timer die angehängten Overlays als Einheit mit, das Lösen geschieht jetzt durch Ziehen.",
+    "Das Scrollen von Freundesliste, Chats, Profil, Auszeichnungen und Benachrichtigungen ist jetzt flüssig, mit Trägheit.",
+    "In der Startsekunde zeigen Timer und Countdown „GO“ mit einem Aufblitzen von unten.",
+    "Die Farbe der GO-Animation ist einstellbar, neben der Auswahl gibt es ein Zurücksetzen-Symbol.",
+    "Der Schalter „Start am Timer“ schaltet die Startsekunden-Markierung und das Aufblitzen nur am Timer ab.",
+    "Die Countdown-Länge in Sekunden wird in den Einstellungen festgelegt. Beim Leiter wird sie in die Gruppe übernommen, ein neuer Teilnehmer bekommt beim Beitritt sofort den Bildschirm des Leiters.",
+    "Offene Chats sind in Reitern in einem Fenster zusammengefasst. Beim Überfahren eines Reiters erscheint ein Mini-Profil, ein Rechtsklick öffnet das Freundemenü.",
+    "Ein Rechtsklick auf eine Nachricht öffnet das Reaktionsmenü: eine Leiste schneller Emojis und das volle Panel, im Einzelchat und in der Gruppe.",
+    "Ein Rechtsklick auf eine Reaktion öffnet eine Liste, wer sie gesetzt hat, mit Avatar, Nick und Zeit. Ein Klick auf eine Person öffnet ihr Profil.",
+    "Im Einzelchat wurden mehrere Anheftungen hinzugefügt: bis zu 20 Nachrichten, im Kreis umschaltbar.",
+    "Eingehende Nachrichten erscheinen jetzt sofort im geöffneten Chat.",
+    "Das Löschen einer Nachricht spielt die Zerstäuben-Animation auch beim Gegenüber ab, mehrere Nachrichten zerstäuben gleichzeitig.",
+    "Eine entfernte Reaktion verschwindet auch beim Gegenüber.",
+    "Emojis in Antwortzitaten und in Benachrichtigungen werden jetzt dargestellt statt als Kästchen.",
+    "Eine Schaltfläche zum Sprung ans Ende des Chats wurde hinzugefügt. Das Emoji-Panel öffnet beim Überfahren und sitzt über dem Eingabefeld.",
+    "Ein Klick auf ein Antwortzitat springt zur ursprünglichen Nachricht mit Hervorhebung. Strg+Rücktaste löscht das Wort links.",
+    "Die Farben der Nachrichtenblasen wurden an den Chat-Hintergrund angepasst.",
+    "Die Oberfläche ist jetzt vollständig in 12 Sprachen übersetzt.",
+    "Die Schaltfläche „Standard“ setzt jetzt die Overlay-Größe und die Farbe der GO-Animation zurück.",
+    "Das Profil scrollt flüssiger."
+   ],
+   "f": [
+    "Ein Rechtsklick auf eine Reaktion bleibt nicht mehr hängen.",
+    "„Standard“ setzt die Countdown-Sekunden nicht mehr zurück.",
+    "Die leere Leiste unter der Chat-Kopfzeile zieht jetzt das Fenster, statt Nachrichten auszuwählen.",
+    "Die Stepper-Pfeile in den Einstellungen stehen nicht mehr mit dem Reiter „Konto“ in Konflikt.",
+    "Eine neue Version wird schneller angeboten, solange das Einstellungsfenster offen ist."
+   ]
+  }
+ },
+ {
   "v": "2.9.4",
   "d": "2026-12-16",
   "ru": {
