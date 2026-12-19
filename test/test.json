@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 86,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b86.exe",
-  "sha256": "e21089f0fb47989ab4e72ecd305040b876fe86641d27dc31c8538b335dcdc4d6",
-  "notes": "Список кто поставил реакцию - ник и дата-время в две строки."
+  "build": 87,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b87.exe",
+  "sha256": "4eed560a65fd7f78561df0445549c2181c307cd2665488ae764a5a8d5e56e89d",
+  "notes": "Список реакций как в Telegram - сегодня/вчера в H:MM, смайлик справа."
 }
