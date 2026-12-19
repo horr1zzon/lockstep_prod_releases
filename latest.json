@@ -1,8 +1,8 @@
 {
-  "version": "2.9.9",
+  "version": "2.9.11",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.9.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.11.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "В личных чатах появились реакции, ответы, правка и удаление сообщений, закрепление и фон чата. Можно выделять несколько сообщений сразу. Прокрутка и анимации сообщений стали плавнее.",
-  "sha256": "3626a0d78cea848326317b21efea58e9ab8be8d8d93541f2d648c287e0e76661"
+  "notes": "Реакции стали информативнее: по правому клику видно, кто поставил реакцию, с переходом в профиль. В личный чат добавлены множественные закрепы. Входящие сообщения появляются в открытом чате сразу. Интерфейс переведён на 12 языков целиком.",
+  "sha256": "3eb7e6ec5bac079d20b968acba1ceef84e0d72af4c74c9703446e63be80e2ef8"
 }
