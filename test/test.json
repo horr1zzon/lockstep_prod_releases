@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 80,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b80.exe",
-  "sha256": "054098f5d2b503196c6dab5daee4c19369fa66a80f9e20acead4f4d3511e7d9c",
-  "notes": "Откат скролла; стрелка «вниз» в чате появляется раньше."
+  "build": 81,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b81.exe",
+  "sha256": "b99bd917616d867b790e61c55e35c77871e2a9850ff6d76cefbe65319559f2f4",
+  "notes": "Новый фон личного чата (градиент) и цвета пузырей."
 }
