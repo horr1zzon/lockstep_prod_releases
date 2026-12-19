@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 94,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b94.exe",
-  "sha256": "c8a5c4243905f87722da82f4b2494d22ffaab7f79c4499f035e6e9ea6520663a",
-  "notes": "Удаление сообщения теперь с анимацией распыления и у собеседника, а не просто исчезает."
+  "build": 95,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b95.exe",
+  "sha256": "89eb05c27f904884ddd73437ae3507b91e9d0c0a9deecbfabf3b95683b3d1457",
+  "notes": "Смайлики в цитате ответа и в баннере над полем ввода теперь отображаются, а не квадратиками."
 }
