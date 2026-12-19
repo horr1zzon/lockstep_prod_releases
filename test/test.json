@@ -1,7 +1,7 @@
 {
   "v": "2.9.12",
-  "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.12_b1.exe",
-  "sha256": "cd92e2bc693a81369be03e8ff24321a78620dc38bea9d1f11a4f501477216bf7",
-  "notes": "Счётчик времени в рейде больше не сбрасывается в 0 из-за нестабильного чтения кода лобби."
+  "build": 2,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.12_b2.exe",
+  "sha256": "c9742f8c327d4de6e231c9b16fb91e33aadae8ed017170990934321ac2cd6a2d",
+  "notes": "Время в рейде не сбрасывается. Награды после просмотра больше не помечаются новыми. Строка YouTube в привязках пока без привязки."
 }
