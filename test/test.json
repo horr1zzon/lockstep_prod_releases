@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 98,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b98.exe",
-  "sha256": "49ab3c72375ccb73d893c7d28cc6d5d252f7858a76a2a6761f1fded21b1e869b",
-  "notes": "«По умолчанию» теперь сбрасывает и размер оверлея, и цвет анимации GO. Рядом с образцом цвета GO появилась иконка сброса на дефолт."
+  "build": 99,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b99.exe",
+  "sha256": "9332b20a77b1843aa1952b7148268b8ea2464ba733462977e99c490a3aed2d3e",
+  "notes": "«По умолчанию» больше не сбрасывает секунды обратного отсчёта (сбрасывает только размер, прозрачность и цвет GO)."
 }
