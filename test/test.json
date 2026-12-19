@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 84,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b84.exe",
-  "sha256": "cdeb564f6b3fb0b1d61089fb7edfb2a437d03ceb50e299845a770f148ad52eff",
-  "notes": "Множественные закрепы в чате, цвета пузырей под каждый фон."
+  "build": 85,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b85.exe",
+  "sha256": "d821762e6b1c85662e7ce4c353c60bfad6325fa49838c3e0df212ea08fe285bd",
+  "notes": "Кто поставил реакцию и когда (ПКМ по реакции), множественные закрепы."
 }
