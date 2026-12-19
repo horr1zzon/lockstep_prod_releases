@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 85,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b85.exe",
-  "sha256": "d821762e6b1c85662e7ce4c353c60bfad6325fa49838c3e0df212ea08fe285bd",
-  "notes": "Кто поставил реакцию и когда (ПКМ по реакции), множественные закрепы."
+  "build": 86,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b86.exe",
+  "sha256": "e21089f0fb47989ab4e72ecd305040b876fe86641d27dc31c8538b335dcdc4d6",
+  "notes": "Список кто поставил реакцию - ник и дата-время в две строки."
 }
