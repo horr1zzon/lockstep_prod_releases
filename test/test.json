@@ -1,0 +1,7 @@
+{
+  "v": "2.9.12",
+  "build": 1,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.12_b1.exe",
+  "sha256": "cd92e2bc693a81369be03e8ff24321a78620dc38bea9d1f11a4f501477216bf7",
+  "notes": "Счётчик времени в рейде больше не сбрасывается в 0 из-за нестабильного чтения кода лобби."
+}
