@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 89,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b89.exe",
-  "sha256": "79350d436a3c646a048927e90914b7c722a374922edbdd1ecbcf1198695f0782",
-  "notes": "Время под ником в списке реакций (фикс)."
+  "build": 90,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b90.exe",
+  "sha256": "60b34fd55eb1e47fec23f2e3186efd3da3412939b6b3ed0b2779da413ef24094",
+  "notes": "Реакции: клик по человеку в списке открывает его профиль. Смайлики в уведомлениях рисуются, а не квадратики."
 }
