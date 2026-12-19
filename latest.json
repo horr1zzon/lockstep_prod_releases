@@ -1,8 +1,8 @@
 {
-  "version": "2.9.13",
+  "version": "2.9.15",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.13.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.15.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Исправлены ошибки: в личном чате не нажимались кнопки в шапке при прокрученной переписке, а отметки о новых наградах возвращались после просмотра.",
-  "sha256": "1e576e99824ee0a1d4aca0a67206ac48051c172521f8d8a68925ae38bb880b5c"
+  "notes": "Мелкие исправления.",
+  "sha256": "b979bc39f06b1d5c74e4600825c58b5e8f5ab15a87107f5df4dc14b5e6b1891f"
 }
