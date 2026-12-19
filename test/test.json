@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 83,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b83.exe",
-  "sha256": "9121e0c6459d4794f3af44fa104d85f56fb5d555351229e6c7ae6d306872a92c",
-  "notes": "Цвета пузырей чата под каждый фон, фон стрелки вниз плотнее."
+  "build": 84,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b84.exe",
+  "sha256": "cdeb564f6b3fb0b1d61089fb7edfb2a437d03ceb50e299845a770f148ad52eff",
+  "notes": "Множественные закрепы в чате, цвета пузырей под каждый фон."
 }
