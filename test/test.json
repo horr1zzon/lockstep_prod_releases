@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 93,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b93.exe",
-  "sha256": "edf92b7dd65b265de9d63df6a13648c446085b968881aa8a3d14541869cb5cbe",
-  "notes": "Исправлено: входящие сообщения теперь появляются в открытом чате сразу. Снятая реакция пропадает и у собеседника. Пустая полоса под шапкой чата теперь тянет окно, а не выделяет."
+  "build": 94,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b94.exe",
+  "sha256": "c8a5c4243905f87722da82f4b2494d22ffaab7f79c4499f035e6e9ea6520663a",
+  "notes": "Удаление сообщения теперь с анимацией распыления и у собеседника, а не просто исчезает."
 }
