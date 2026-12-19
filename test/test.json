@@ -1,7 +1,7 @@
 {
   "v": "2.9.12",
-  "build": 2,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.12_b2.exe",
-  "sha256": "c9742f8c327d4de6e231c9b16fb91e33aadae8ed017170990934321ac2cd6a2d",
-  "notes": "Время в рейде не сбрасывается. Награды после просмотра больше не помечаются новыми. Строка YouTube в привязках пока без привязки."
+  "build": 3,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.12_b3.exe",
+  "sha256": "f3d624052ca227d5a4205850df8962cda7cf1bca08b358b6c2acdccbf651ee29",
+  "notes": "Кнопки фона и закрепа в шапке чата нажимаются при любой прокрутке. Плюс фиксы времени в рейде, наград и YouTube из b1-b2."
 }
