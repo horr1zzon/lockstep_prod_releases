@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 100,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b100.exe",
-  "sha256": "7f287098f34bffa89253831bd46ee0d06af146b48c76c3844cab729793099954",
-  "notes": "Чат группы: смайлики в цитате ответа, меню реакций по правому клику (как в личке). Переводы вычитаны."
+  "build": 101,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b101.exe",
+  "sha256": "ef61ebc87d3a123715816b76b37c14827df79ac1670c54598208b06a9820d0a4",
+  "notes": "Пока открыто окно настроек, программа опрашивает сервер чаще - новая версия предлагается быстрее."
 }
