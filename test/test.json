@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 91,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b91.exe",
-  "sha256": "9c609eff04b6479c67ae1eabcf9171b2332464a6e73daec5f6376b1c4f61d4e9",
-  "notes": "Список реакций: подсветка строки и курсор-рука при наведении. Исправлено залипание правого клика по реакции."
+  "build": 92,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b92.exe",
+  "sha256": "757835a3b6bd8c32e7ccb06a181304ddfb0dcee3c8c6026efe71841eab1f179f",
+  "notes": "Подсветка строки в списке реакций по выбранному цвету."
 }
