@@ -1,7 +1,7 @@
 {
   "v": "2.9.10",
-  "build": 88,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b88.exe",
-  "sha256": "8bb06cc0ba5529dfcc2f58374b6054df66357850a2beaad53fc74ba1b50d874e",
-  "notes": "В списке реакций аватарки слева, ник и время под ником."
+  "build": 89,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.10_b89.exe",
+  "sha256": "79350d436a3c646a048927e90914b7c722a374922edbdd1ecbcf1198695f0782",
+  "notes": "Время под ником в списке реакций (фикс)."
 }
