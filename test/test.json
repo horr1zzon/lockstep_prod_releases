@@ -1,7 +1,7 @@
 {
   "v": "2.9.16",
-  "build": 4,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.16_b4.exe",
-  "sha256": "68c07d831edd9b1cd90437e3b8ba6a62ef8f8e7c1c36ba6faea06c2d35a3e861",
+  "build": 5,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.16_b5.exe",
+  "sha256": "1fe337c83de7c0361c4b3a16d516472b54d4dcd31f4a7ebc37eaa34fd33e8798",
   "notes": "Переливающийся акцент на наградах и редких значках. «Показать всё» больше не возвращает скрытый таймер."
 }
