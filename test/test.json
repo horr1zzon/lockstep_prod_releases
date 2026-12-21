@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 3,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b3.exe",
-  "sha256": "215f29a247daef02269ec8e10cd1951165b9d6ca7be7957423f7423b311da4b0",
-  "notes": "Раскрывающиеся списки на «Оверлее» и «Управлении» теперь свёрнуты при каждом открытии настроек. Порядок в блоке «Совмещённое закрепление» меняется перетаскиванием строк."
+  "build": 4,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b4.exe",
+  "sha256": "6afb377402cfa933dd56026e5e2fac16012fbd9717b280f32bf6edb9f422c7a4",
+  "notes": "Раскрывающиеся списки на «Оверлее» и «Управлении» теперь свёрнуты при каждом открытии настроек, в том числе после сворачивания окна."
 }
