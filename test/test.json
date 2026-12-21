@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 2,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b2.exe",
-  "sha256": "ae2326507ab75c854140e1a3b844e32e1e3fb42c100ecebd009294a63d7ed6f3",
-  "notes": "Вкладка «Оверлей»: блоки раскрываются, можно держать открытыми несколько. Новый блок «Совмещённое закрепление»: порядок меняется перетаскиванием строк. На «Управлении» группы не закрываются сами."
+  "build": 3,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b3.exe",
+  "sha256": "215f29a247daef02269ec8e10cd1951165b9d6ca7be7957423f7423b311da4b0",
+  "notes": "Раскрывающиеся списки на «Оверлее» и «Управлении» теперь свёрнуты при каждом открытии настроек. Порядок в блоке «Совмещённое закрепление» меняется перетаскиванием строк."
 }
