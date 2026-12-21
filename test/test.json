@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 19,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b19.exe",
-  "sha256": "d5eb912d6c9d199606f4fef14ffd498c112ecf922e92ca1586acae35340172f5",
-  "notes": "Горячая клавиша на включение единой панели оверлеев. Назначается в «Управлении», блок «Оверлей» (по умолчанию без сочетания)."
+  "build": 20,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b20.exe",
+  "sha256": "ab9cc3f6679a6049d5cb2e4ada00e62536ab83153d93821f2aeee491837680ea",
+  "notes": "Единая панель: боковой контур теперь одной сплошной линией вдоль всего блока, без обрывов на стыках. Обводка при наведении убрана."
 }
