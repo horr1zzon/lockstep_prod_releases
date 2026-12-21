@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 4,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b4.exe",
-  "sha256": "6afb377402cfa933dd56026e5e2fac16012fbd9717b280f32bf6edb9f422c7a4",
-  "notes": "Раскрывающиеся списки на «Оверлее» и «Управлении» теперь свёрнуты при каждом открытии настроек, в том числе после сворачивания окна."
+  "build": 5,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b5.exe",
+  "sha256": "e5e985eaa30b819a5c54ac108e42f6423913e2ae63835acc21ef8b47fdae2ce4",
+  "notes": "Глобальный поиск по настройкам: строка поиска в боковой панели сверху, по вводу список совпавших настроек с указанием вкладки, клик открывает нужную вкладку и раскрывает блок."
 }
