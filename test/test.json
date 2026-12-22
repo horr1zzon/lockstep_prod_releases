@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 22,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b22.exe",
-  "sha256": "f1558847cd2f993b99d58642eaac745451f95252894957e12e4cc51043625c17",
-  "notes": "Единая панель: боковой контур с мягким краем, стык между секциями теперь ровный без зазубрин."
+  "build": 23,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b23.exe",
+  "sha256": "1761c89cc097654f15d62229615052c851d37888fc324f7c281659ed877f2490",
+  "notes": "Единая панель оверлеев теперь рисуется одним окном: секции склеиваются в цельную карточку без швов, перетаскивание и размер работают на весь блок, скрытие таймера не накладывает рейд."
 }
