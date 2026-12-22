@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 21,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b21.exe",
-  "sha256": "a3491227b352a29843ac4fbff92e73583f3acdd5d6870652e0cc799109bceb12",
-  "notes": "Единая панель: боковая линия на стыке секций теперь без зазубрин. Скруглённая обводка при показе таймера убрана (оверлеи остаются одним блоком)."
+  "build": 22,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b22.exe",
+  "sha256": "f1558847cd2f993b99d58642eaac745451f95252894957e12e4cc51043625c17",
+  "notes": "Единая панель: боковой контур с мягким краем, стык между секциями теперь ровный без зазубрин."
 }
