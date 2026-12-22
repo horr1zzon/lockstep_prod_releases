@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 25,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b25.exe",
-  "sha256": "4a03eec2ad61f56c601a1326f75d274e2b860a6c034650820e1dc85e64d13895",
-  "notes": "Единая панель: размер списка друзей и рейда при скрытии таймера больше не прыгает."
+  "build": 26,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b26.exe",
+  "sha256": "7cb8beadd9b2abee0faba74333581a899c05d2597470969b52912f8bd61765c0",
+  "notes": "Единая панель: при скрытии таймера блок уезжает на сохранённое свободное место, как отдельный список друзей, без скачка размера и ухода не туда."
 }
