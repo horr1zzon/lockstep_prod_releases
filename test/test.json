@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 24,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b24.exe",
-  "sha256": "0a22c87a0276ce1b45ae7a639c200f8a2253d0e60f6741f6e2b8dc41ddf96e96",
-  "notes": "Единая панель: размер списка друзей при скрытии таймера больше не прыгает. Галочки единой панели по умолчанию выключены."
+  "build": 25,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b25.exe",
+  "sha256": "4a03eec2ad61f56c601a1326f75d274e2b860a6c034650820e1dc85e64d13895",
+  "notes": "Единая панель: размер списка друзей и рейда при скрытии таймера больше не прыгает."
 }
