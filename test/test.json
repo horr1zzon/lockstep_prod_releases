@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 23,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b23.exe",
-  "sha256": "1761c89cc097654f15d62229615052c851d37888fc324f7c281659ed877f2490",
-  "notes": "Единая панель оверлеев теперь рисуется одним окном: секции склеиваются в цельную карточку без швов, перетаскивание и размер работают на весь блок, скрытие таймера не накладывает рейд."
+  "build": 24,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b24.exe",
+  "sha256": "0a22c87a0276ce1b45ae7a639c200f8a2253d0e60f6741f6e2b8dc41ddf96e96",
+  "notes": "Единая панель: размер списка друзей при скрытии таймера больше не прыгает. Галочки единой панели по умолчанию выключены."
 }
