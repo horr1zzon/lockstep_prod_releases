@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 32,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b32.exe",
-  "sha256": "e4f71876c03ee5b2494f147abc58420177d3d911c880662a9fc2344668b6687b",
-  "notes": "Функция «Единая панель оверлеев» временно убрана. Оверлеи, у кого была включена, вернутся к обычному прикреплению."
+  "build": 33,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b33.exe",
+  "sha256": "c49809319a73bc116f4e55d8b982239ee0b7ced3b8a585090061f3fcf97369d3",
+  "notes": "При скрытии таймера оверлей друзей едет на сохранённое место сразу своего размера, без скачка."
 }
