@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 30,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b30.exe",
-  "sha256": "9706a3472225414b3702fbe8f7a6f16787f81d7a54a12b2e487a8d395786de15",
-  "notes": "Единая панель: рейд той же ширины, что и друзья; скрытие секции больше не прячет соседнюю; без скачка размера при скрытии таймера."
+  "build": 31,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b31.exe",
+  "sha256": "8e01f8e78ad83f396bc92224cd86dc27729027b960527ff7c497244fd11916f2",
+  "notes": "Единая панель: при скрытом таймере секции рисуются обычными окнами (друзья главный). Фикс пропажи секций в режиме перемещения."
 }
