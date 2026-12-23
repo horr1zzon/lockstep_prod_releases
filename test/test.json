@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 27,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b27.exe",
-  "sha256": "a706781c8d335b799e792a23a4d42ba412ea667d4485ce285835df27648ff986",
-  "notes": "Единая панель: включение и выключение больше не двигают оверлеи и не меняют их размер. Мастер только соединяет секции на их текущих местах; располагаешь оверлеи сам."
+  "build": 28,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b28.exe",
+  "sha256": "9a679984331e93039a7cded2f5a33aac6b4b787c33bad62d4fe40886429a533e",
+  "notes": "Единая панель снова собирает отмеченные оверлеи в один блок без зазоров."
 }
