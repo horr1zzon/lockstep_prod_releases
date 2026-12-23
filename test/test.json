@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 29,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b29.exe",
-  "sha256": "050ad0c8523ec7bdde3777b03559f233b690c644f44754d838b4388b9b31a649",
-  "notes": "Единая панель: включение и выключение сглажены коротким переливом - блок собирается и распадается без резкого скачка."
+  "build": 30,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b30.exe",
+  "sha256": "9706a3472225414b3702fbe8f7a6f16787f81d7a54a12b2e487a8d395786de15",
+  "notes": "Единая панель: рейд той же ширины, что и друзья; скрытие секции больше не прячет соседнюю; без скачка размера при скрытии таймера."
 }
