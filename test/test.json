@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 31,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b31.exe",
-  "sha256": "8e01f8e78ad83f396bc92224cd86dc27729027b960527ff7c497244fd11916f2",
-  "notes": "Единая панель: при скрытом таймере секции рисуются обычными окнами (друзья главный). Фикс пропажи секций в режиме перемещения."
+  "build": 32,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b32.exe",
+  "sha256": "e4f71876c03ee5b2494f147abc58420177d3d911c880662a9fc2344668b6687b",
+  "notes": "Функция «Единая панель оверлеев» временно убрана. Оверлеи, у кого была включена, вернутся к обычному прикреплению."
 }
