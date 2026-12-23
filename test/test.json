@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 28,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b28.exe",
-  "sha256": "9a679984331e93039a7cded2f5a33aac6b4b787c33bad62d4fe40886429a533e",
-  "notes": "Единая панель снова собирает отмеченные оверлеи в один блок без зазоров."
+  "build": 29,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b29.exe",
+  "sha256": "050ad0c8523ec7bdde3777b03559f233b690c644f44754d838b4388b9b31a649",
+  "notes": "Единая панель: включение и выключение сглажены коротким переливом - блок собирается и распадается без резкого скачка."
 }
