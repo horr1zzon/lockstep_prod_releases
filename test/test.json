@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 26,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b26.exe",
-  "sha256": "7cb8beadd9b2abee0faba74333581a899c05d2597470969b52912f8bd61765c0",
-  "notes": "Единая панель: при скрытии таймера блок уезжает на сохранённое свободное место, как отдельный список друзей, без скачка размера и ухода не туда."
+  "build": 27,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b27.exe",
+  "sha256": "a706781c8d335b799e792a23a4d42ba412ea667d4485ce285835df27648ff986",
+  "notes": "Единая панель: включение и выключение больше не двигают оверлеи и не меняют их размер. Мастер только соединяет секции на их текущих местах; располагаешь оверлеи сам."
 }
