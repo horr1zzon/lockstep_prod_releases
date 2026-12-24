@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 36,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b36.exe",
-  "sha256": "c178f506f325bbbae3bd1720c3946af7eff209b214874da4bbec46270b55d35f",
-  "notes": "Настройки: кнопки «Применить» и «Готово» (бывш. «Сохранить и закрыть») поменялись местами. Размер шрифта ников и статусов в списке друзей по умолчанию 69%."
+  "build": 37,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b37.exe",
+  "sha256": "848b696e6bff4afc0adc20a699e8428a3ced0594271d004ac4c5a736ecc12145",
+  "notes": "Оверлей друзей больше не меняет размер при скрытии и показе таймера: панель всегда своего размера, прикрепление задаёт только место. Размер шрифта по умолчанию снова 100%."
 }
