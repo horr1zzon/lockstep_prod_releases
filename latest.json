@@ -1,8 +1,8 @@
 {
-  "version": "2.9.17",
+  "version": "2.9.19",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.17.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.19.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Переливающийся акцент на наградах и редких значках. «Показать всё» больше не возвращает скрытый таймер.",
-  "sha256": "3588b26428aa774c92408efbec614311f102e90a9fea676c4d1e397070a8b2c5"
+  "notes": "Вкладка «Оверлей» в настройках стала раскрывающимися блоками. Поиск по всем настройкам сверху и по Ctrl+F. Значок «Не беспокоить» у ника вместо текста.",
+  "sha256": "d8908aeb2529c774607460a3d4ae6fef8f6cf26e2a80460eb881216b5fd20be4"
 }
