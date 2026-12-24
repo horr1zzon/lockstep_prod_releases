@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 38,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b38.exe",
-  "sha256": "4aaaa8b1187f9c0148e851cc69de782115bc924ca83b446f7e96e08c7cff7db6",
-  "notes": "Оверлей друзей, прикреплённый к таймеру, берёт его ширину, и шрифт под неё. При скрытом таймере панель сохраняет этот размер, не схлопывается."
+  "build": 39,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b39.exe",
+  "sha256": "5586900f2cf249f092691b593018aa99319e9e591bfe89104c06a08e8e1974a3",
+  "notes": "Оверлей друзей при скрытом таймере теперь и шрифт держит такой же, как при показанном (ширина и масштаб от таймера, без скачка)."
 }
