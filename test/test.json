@@ -1,7 +1,7 @@
 {
   "v": "2.9.18",
-  "build": 33,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b33.exe",
-  "sha256": "c49809319a73bc116f4e55d8b982239ee0b7ced3b8a585090061f3fcf97369d3",
-  "notes": "При скрытии таймера оверлей друзей едет на сохранённое место сразу своего размера, без скачка."
+  "build": 34,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.18_b34.exe",
+  "sha256": "4b1cd5faba2e6869d3b74f3a098888b2674f145ae21b53808fb5228fb90154ee",
+  "notes": "Статус «не беспокоить» показывается значком у ника, а не текстом. Фиксы размера и перемещения оверлеев при скрытом таймере. Кнопка «Сохранить и закрыть»."
 }
