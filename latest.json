@@ -1,8 +1,8 @@
 {
-  "version": "2.9.19",
+  "version": "2.9.20",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.19.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.20.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Вкладка «Оверлей» в настройках стала раскрывающимися блоками. Поиск по всем настройкам сверху и по Ctrl+F. Значок «Не беспокоить» у ника вместо текста.",
-  "sha256": "d8908aeb2529c774607460a3d4ae6fef8f6cf26e2a80460eb881216b5fd20be4"
+  "notes": "Мелкие исправления.",
+  "sha256": "6ebf5d6b3b423c66a928b79022975494b57019eab450543fbb9eb1635b6e3a54"
 }
