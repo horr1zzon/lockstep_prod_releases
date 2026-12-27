@@ -1,8 +1,8 @@
 {
-  "version": "2.9.20",
+  "version": "2.9.21",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.20.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.21.exe",
   "stats": "https://api.cadentastudio.com",
   "notes": "Мелкие исправления.",
-  "sha256": "6ebf5d6b3b423c66a928b79022975494b57019eab450543fbb9eb1635b6e3a54"
+  "sha256": "5356a36d14a66ddb3bd333e933b659047c8cb295201f2cd13050e070eb067396"
 }
