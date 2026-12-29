@@ -1,8 +1,8 @@
 {
-  "version": "2.9.21",
+  "version": "2.9.22",
   "build": 1,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.21.exe",
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/releases/Lockstep-Setup_v2.9.22.exe",
   "stats": "https://api.cadentastudio.com",
-  "notes": "Мелкие исправления.",
-  "sha256": "5356a36d14a66ddb3bd333e933b659047c8cb295201f2cd13050e070eb067396"
+  "notes": "В настройках появилась кнопка Discord: сервер Cadenta Studio.",
+  "sha256": "2c3d19bb49c849b1f3d7c6c8d6901f780f85c8e6ecba69269ebe8eaab5128de4"
 }
