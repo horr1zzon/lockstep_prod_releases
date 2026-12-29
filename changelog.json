@@ -6,22 +6,19 @@
    "n": [
     "В боковое меню настроек добавлена карточка «Наш Discord». По нажатию открывается сервер Cadenta Studio. Раньше там был только Telegram.",
     "Изменена подпись у карточки Telegram: теперь там написано «Lockstep», чтобы было понятно, о чём канал."
-   ],
-   "f": []
+   ]
   },
   "en": {
    "n": [
     "Added an “Our Discord” card to the settings side menu. It opens the Cadenta Studio server. Before, only Telegram was there.",
     "Changed the caption on the Telegram card: it now says “Lockstep”, so it is clear what the channel is about."
-   ],
-   "f": []
+   ]
   },
   "de": {
    "n": [
     "Im Seitenmenü der Einstellungen gibt es jetzt die Karte „Unser Discord“. Sie öffnet den Server von Cadenta Studio. Bisher stand dort nur Telegram.",
     "Die Beschriftung der Telegram-Karte wurde geändert: Dort steht jetzt „Lockstep“, damit klar ist, worum es im Kanal geht."
-   ],
-   "f": []
+   ]
   }
  },
  {
