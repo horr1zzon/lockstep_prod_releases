@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 3,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b3.exe",
-  "sha256": "25fb5dc6d292dccff13f48780ddeb19ae45ceec3d345d9f640b888a60ed6bcf4",
-  "notes": "Песня друга из Encore, плеер Encore в отдельном окне, значок Winter 2027."
+  "build": 4,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b4.exe",
+  "sha256": "f15a979d74338c8c25422ee617a73f082bedac11543ac305bca500c969cde8f1",
+  "notes": "Песня друга из Encore, плеер Encore в отдельном окне, значок Winter 2027. Ник в шапке друзей и в профиле меньше, у ника один значок, «был(а)» под ником."
 }
