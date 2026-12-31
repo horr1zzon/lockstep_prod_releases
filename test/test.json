@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 4,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b4.exe",
-  "sha256": "f15a979d74338c8c25422ee617a73f082bedac11543ac305bca500c969cde8f1",
-  "notes": "Песня друга из Encore, плеер Encore в отдельном окне, значок Winter 2027. Ник в шапке друзей и в профиле меньше, у ника один значок, «был(а)» под ником."
+  "build": 5,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b5.exe",
+  "sha256": "9d2450b91d9afa83539aed54e372117aea9a610ffd4282dac5356ba1541d5e3e",
+  "notes": "Окна двигаются и листаются без подвисаний. Нет белой рамки у окон Encore и YouTube. Логотип Encore в меню трея. Подсказка значка в списке друзей над значком."
 }
