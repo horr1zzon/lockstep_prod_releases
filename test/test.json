@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 5,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b5.exe",
-  "sha256": "9d2450b91d9afa83539aed54e372117aea9a610ffd4282dac5356ba1541d5e3e",
-  "notes": "Окна двигаются и листаются без подвисаний. Нет белой рамки у окон Encore и YouTube. Логотип Encore в меню трея. Подсказка значка в списке друзей над значком."
+  "build": 6,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b6.exe",
+  "sha256": "4233c59ff9a1ca85b56960a559e1c2d841853c61fd45acfee53785be928c0814",
+  "notes": "Прокрутка колесом с мягким разгоном."
 }
