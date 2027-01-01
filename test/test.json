@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 8,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b8.exe",
-  "sha256": "8c940b47b3a2f8e75dbcfb7c948fb737f29691e61449b69f27bf1cd00fc770ea",
-  "notes": "Статусы переключаются сразу при наведении. Окно смайликов открывается наведением на значок и закрывается, как только мышь ушла."
+  "build": 9,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b9.exe",
+  "sha256": "0e34da742092261d20964abd648757726a9d129a1c229ba180f4f0dc88fb92e7",
+  "notes": "Переписка хранится без срока. Новая шапка профиля. Плеер Encore открывается на весь экран, сразу в твоём аккаунте и на языке программы. Выбранный язык больше не сбрасывается."
 }
