@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 19,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b19.exe",
-  "sha256": "4030749b04b1e1d259d5273e304382ef12349d642f95fe662e48064a6ca81df8",
-  "notes": "Плеер Encore: после разворота картинка больше не рвётся и не чернеет. Окно плеера сворачивается и разворачивается плавно."
+  "build": 20,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b20.exe",
+  "sha256": "3265c0d52959867ff679dbd27f720ee248fa5ff7c49e536d6fab5a0dd9dd4c01",
+  "notes": "Удалённые сообщения пропадают сразу у обоих, сколько бы их ни было. Быстро отправленные сообщения не теряются. Кружок статуса стоит на углу рамки. Верхняя панель профиля темнеет при прокрутке."
 }
