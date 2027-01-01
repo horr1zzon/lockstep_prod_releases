@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 20,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b20.exe",
-  "sha256": "3265c0d52959867ff679dbd27f720ee248fa5ff7c49e536d6fab5a0dd9dd4c01",
-  "notes": "Удалённые сообщения пропадают сразу у обоих, сколько бы их ни было. Быстро отправленные сообщения не теряются. Кружок статуса стоит на углу рамки. Верхняя панель профиля темнеет при прокрутке."
+  "build": 21,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b21.exe",
+  "sha256": "f4b19f42a4cc06463c356b6e4d6ce03505a72ea31c7f0010cfe36f4aa3ce0555",
+  "notes": "Профиль разворачивается на весь экран. Панель профиля уезжает вверх при прокрутке. Меню друга открывается галочкой у ника. Перелив и значки рейда и Сперанцы в оверлее друзей."
 }
