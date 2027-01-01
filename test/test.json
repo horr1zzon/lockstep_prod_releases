@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 6,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b6.exe",
-  "sha256": "4233c59ff9a1ca85b56960a559e1c2d841853c61fd45acfee53785be928c0814",
-  "notes": "Прокрутка колесом с мягким разгоном."
+  "build": 7,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b7.exe",
+  "sha256": "7463353917860dd22c8ea402cb2d37e450f1da81f4ae2bcffe3999d6fcd9bfca",
+  "notes": "Список друзей: статус на аватарке и меню статуса со сроками, значок рейда и Сперанцы справа, число непрочитанных на аватарке, новое поле поиска."
 }
