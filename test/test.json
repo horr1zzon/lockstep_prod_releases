@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 17,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b17.exe",
-  "sha256": "1c31f63e8c740147e39f9057a61ab0d9ca7a1d052e98c859e228491653d7d44a",
-  "notes": "Исправлено: плеер Encore оставался пустым после разворота. Окна больше не замирают, пока их перетаскиваешь."
+  "build": 18,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b18.exe",
+  "sha256": "bcc92b04c0260f42166613a547eb390eb0fee95b1f7a071f4efde2d230d28a29",
+  "notes": "Плеер Encore: картинка после сворачивания возвращается сама. Окна не замирают при нажатии. Песню в профиле и списке друзей можно открыть в плеере."
 }
