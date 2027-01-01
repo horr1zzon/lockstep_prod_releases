@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 9,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b9.exe",
-  "sha256": "0e34da742092261d20964abd648757726a9d129a1c229ba180f4f0dc88fb92e7",
-  "notes": "Переписка хранится без срока. Новая шапка профиля. Плеер Encore открывается на весь экран, сразу в твоём аккаунте и на языке программы. Выбранный язык больше не сбрасывается."
+  "build": 10,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b10.exe",
+  "sha256": "6fd1a8790bcf19ed6df5fb75130c81532538b3eb7b5ae3406d325c5751d9aff0",
+  "notes": "Поля ввода растут вместе с текстом. Меню своего ника закрывается плавно. Кнопки окон вплотную к углу. У окна Encore свой логотип, исправлен разворот после долгого сворачивания."
 }
