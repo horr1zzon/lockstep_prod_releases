@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 11,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b11.exe",
-  "sha256": "69ab03808ecc48ea9ebfe421aebfb0e2ee57e720f577c82d4a2442e258183cf6",
-  "notes": "Плеер Encore работает отдельно и не подвешивает программу. Новая шапка профиля. Свой цвет «Активность» в списке друзей."
+  "build": 12,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b12.exe",
+  "sha256": "9a0c6cc87705765af370561d3e78f1e45e055e67a5380b042a21ba1108faa6ae",
+  "notes": "Анимированные аватарки Steam в профиле, списке друзей, группе и чате. Исправлены поля «Поиск по настройкам» и «Лимит участников»."
 }
