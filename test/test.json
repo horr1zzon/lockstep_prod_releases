@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 7,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b7.exe",
-  "sha256": "7463353917860dd22c8ea402cb2d37e450f1da81f4ae2bcffe3999d6fcd9bfca",
-  "notes": "Список друзей: статус на аватарке и меню статуса со сроками, значок рейда и Сперанцы справа, число непрочитанных на аватарке, новое поле поиска."
+  "build": 8,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b8.exe",
+  "sha256": "8c940b47b3a2f8e75dbcfb7c948fb737f29691e61449b69f27bf1cd00fc770ea",
+  "notes": "Статусы переключаются сразу при наведении. Окно смайликов открывается наведением на значок и закрывается, как только мышь ушла."
 }
