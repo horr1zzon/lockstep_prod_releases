@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 12,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b12.exe",
-  "sha256": "9a0c6cc87705765af370561d3e78f1e45e055e67a5380b042a21ba1108faa6ae",
-  "notes": "Анимированные аватарки Steam в профиле, списке друзей, группе и чате. Исправлены поля «Поиск по настройкам» и «Лимит участников»."
+  "build": 13,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b13.exe",
+  "sha256": "4d828d25c3e657c31b0ad5785627bf17706915152088e3095a450c7a840c3ee3",
+  "notes": "Исправлено поле «Лимит участников» при создании группы: в пустом поле больше нет тёмного прямоугольника."
 }
