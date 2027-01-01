@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 16,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b16.exe",
-  "sha256": "a2cfd1e810f8bf11b83e8c3df026b38d73eb0d105e7f9d7c9a31b7b023bc1cbb",
-  "notes": "Песня в профиле одной строкой. Переливающаяся обводка значков убрана. Исправлено: плеер Encore чернел, когда его накрывало другое окно."
+  "build": 17,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b17.exe",
+  "sha256": "1c31f63e8c740147e39f9057a61ab0d9ca7a1d052e98c859e228491653d7d44a",
+  "notes": "Исправлено: плеер Encore оставался пустым после разворота. Окна больше не замирают, пока их перетаскиваешь."
 }
