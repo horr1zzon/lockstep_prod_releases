@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 25,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b25.exe",
-  "sha256": "b52d355988ce2454dcdd48a37f222cbcdfc938fc7d98066639fc7a9b870841e8",
-  "notes": "Фон профиля меняется сразу. В тёмных местах фонов больше нет квадратов и полос."
+  "build": 26,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b26.exe",
+  "sha256": "5ea8601a44d5a5c79ece8084408ae75bb1442ac776cea7f4556103070b8e6f66",
+  "notes": "Фоны профиля без линий. Переключатели двигаются плавно."
 }
