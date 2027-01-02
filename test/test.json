@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 24,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b24.exe",
-  "sha256": "27aefd808eec5558de912880f7877f3f7f15dad8a0a507b193dd4aefbb0758de",
-  "notes": "Фоны профиля стали крупнее и чётче: 2560 на 1707 вместо 1536 на 1024."
+  "build": 25,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b25.exe",
+  "sha256": "b52d355988ce2454dcdd48a37f222cbcdfc938fc7d98066639fc7a9b870841e8",
+  "notes": "Фон профиля меняется сразу. В тёмных местах фонов больше нет квадратов и полос."
 }
