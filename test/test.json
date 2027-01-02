@@ -1,7 +1,7 @@
 {
   "v": "2.9.23",
-  "build": 22,
-  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b22.exe",
-  "sha256": "4a0cee32edd76e3bb6941a8348a847e1716efeb344defd87bad4dc0c2d5f8138",
-  "notes": "Новые значки рейда и Сперанцы с анимацией. Все друзья в одном оверлее, кто с тобой в рейде - сверху. Настройка «Скрывать друзей во время рейда». Профиль прилипает к краям экрана."
+  "build": 23,
+  "url": "https://raw.githubusercontent.com/horr1zzon/lockstep_prod_releases/main/test/Lockstep-Setup_v2.9.23_b23.exe",
+  "sha256": "052548e3b0f1058b0fc2cf1f26eb2505ad63866f1f9fd640e5cb64de14bca6a1",
+  "notes": "Окно профиля перетаскивается только за верхнюю панель. Прилипание к краям экрана срабатывает раньше, вплотную подводить не нужно."
 }
